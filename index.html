@@ -198,6 +198,19 @@ body.free .hb button.pro-t::after{position:absolute;top:-7px;right:-9px;margin:0
 #upgrade ul{padding-left:20px}#upgrade li{margin:6px 0}#upfeat{font-weight:600;color:var(--now)}
 .upbuy{display:flex;justify-content:center;align-items:center;padding:13px 18px;border-radius:99px;background:linear-gradient(100deg,#8b3ffc,#e8357a);color:#fff;font-weight:700;font-size:16px;text-decoration:none}
 .upbuy:hover{filter:brightness(.92)}.upbuy:focus-visible{outline:2px solid var(--now);outline-offset:2px}
+/* cuckoo reminder */
+#cuckbtn{background:var(--card);border:1px solid #d4af37;color:var(--ink);font-weight:700}#cuckbtn.on{background:#f0c040;border-color:#f0c040;color:#3b2500}
+#cuckdlg{width:min(440px,100%)}#cuckdlg h2{color:#b8860b}#cuckmins{width:90px}#cuckpre button.on{background:#f0c040;color:#3b2500;border-color:#f0c040}
+#cuckoo{margin:auto;height:fit-content;max-height:92dvh;width:min(400px,92vw);border:3px solid #d4af37;border-radius:22px;padding:22px;text-align:center;box-shadow:0 18px 60px #0006}
+#cuckoo::backdrop{background:#0008}#cuckoo .row{justify-content:center}
+#cuckoo svg{width:130px;height:130px;display:block;margin:0 auto}
+#cuckbird{transform-box:fill-box;transform-origin:center;transform:scale(0)}#cuckoo.sing #cuckbird{animation:cuckpop .9s ease-in-out 3}
+@keyframes cuckpop{0%,100%{transform:scale(0)}20%,75%{transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){#cuckbird{transform:none}#cuckoo.sing #cuckbird{animation:none}}
+#cuckwhen{font-size:20px;font-weight:800;color:#b8860b}
+.cuckev{border-left:5px solid var(--c);background:color-mix(in srgb,var(--c) 12%,var(--card));border-radius:10px;padding:10px 12px;text-align:left;margin-top:8px;overflow-wrap:anywhere}
+.cuckev b{display:block;font-size:18px}.cuckev a{font-weight:700}
+#cuckok{background:#f0c040;border-color:#f0c040;color:#3b2500;font-weight:700}
 </style>
 <script>/* Pollinations sign-in return: keep the one-time code out of the address bar and analytics. */
 (function(){const q=new URLSearchParams(location.search);if(!q.has('state')||!(q.has('code')||q.has('error')))return;
@@ -244,7 +257,7 @@ window.ZOAUTH={code:q.get('code'),error:q.get('error'),state:q.get('state')};
 <circle id="orb" cx="650" cy="40" r="24" fill="#ffd23f"/>
 <path d="M0 75Q150 25 330 75T800 60V100H0Z" fill="#34c3a6"/><path d="M0 92Q220 55 430 88T800 82V100H0Z" fill="#168f86"/>
 <g fill="#ff5d8f"><circle cx="480" cy="72" r="7"/><circle cx="520" cy="82" r="5"/><circle cx="740" cy="68" r="8"/></g>
-<path d="M480 79v16M520 87v9M740 76v18" stroke="#0d5c57" stroke-width="2"/></svg><div id="hrow"><button id="toqbtn" type="button" aria-pressed="false" title="Turn the military bugle calls on or off in today's calendar, each with its sound at the right time"></button><button id="toqinfo" type="button" title="How the bugle calls work" aria-label="How the bugle calls work">ⓘ</button><span id="jpgrp"><button id="jpbtn" type="button" aria-pressed="false" title="Turn the Japan mode sounds on or off in today's calendar, each with its sound at the right time"></button><button id="jpinfo" type="button" title="How Japan mode works" aria-label="How Japan mode works">ⓘ</button></span><strong id="hello"></strong><span class="hb"><button type="button" class="pro-t" data-hb="ideas" title="Get event ideas for the categories your week is missing" aria-label="Get event ideas for the categories your week is missing">✨</button><button type="button" data-hb="add" title="Add an event to your calendar. ZenPro asks for permission the first time" aria-label="Add an event to your calendar. ZenPro asks for permission the first time">+</button></span></div><div id="next"></div></div>
+<path d="M480 79v16M520 87v9M740 76v18" stroke="#0d5c57" stroke-width="2"/></svg><div id="hrow"><button id="toqbtn" type="button" aria-pressed="false" title="Turn the military bugle calls on or off in today's calendar, each with its sound at the right time"></button><button id="toqinfo" type="button" title="How the bugle calls work" aria-label="How the bugle calls work">ⓘ</button><span id="jpgrp"><button id="jpbtn" type="button" aria-pressed="false" title="Turn the Japan mode sounds on or off in today's calendar, each with its sound at the right time"></button><button id="jpinfo" type="button" title="How Japan mode works" aria-label="How Japan mode works">ⓘ</button></span><button id="cuckbtn" type="button" title="Cuckoo reminder: choose how early ZenPro warns you"></button><strong id="hello"></strong><span class="hb"><button type="button" class="pro-t" data-hb="ideas" title="Get event ideas for the categories your week is missing" aria-label="Get event ideas for the categories your week is missing">✨</button><button type="button" data-hb="add" title="Add an event to your calendar. ZenPro asks for permission the first time" aria-label="Add an event to your calendar. ZenPro asks for permission the first time">+</button></span></div><div id="next"></div></div>
 <div class="row" id="pills"></div>
 <div class="row"><input id="kw" title="Type a word to highlight matching events and dim the rest" placeholder="Highlight a keyword" aria-label="Highlight a keyword"><span class="row" id="words"></span></div>
 <div id="msg" role="status"></div>
@@ -310,6 +323,7 @@ Android or desktop Chrome: open the browser menu, then choose “Install app” 
   <li><b>Year view</b> <small>(ZenPro)</small>: all 12 months with colored days. Tap a day to see its events.</li>
   <li><b>Free time</b> <small>(ZenPro)</small>: finds gaps of 30+ minutes in the next 7 days and sends them by WhatsApp or copy.</li>
   <li><b>ZenPro chat</b> <small>(ZenPro)</small>: ask “What do I have today?” or “When am I free?”. It can read replies aloud (Voice on/off). To chat, tap <b>Connect Pollinations</b> once: replies use your own Pollinations balance.</li>
+  <li><b>🐦 Cuckoo reminder</b>: a popup with a cuckoo sound 30 minutes before each activity (you choose the time), read out loud.</li>
   <li><b>⛩️ Japan mode</b>: a day of Japanese bells, drums and chimes in Today and Tomorrow, each played at its time.</li>
   <li><b>Pocket Mode</b>: use every feature without Google. Add, move and delete events and they are saved in this browser. <b>Export / Import</b> backs them up as .ics or .json, or brings in events from another calendar.</li>
   <li><b>Dark / Light</b>, <b>Install</b> as an app, <b>Refresh</b>, <b>Settings</b> and <b>Request access</b> for early access.</li></ul></div>
@@ -352,6 +366,7 @@ Android or desktop Chrome: open the browser menu, then choose “Install app” 
   <li><b>Vista anual</b> <small>(ZenPro)</small>: los 12 meses con los días coloreados. Pulsa un día para ver sus eventos.</li>
   <li><b>Tiempo libre</b> <small>(ZenPro)</small>: encuentra huecos de 30 minutos o más en los próximos 7 días y los envía por WhatsApp o los copia.</li>
   <li><b>Chat de ZenPro</b> <small>(ZenPro)</small>: pregunta “¿Qué tengo hoy?” o “¿Cuándo estoy libre?”. Puede leer las respuestas en voz alta (Voz activada/desactivada). Para chatear, pulsa <b>Conectar Pollinations</b> una vez: las respuestas usan tu propio saldo de Pollinations.</li>
+  <li><b>🐦 Aviso cucú</b>: una ventana con sonido de cucú 30 minutos antes de cada actividad (tú eliges el tiempo), leída en voz alta.</li>
   <li><b>⛩️ Modo Japón</b>: un día de campanas, tambores y carrillones japoneses en Hoy y Mañana, cada uno a su hora.</li>
   <li><b>Modo bolsillo</b>: usa todas las funciones sin Google. Añade, mueve y borra eventos y se guardan en este navegador. <b>Exportar / Importar</b> los copia como .ics o .json, o trae eventos de otro calendario.</li>
   <li><b>Oscuro / Claro</b>, <b>Instalar</b> como app, <b>Actualizar</b>, <b>Ajustes</b> y <b>Solicitar acceso</b> para el acceso anticipado.</li></ul></div>
@@ -521,6 +536,25 @@ Android or desktop Chrome: open the browser menu, then choose “Install app” 
  <p>Pocket Mode events are saved only in this browser too. Use Export / Import to keep a backup.</p>
  <button id="wipe" title="Delete every event saved in Pocket Mode from this browser">Erase Pocket Mode events</button>
  <div class="row"><button id="save" title="Save your own Google Client ID in this browser">Save Client ID</button><button title="Close this window" onclick="settings.close()">Close</button></div>
+</dialog>
+<dialog id="cuckdlg" aria-label="Cuckoo reminder">
+ <div class="row"><h2 style="margin-right:auto">🐦 Cuckoo reminder</h2><button type="button" title="Close this window" onclick="cuckdlg.close()">Close</button></div>
+ <p>Before your next activity, a window pops up, the cuckoo sings and ZenPro reads out what is coming.</p>
+ <label class="chk"><input id="cuckon" type="checkbox"><span>Reminders on</span></label>
+ <label>Minutes before<br><input id="cuckmins" type="number" min="1" max="720" step="1" inputmode="numeric" style="width:100px"></label>
+ <div class="row" id="cuckpre"><button type="button" data-min="5">5</button><button type="button" data-min="10">10</button><button type="button" data-min="15">15</button><button type="button" data-min="30">30</button><button type="button" data-min="60">60</button></div>
+ <label class="chk"><input id="cucksay" type="checkbox"><span>Read the activity out loud</span></label>
+ <label class="chk"><input id="cucknote" type="checkbox"><span>Also show a system notification</span></label>
+ <small id="cuckinfo" role="status"></small>
+ <small>Keep ZenPro open for reminders to work. All-day events and hidden calendars are skipped.</small>
+ <div class="row"><button id="cucktest" type="button" class="on">▶ Test the reminder</button></div>
+</dialog>
+<dialog id="cuckoo" role="alertdialog" aria-labelledby="cuckwhen">
+ <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M60 6L112 50H8Z" fill="#8b3ffc" stroke="#d4af37" stroke-width="5" stroke-linejoin="round"/><rect x="22" y="50" width="76" height="62" rx="8" fill="#e8357a" stroke="#d4af37" stroke-width="5"/><circle cx="60" cy="73" r="19" fill="#3b1a40"/><g id="cuckbird"><circle cx="60" cy="74" r="13" fill="#ffd23f"/><circle cx="55" cy="70" r="2.5" fill="#222"/><circle cx="65" cy="70" r="2.5" fill="#222"/><path d="M54 76h12l-6 8z" fill="#f08c00"/></g><circle cx="60" cy="101" r="6" fill="#f0c040"/></svg>
+ <div id="cuckwhen"></div>
+ <div id="cucklist"></div>
+ <small id="cuckhint" role="status"></small>
+ <div class="row"><button id="cuckok" type="button">OK</button><button id="cucksnooze" type="button">Snooze 5 min</button><button id="cuckagain" type="button">🔊 Hear again</button></div>
 </dialog>
 <div id="dock" hidden></div><div id="toast" role="status" hidden></div>
 <script>
@@ -2263,7 +2297,7 @@ function applyLang(){
   document.title=LANG==='es'?'ZenPro · Claridad al instante':'ZenPro · Instant schedule clarity';
   document.querySelector('meta[name=description]').content=LANG==='es'?'Mira hoy, esta semana, este mes y todo el año desde tu Google Calendar.':'See today, this week, this month and the whole year from your Google Calendar.';
   document.querySelectorAll('#lang a').forEach(a=>a.setAttribute('aria-current',String(a.getAttribute('lang')===LANG)));
-  status();theme(document.documentElement.classList.contains('dark'));voiceBtn();pollBtn();applyPro();toqBtn();jpBtn();
+  status();theme(document.documentElement.classList.contains('dark'));voiceBtn();pollBtn();applyPro();toqBtn();jpBtn();cuckBtn();
 }
 function setLang(l){
   if(l===LANG)return;LANG=l;store.set('lang',l);stopVoice();
@@ -2629,10 +2663,123 @@ Object.assign(ES,{"Japan mode":"Modo Japón","Turn the Japan mode sounds on or o
     }else toast(tr('That unlock code is not valid.'));
   }catch{}
 })();
+/* CUCKOO REMINDER: pops up N minutes before each timed event, sings, and reads it aloud. All local. */
+let CK={on:true,mins:30,say:true,note:false};
+try{CK={...CK,...JSON.parse(store.get('cuckoo')||'{}')}}catch{}
+let ckSeen={},ckShown=[],ckTest=false,ckOut=null,ckT=0;
+try{ckSeen=JSON.parse(store.get('cuckoo-seen')||'{}')||{}}catch{}
+const ckSave=()=>store.set('cuckoo',JSON.stringify(CK));
+const ckKey=e=>e.cal.id+'|'+(e.gid||e.title)+'|'+(+e.s);
+function ckMark(e,again){ // again = time to ring once more; 0 = never
+  const now=Date.now();for(const k in ckSeen)if(ckSeen[k].s<now-36e5)delete ckSeen[k];
+  ckSeen[ckKey(e)]={s:+e.s,again};store.set('cuckoo-seen',JSON.stringify(ckSeen));
+}
+const ckLeft=e=>Math.max(0,Math.ceil((e.s-Date.now())/6e4));
+const ckIn=e=>ckLeft(e)?tr('In {0}',dur(ckLeft(e)*6e4)):tr('Starting now');
+function ckSong(){ // three "cu-coo" calls, synthesized; returns seconds, or 0 if the browser has sound locked
+  if(!tqInit())return 0;
+  if(tqCtx.state!=='running')return 0;
+  ckHush();ckOut=tqCtx.createGain();ckOut.gain.value=.8;ckOut.connect(tqCtx.destination);
+  const t0=Math.max(tqCtx.currentTime+.05,tqNext);
+  const note=(t,f,d)=>[[f,'sine',.45],[f*2,'sine',.05],[f,'triangle',.12]].forEach(([hz,type,vol])=>{
+    const o=tqCtx.createOscillator(),g=tqCtx.createGain();o.type=type;o.frequency.setValueAtTime(hz*.97,t);o.frequency.exponentialRampToValueAtTime(hz,t+.04);
+    g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+.03);g.gain.setValueAtTime(vol*.8,t+d*.6);g.gain.exponentialRampToValueAtTime(.0001,t+d);
+    o.connect(g);g.connect(ckOut);o.start(t);o.stop(t+d+.05)});
+  for(let i=0;i<3;i++){note(t0+i*.9,783.99,.22);note(t0+i*.9+.28,622.25,.42)}
+  tqNext=t0+3;return t0+2.7-tqCtx.currentTime;
+}
+function ckHush(){clearTimeout(ckT);if(ckOut){ckOut.disconnect();ckOut=null;tqNext=0}}
+const ckMin=n=>n?tr(n===1?'In 1 minute':'In {0} minutes',n):tr('Starting now'); // whole words, so the voice doesn't read "m" as metres
+const ckText=()=>ckShown.map(e=>ckMin(ckLeft(e))+': '+e.title+', '+tr('at {0}',time(e.s))+(e.loc&&!e.loc.startsWith('http')?', '+e.loc:'')).join('. ');
+function ckSpeak(){
+  if(!CK.say||!hasTTS||!$('#cuckoo').open)return;
+  const u=new SpeechSynthesisUtterance(ckText().replace(/[\u{1F000}-\u{1FFFF}\u{2600}-\u{27BF}️]/gu,''));u.lang=LOC();
+  const vs=speechSynthesis.getVoices(),v=vs.find(x=>x.lang.replace('_','-')===LOC())||vs.find(x=>x.lang.startsWith(LANG));if(v)u.voice=v;
+  speechSynthesis.cancel();speechSynthesis.resume();speechSynthesis.speak(u);
+}
+function ckRing(){
+  const box=$('#cuckoo');box.classList.remove('sing');void box.offsetWidth;box.classList.add('sing');
+  const go=()=>{const len=ckSong();$('#cuckhint').textContent=len?'':tr('Sound is blocked until you tap. Press Hear again.');
+    stopVoice();ckT=setTimeout(ckSpeak,len*1000)};
+  if(tqInit()&&tqCtx.state!=='running')Promise.race([tqCtx.resume(),new Promise(r=>setTimeout(r,300))]).then(go,go);else go();
+}
+function ckDraw(){
+  if(!ckShown.length)return;
+  $('#cuckwhen').textContent='⏰ '+ckIn(ckShown[0]);
+  $('#cucklist').innerHTML=ckShown.map(e=>`<div class="cuckev" style="--c:${esc(colorOf(e))}"><b>${esc(e.title)}</b>${time(e.s)} – ${time(e.e)}${e.loc&&!e.loc.startsWith('http')?'<br>📍 '+esc(e.loc):''}${e.video?`<br><a href="${esc(e.video)}" target="_blank" rel="noopener">${esc(tr('Join video call'))}</a>`:''}</div>`).join('');
+  $('#cucksnooze').hidden=ckTest||!ckShown.some(e=>e.s-Date.now()>6e4);
+}
+async function ckNotify(){
+  if(!CK.note||!window.Notification||Notification.permission!=='granted')return;
+  const title='⏰ '+ckIn(ckShown[0]),o={body:ckShown.map(e=>time(e.s)+' '+e.title).join('\n'),icon:'apple-touch-icon.png',tag:'zenpro-cuckoo',renotify:true};
+  try{const n=new Notification(title,o);n.onclick=()=>{window.focus();n.close()}}
+  catch{try{const r=await navigator.serviceWorker?.getRegistration();await r?.showNotification(title,o)}catch{}}
+}
+function ckShow(list,test){
+  ckTest=!!test;ckShown=list;ckDraw();
+  if(!$('#cuckoo').open)$('#cuckoo').showModal();
+  $('#cuckok').focus();ckRing();if(!test)ckNotify();
+}
+function ckCheck(){
+  if($('#cuckoo').open)ckDraw(); // keeps the countdown current
+  if(!CK.on)return;
+  const now=Date.now(),due=data.events.filter(e=>{
+    if(e.allDay||hidden.has(e.cal.id))return false;
+    const wait=e.s-now;if(wait<=-6e4||wait>CK.mins*6e4)return false;
+    const m=ckSeen[ckKey(e)];return !m||(m.again&&now>=m.again);
+  }).sort((a,b)=>a.s-b.s);
+  if(!due.length)return;
+  due.forEach(e=>ckMark(e,0));
+  const keep=$('#cuckoo').open&&!ckTest?ckShown.filter(x=>!due.some(e=>ckKey(e)===ckKey(x))):[];
+  ckShow([...keep,...due].sort((a,b)=>a.s-b.s));
+}
+function cuckBtn(){
+  const b=$('#cuckbtn');b.textContent='🐦 '+(CK.on?tr('Cuckoo · {0} min',CK.mins):tr('Cuckoo off'));b.classList.toggle('on',CK.on);
+  $('#cuckon').checked=CK.on;$('#cucksay').checked=CK.say;$('#cucknote').checked=CK.note&&window.Notification?.permission==='granted';
+  if(document.activeElement!==$('#cuckmins'))$('#cuckmins').value=CK.mins;
+  document.querySelectorAll('#cuckpre button').forEach(x=>x.classList.toggle('on',+x.dataset.min===CK.mins));
+}
+function ckSet(change){Object.assign(CK,change);ckSave();cuckBtn();ckCheck()}
+$('#cuckbtn').onclick=()=>{$('#cuckinfo').textContent='';cuckBtn();$('#cuckdlg').showModal()};
+$('#cuckon').onchange=e=>ckSet({on:e.target.checked});
+$('#cucksay').onchange=e=>ckSet({say:e.target.checked});
+const ckMins=v=>{const n=Math.round(+v);if(n>=1&&n<=720)ckSet({mins:n})};
+$('#cuckmins').onchange=e=>{ckMins(e.target.value);e.target.value=CK.mins};
+$('#cuckpre').onclick=e=>{const b=e.target.closest('button');if(b){$('#cuckmins').value=b.dataset.min;ckMins(b.dataset.min)}};
+$('#cucknote').onchange=async e=>{
+  let ok=e.target.checked;
+  if(ok){ok=!!window.Notification&&await Notification.requestPermission()==='granted';
+    $('#cuckinfo').textContent=ok?'':tr('Notifications are blocked or not available in this browser.')}
+  ckSet({note:ok});
+};
+$('#cucktest').onclick=()=>{
+  $('#cuckdlg').close();const now=Date.now(),mins=CK.mins;
+  const next=data.events.filter(e=>!e.allDay&&e.s>now&&!hidden.has(e.cal.id)).sort((a,b)=>a.s-b.s)[0];
+  const s=new Date(now+mins*6e4);
+  ckShow([next||{cal:{id:'test',color:'#8b3ffc'},title:tr('Sample activity'),loc:'',video:'',s,e:new Date(+s+36e5)}],true);
+};
+$('#cuckok').onclick=()=>$('#cuckoo').close();
+$('#cucksnooze').onclick=()=>{
+  ckShown.forEach(e=>{if(e.s-Date.now()>6e4)ckMark(e,Math.min(Date.now()+3e5,+e.s))});$('#cuckoo').close();
+};
+$('#cuckagain').onclick=ckRing;
+$('#cuckoo').addEventListener('close',()=>{if(!$('#cuckoo').open){ckHush();stopVoice();ckShown=[]}});
+['pointerdown','keydown','touchend'].forEach(n=>document.addEventListener(n,()=>{if(CK.on&&tqInit()&&tqCtx.state==='suspended')tqCtx.resume()},{passive:true}));
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)ckCheck()});
+setInterval(ckCheck,5000);
+Object.assign(ES,{"Cuckoo reminder":"Aviso cucú","🐦 Cuckoo reminder":"🐦 Aviso cucú","Cuckoo reminder: choose how early ZenPro warns you":"Aviso cucú: elige con cuánta antelación te avisa ZenPro",
+"Before your next activity, a window pops up, the cuckoo sings and ZenPro reads out what is coming.":"Antes de tu próxima actividad se abre una ventana, canta el cucú y ZenPro lee en voz alta lo que viene.",
+"Reminders on":"Avisos activados","Minutes before":"Minutos de antelación","Read the activity out loud":"Leer la actividad en voz alta","Also show a system notification":"Mostrar también una notificación del sistema",
+"Keep ZenPro open for reminders to work. All-day events and hidden calendars are skipped.":"Mantén ZenPro abierto para que funcionen los avisos. No incluyen eventos de todo el día ni calendarios ocultos.",
+"▶ Test the reminder":"▶ Probar el aviso","OK":"Vale","Snooze 5 min":"Posponer 5 min","🔊 Hear again":"🔊 Oír otra vez",
+"In {0}":"En {0}","In 1 minute":"En 1 minuto","In {0} minutes":"En {0} minutos","Starting now":"Empieza ahora","at {0}":"a las {0}","Sound is blocked until you tap. Press Hear again.":"El sonido está bloqueado hasta que toques. Pulsa Oír otra vez.",
+"Cuckoo · {0} min":"Cucú · {0} min","Cuckoo off":"Cucú apagado","Notifications are blocked or not available in this browser.":"Las notificaciones están bloqueadas o no disponibles en este navegador.","Sample activity":"Actividad de ejemplo"});
+
 collect();applyLang();
 restoreCal();say(savedNote());render();
 if(store.get('mode')==='pocket')setPocket(true);
 if(window.ZOAUTH)pFinish(window.ZOAUTH);
+if(!pSilent)ckCheck();
 </script>
 </body>
 </html>
