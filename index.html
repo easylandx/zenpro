@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Zenit · Instant schedule clarity</title>
+<title>ZenPro · Instant schedule clarity</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="favicon.ico" sizes="48x48"><link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="canonical" href="https://easylandx.github.io/zenit/"><meta name="description" content="See today, this week, this month and the whole year from your Google Calendar.">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Zenit">
-<meta property="og:url" content="https://easylandx.github.io/zenit/"><meta property="og:title" content="Zenit · Instant schedule clarity">
+<link rel="canonical" href="https://easylandx.github.io/zenpro/"><meta name="description" content="See today, this week, this month and the whole year from your Google Calendar.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ZenPro">
+<meta property="og:url" content="https://easylandx.github.io/zenpro/"><meta property="og:title" content="ZenPro · Instant schedule clarity">
 <meta property="og:description" content="See today, this week, this month and the whole year from your Google Calendar.">
-<meta property="og:image" content="https://easylandx.github.io/zenit/og-image.png?v=4"><meta property="og:image:secure_url" content="https://easylandx.github.io/zenit/og-image.png?v=4"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_US">
-<meta property="og:image:alt" content="Zenit: Instant schedule clarity. Calendar with Today, This Week and This Month">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Zenit · Instant schedule clarity"><meta name="twitter:description" content="See today, this week, this month and the whole year from your Google Calendar."><meta name="twitter:image" content="https://easylandx.github.io/zenit/og-image.png?v=4">
-<meta name="theme-color" content="#8b3ffc"><meta name="apple-mobile-web-app-title" content="Zenit">
+<meta property="og:image" content="https://easylandx.github.io/zenpro/og-image.png?v=4"><meta property="og:image:secure_url" content="https://easylandx.github.io/zenpro/og-image.png?v=4"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_US">
+<meta property="og:image:alt" content="ZenPro: Instant schedule clarity. Calendar with Today, This Week and This Month">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="ZenPro · Instant schedule clarity"><meta name="twitter:description" content="See today, this week, this month and the whole year from your Google Calendar."><meta name="twitter:image" content="https://easylandx.github.io/zenpro/og-image.png?v=4">
+<meta name="theme-color" content="#8b3ffc"><meta name="apple-mobile-web-app-title" content="ZenPro">
 <script src="https://accounts.google.com/gsi/client" async defer></script>
 <style>
 :root{--bg:#f6f6f4;--card:#fff;--ink:#141414;--mute:#6b6b6b;--line:#e2e2de;--now:#d9480f;color-scheme:light}
@@ -87,7 +87,7 @@ footer#foot{flex:none;text-align:center;padding:18px 12px 24px;font-size:13px;co
 #helpbtn:hover{transform:scale(1.1)}
 #helpdlg{width:min(520px,100%)}#helpdlg h2{color:#8b3ffc}#helpdlg h3{display:block;margin:0 0 2px;color:var(--ink);font-size:14px}
 #helpdlg ul{padding-left:20px}#helpdlg li{margin:6px 0}#helpdlg .why{background:linear-gradient(100deg,#8b3ffc22,#e8357a22);border-radius:14px;padding:14px}
-/* Zenit chat */
+/* ZenPro chat */
 #chat{flex:none;display:flex;flex-direction:column;height:clamp(240px,34dvh,330px);border:1px solid var(--line);border-radius:18px;background:var(--card);overflow:hidden}
 #chath{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 16px 10px 16px;background:linear-gradient(100deg,#8b3ffc,#e8357a);color:#fff;font-weight:600}
 #chath small{margin-left:auto;font-weight:400;opacity:.85}
@@ -171,6 +171,17 @@ body.dragging,body.dragging *{cursor:grabbing!important;-webkit-user-select:none
 #bulk #blist small{display:block;color:var(--mute)}#bfoot{position:sticky;bottom:0;background:var(--card);padding:10px 0 calc(10px + env(safe-area-inset-bottom))}#bfoot button{width:100%}
 .pn{display:flex;gap:6px;flex-basis:100%;width:100%;margin-top:8px}.pn button{font-size:14px;padding:4px 14px}.pn{justify-content:space-between}section>h2{flex-wrap:wrap}
 .key{display:flex;flex-wrap:wrap;gap:6px 14px;flex-basis:100%;width:100%;font-size:13px;color:var(--mute)}.key>span{display:inline-flex;align-items:center;gap:5px}
+/* ZenPro */
+.pro-t{position:relative}
+body.free .pro-t::after{content:"PRO";margin-left:7px;padding:1px 6px;border-radius:99px;background:#ffd23f;color:#3b2d00;font:800 9px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;letter-spacing:.05em;vertical-align:middle}
+body.free .hb button.pro-t::after{position:absolute;top:-7px;right:-9px;margin:0;padding:0 4px;font-size:8px}
+#proactive{display:inline-flex;align-items:center;padding:6px 12px;border-radius:99px;background:linear-gradient(100deg,#8b3ffc,#e8357a);color:#fff;font-weight:700;font-size:13px;white-space:nowrap}
+#gopro{background:#ffd23f;color:#3b2d00;border:0;font-weight:700}#gopro:hover{background:#ffc400}
+#proactive[hidden],#gopro[hidden]{display:none!important}
+#upgrade{margin:auto;height:fit-content;max-height:90dvh;width:min(460px,92vw);border:1px solid var(--line);border-radius:18px}
+#upgrade ul{padding-left:20px}#upgrade li{margin:6px 0}#upfeat{font-weight:600;color:var(--now)}
+.upbuy{display:flex;justify-content:center;align-items:center;padding:13px 18px;border-radius:99px;background:linear-gradient(100deg,#8b3ffc,#e8357a);color:#fff;font-weight:700;font-size:16px;text-decoration:none}
+.upbuy:hover{filter:brightness(.92)}.upbuy:focus-visible{outline:2px solid var(--now);outline-offset:2px}
 </style>
 <script>/* Pollinations sign-in return: keep the one-time code out of the address bar and analytics. */
 (function(){const q=new URLSearchParams(location.search);if(!q.has('state')||!(q.has('code')||q.has('error')))return;
@@ -189,34 +200,35 @@ window.ZOAUTH={code:q.get('code'),error:q.get('error'),state:q.get('state')};
 <body>
 <header>
  <a id="elx" href="https://easylandx.github.io" target="_blank" rel="noopener" title="Visit EasyLandX" aria-label="EasyLandX home"><img src="data:image/jpeg;base64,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" alt="EasyLandX" width="36" height="36"></a>
- <h1><a id="zlink" href="https://easylandx.github.io/zenit" title="Open Zenit" aria-label="Zenit"><svg viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" fill="#8b3ffc"/><g fill="none" stroke="#fff" stroke-width="24" stroke-linecap="round"><rect x="129" y="146" width="256" height="239" rx="52"/><path d="M129 215H385M191 101v62M321 101v62"/></g><circle cx="314" cy="313" r="30" fill="#ffd23f"/></svg><span>Zenit<small>Instant schedule clarity</small></span></a></h1><span id="date"></span>
+ <h1><a id="zlink" href="https://easylandx.github.io/zenpro" title="Open ZenPro" aria-label="ZenPro"><svg viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" fill="#8b3ffc"/><g fill="none" stroke="#fff" stroke-width="24" stroke-linecap="round"><rect x="129" y="146" width="256" height="239" rx="52"/><path d="M129 215H385M191 101v62M321 101v62"/></g><circle cx="314" cy="313" r="30" fill="#ffd23f"/></svg><span>ZenPro<small>Instant schedule clarity</small></span></a></h1><span id="date"></span>
  <a id="clock" href="https://easylandx.github.io/time/" target="_blank" rel="noopener" title="Open the full clock" aria-label="Current time, open the full clock"><i class="d" style="font-style:normal"></i><i class="d" style="font-style:normal"></i><span class="c">:</span><i class="d" style="font-style:normal"></i><i class="d" style="font-style:normal"></i></a>
  <div class="seg" id="lang" role="group" aria-label="Language">
   <a href="#en" hreflang="en" lang="en" aria-current="true" aria-label="English" title="English"><svg viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="60" height="30" fill="#012169"/><path d="M0 0L60 30M60 0L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0L60 30M60 0L0 30" stroke="#c8102e" stroke-width="2.5"/><path d="M30 0V30M0 15H60" stroke="#fff" stroke-width="10"/><path d="M30 0V30M0 15H60" stroke="#c8102e" stroke-width="6"/></svg></a>
   <a href="#es" hreflang="es" lang="es" aria-label="Español" title="Español"><svg viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="60" height="30" fill="#c60b1e"/><rect y="7.5" width="60" height="15" fill="#ffc400"/></svg></a>
  </div>
+ <span id="proactive" hidden title="Your ZenPro features are unlocked on this device">ZenPro Active ✓</span><button id="gopro" type="button" title="See what ZenPro unlocks">⭐ Get ZenPro</button>
  <input id="q" title="Filter every view by title, place, notes or attendee" type="search" placeholder="Search events" aria-label="Search events">
- <button id="helpbtn" data-help="1" title="Help: what Zenit does and why it is so handy" aria-label="Help">?</button>
- <button id="sharewa" type="button" title="Invite a friend to use Zenit on WhatsApp" aria-label="Share Zenit on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#25d366" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></button>
+ <button id="helpbtn" data-help="1" title="Help: what ZenPro does and why it is so handy" aria-label="Help">?</button>
+ <button id="sharewa" type="button" title="Invite a friend to use ZenPro on WhatsApp" aria-label="Share ZenPro on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#25d366" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></button>
  <button id="refresh" title="Reload your latest events from Google Calendar">Refresh</button><button id="pocket" title="Use every feature without Google. Everything is saved in this browser">Pocket Mode</button><button id="iobtn" title="Export or import your events as .ics or .json files">Export / Import</button>
- <button id="theme" title="Switch between light and dark mode">Dark</button><button id="freebtn" title="Find free gaps in the next 7 days and share them">Free time</button><button id="install" title="Add Zenit to your home screen like a real app">Install</button><button id="yearbtn" title="See all 12 months at once, colored by calendar">Year view</button><button id="gear" title="Settings: Google Client ID and saved data">Settings</button>
+ <button id="theme" title="Switch between light and dark mode">Dark</button><button id="freebtn" class="pro-t" title="Find free gaps in the next 7 days and share them">Free time</button><button id="install" title="Add ZenPro to your home screen like a real app">Install</button><button id="yearbtn" class="pro-t" title="See all 12 months at once, colored by calendar">Year view</button><button id="gear" title="Settings: Google Client ID and saved data">Settings</button>
  <button id="askbtn" title="Ask for early access with your Google email">Request access</button>
- <button id="sugbtn" title="Get event ideas for the categories your week is missing">✨ Ideas</button>
+ <button id="sugbtn" class="pro-t" title="Get event ideas for the categories your week is missing">✨ Ideas</button>
  <button id="bulkbtn" title="Select several events and delete them at once">🗑 Bulk delete</button>
- <button id="addbtn" title="Add an event to your calendar. Zenit asks for permission the first time">+ Add event</button>
+ <button id="addbtn" title="Add an event to your calendar. ZenPro asks for permission the first time">+ Add event</button>
  <button id="connect" title="Sign in with Google (read-only by default). Click again to disconnect">Connect Google Calendar</button>
 </header>
-<div id="chat" role="region" aria-label="Chat with Zenit">
- <div id="chath"><span>✨ Zenit</span><small>your calendar assistant</small><button id="voice" type="button" title="Turn Zenit's spoken replies on or off" aria-pressed="true">🔊 Voice on</button><button id="pollen" type="button"></button></div>
+<div id="chat" role="region" aria-label="Chat with ZenPro">
+ <div id="chath"><span class="pro-t">✨ ZenPro</span><small>your calendar assistant</small><button id="voice" type="button" title="Turn ZenPro's spoken replies on or off" aria-pressed="true">🔊 Voice on</button><button id="pollen" type="button"></button></div>
  <div id="chatlog" aria-live="polite"></div>
- <div id="chatchips"><button type="button" title="Ask Zenit about today" data-ask="What do I have today?">Today</button><button type="button" title="Ask Zenit about your week" data-ask="What does my week look like?">This week</button><button type="button" title="Ask Zenit about this month" data-ask="What is coming up this month?">This month</button><button type="button" title="Ask Zenit for a year overview" data-ask="Give me an overview of my year.">This year</button><button type="button" title="Ask Zenit when you are free" data-ask="When am I free this week?">Free time</button></div>
- <form id="chatform"><input id="chatin" title="Type a question about your calendar and press Enter" maxlength="300" autocomplete="off" placeholder="Ask Zenit, or type “lunch with Ana tomorrow 2pm”" aria-label="Message Zenit"><button id="chatsend" title="Send your message to Zenit">Send</button></form>
+ <div id="chatchips"><button type="button" title="Ask ZenPro about today" data-ask="What do I have today?">Today</button><button type="button" title="Ask ZenPro about your week" data-ask="What does my week look like?">This week</button><button type="button" title="Ask ZenPro about this month" data-ask="What is coming up this month?">This month</button><button type="button" title="Ask ZenPro for a year overview" data-ask="Give me an overview of my year.">This year</button><button type="button" title="Ask ZenPro when you are free" data-ask="When am I free this week?">Free time</button></div>
+ <form id="chatform"><input id="chatin" title="Type a question about your calendar and press Enter" maxlength="300" autocomplete="off" placeholder="Ask ZenPro, or type “lunch with Ana tomorrow 2pm”" aria-label="Message ZenPro"><button id="chatsend" title="Send your message to ZenPro">Send</button></form>
 </div>
 <div id="hero"><svg viewBox="0 0 800 100" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
 <circle id="orb" cx="650" cy="40" r="24" fill="#ffd23f"/>
 <path d="M0 75Q150 25 330 75T800 60V100H0Z" fill="#34c3a6"/><path d="M0 92Q220 55 430 88T800 82V100H0Z" fill="#168f86"/>
 <g fill="#ff5d8f"><circle cx="480" cy="72" r="7"/><circle cx="520" cy="82" r="5"/><circle cx="740" cy="68" r="8"/></g>
-<path d="M480 79v16M520 87v9M740 76v18" stroke="#0d5c57" stroke-width="2"/></svg><div id="hrow"><strong id="hello"></strong><span class="hb"><button type="button" data-hb="ideas" title="Get event ideas for the categories your week is missing" aria-label="Get event ideas for the categories your week is missing">✨</button><button type="button" data-hb="add" title="Add an event to your calendar. Zenit asks for permission the first time" aria-label="Add an event to your calendar. Zenit asks for permission the first time">+</button></span></div><div id="next"></div></div>
+<path d="M480 79v16M520 87v9M740 76v18" stroke="#0d5c57" stroke-width="2"/></svg><div id="hrow"><strong id="hello"></strong><span class="hb"><button type="button" class="pro-t" data-hb="ideas" title="Get event ideas for the categories your week is missing" aria-label="Get event ideas for the categories your week is missing">✨</button><button type="button" data-hb="add" title="Add an event to your calendar. ZenPro asks for permission the first time" aria-label="Add an event to your calendar. ZenPro asks for permission the first time">+</button></span></div><div id="next"></div></div>
 <div class="row" id="pills"></div>
 <div class="row"><input id="kw" title="Type a word to highlight matching events and dim the rest" placeholder="Highlight a keyword" aria-label="Highlight a keyword"><span class="row" id="words"></span></div>
 <div id="msg" role="status"></div>
@@ -233,13 +245,13 @@ window.ZOAUTH={code:q.get('code'),error:q.get('error'),state:q.get('state')};
  <div id="slots"></div>
  <div class="row"><button class="on" id="wa" title="Open WhatsApp with your free slots ready to send">Send by WhatsApp</button><button id="copy" title="Copy your free slots as text">Copy</button><span id="copied" role="status"></span></div>
 </dialog>
-<dialog id="how"><h2>Install Zenit</h2><p>iPhone: open this page in Safari, tap Share, then “Add to Home Screen”.
+<dialog id="how"><h2>Install ZenPro</h2><p>iPhone: open this page in Safari, tap Share, then “Add to Home Screen”.
 Android or desktop Chrome: open the browser menu, then choose “Install app” or “Add to Home screen”.</p><button title="Close this window" onclick="this.closest('dialog').close()">Close</button></dialog>
 <dialog id="detail"></dialog>
 <dialog id="bulk" aria-label="Bulk delete">
 <button type="button" onclick="bulk.close()">Close</button>
 <h2>Bulk delete</h2>
-<label>Show<select id="bsrc"><option value="all">All events</option><option value="app">Created with Zenit</option><option value="idea">Titles matching Zenit ideas</option><option value="other">Not tagged by Zenit</option></select></label>
+<label>Show<select id="bsrc"><option value="all">All events</option><option value="app">Created with ZenPro</option><option value="idea">Titles matching ZenPro ideas</option><option value="other">Not tagged by ZenPro</option></select></label>
 <input id="bq" type="search" placeholder="Search events" aria-label="Search events">
 <label>Calendar<select id="bcal"></select></label>
 <div class="row"><label>From<input id="bfrom" type="date"></label><label>To<input id="bto" type="date"></label></div>
@@ -250,54 +262,54 @@ Android or desktop Chrome: open the browser menu, then choose “Install app” 
 </dialog>
 <dialog id="helpdlg" aria-label="Help">
  <button title="Close this window" onclick="this.closest('dialog').close()">Close</button>
- <div data-l="en"><h2>✨ Welcome to Zenit</h2>
- <p>Zenit turns your Google Calendar into one colorful, friendly screen. Today, this week, this month and the whole year, all at a glance, plus a chat assistant that answers in plain words.</p>
+ <div data-l="en"><h2>✨ Welcome to ZenPro</h2>
+ <p>ZenPro turns your Google Calendar into one colorful, friendly screen. Today, this week, this month and the whole year, all at a glance, plus a chat assistant that answers in plain words.</p>
 <div class="feat"><h3>✨ Ideas for your week</h3>
-<p>The most fun part of Zenit. It looks at your next 7 days, notices which parts of life are getting no attention (health, friends, learning, family, hobbies, focus, self-care, errands) and proposes things to do right inside your free gaps. Every category has its own color.</p>
+<p>The most fun part of ZenPro. It looks at your next 7 days, notices which parts of life are getting no attention (health, friends, learning, family, hobbies, focus, self-care, errands) and proposes things to do right inside your free gaps. Every category has its own color.</p>
 <ul>
  <li>Tap <b>✨ Ideas</b>, choose your categories and tap <b>Add</b> on any idea to review it before it is created.</li>
  <li><b>Pick what is missing</b> selects the three categories your week has least of. <b>Shuffle ideas</b> brings new ones. <b>Fill my week</b> adds a random mix from the categories you have selected in one go, and <b>Undo all</b> takes it back.</li>
  <li>After you create an idea you land back on the panel with a confirmation and an Undo, so you can keep going.</li>
  <li>In the chat, just type “ideas”.</li></ul></div>
  <div><h3>What you can do</h3><ul>
-  <li><b>Connect Google Calendar</b>: read-only sign-in by default. Zenit only asks for permission to add events if you tap Add event and approve it.</li>
-  <li><b>Add event</b>: create an event in your real Google Calendar (or in Pocket Mode, saved just in this browser). Type a sentence like “Lunch with Ana Tuesday 2pm”. In the chat just write “dentist Friday 5pm” (the word “add” is optional, and Spanish works too: “comida mañana a las 14:30”) and Zenit creates it right away, no form. Undo removes what you just added.</li>
+  <li><b>Connect Google Calendar</b>: read-only sign-in by default. ZenPro only asks for permission to add events if you tap Add event and approve it.</li>
+  <li><b>Add event</b>: create an event in your real Google Calendar (or in Pocket Mode, saved just in this browser). Type a sentence like “Lunch with Ana Tuesday 2pm”. In the chat just write “dentist Friday 5pm” (the word “add” is optional, and Spanish works too: “comida mañana a las 14:30”) and ZenPro creates it right away, no form. Undo removes what you just added.</li>
   <li><b>Today / Tomorrow / This Week / This Month</b>: four live columns with a “Now” line, countdown to your next event and one-tap video-call join.</li>
   <li><b>Calendar pills</b>: tap a colored pill to hide or show a whole calendar.</li>
   <li><b>Search and keyword highlight</b>: filter events, or highlight a word and dim the rest.</li>
   <li><b>Year view</b>: all 12 months with colored days. Tap a day to see its events.</li>
   <li><b>Free time</b>: finds gaps of 30+ minutes in the next 7 days and sends them by WhatsApp or copy.</li>
-  <li><b>Zenit chat</b>: ask “What do I have today?” or “When am I free?”. It can read replies aloud (Voice on/off). To chat, tap <b>Connect Pollinations</b> once: replies use your own Pollinations balance.</li>
+  <li><b>ZenPro chat</b>: ask “What do I have today?” or “When am I free?”. It can read replies aloud (Voice on/off). To chat, tap <b>Connect Pollinations</b> once: replies use your own Pollinations balance.</li>
   <li><b>Pocket Mode</b>: use every feature without Google. Add, move and delete events and they are saved in this browser. <b>Export / Import</b> backs them up as .ics or .json, or brings in events from another calendar.</li>
   <li><b>Dark / Light</b>, <b>Install</b> as an app, <b>Refresh</b>, <b>Settings</b> and <b>Request access</b> for early access.</li></ul></div>
- <div class="why"><h3>Why Zenit is so convenient</h3><ul>
+ <div class="why"><h3>Why ZenPro is so convenient</h3><ul>
   <li>Everything important in one screen, no clicking through months and weeks.</li>
   <li>Your calendar is saved in your browser, so it shows instantly even after a reload.</li>
   <li>Private by design: no server stores your events, only a short text digest goes to the chat, never your Google token.</li>
   <li>Works on phone, tablet and desktop, and installs like a native app.</li>
   <li>Sharing availability takes two taps instead of ten messages.</li></ul></div>
  <small>Tip: hover over any button to see what it does.</small></div>
- <div data-l="es"><h2>✨ Te damos la bienvenida a Zenit</h2>
- <p>Zenit convierte tu Google Calendar en una pantalla colorida y amable. Hoy, esta semana, este mes y todo el año de un vistazo, además de un asistente de chat que responde con palabras sencillas.</p>
+ <div data-l="es"><h2>✨ Te damos la bienvenida a ZenPro</h2>
+ <p>ZenPro convierte tu Google Calendar en una pantalla colorida y amable. Hoy, esta semana, este mes y todo el año de un vistazo, además de un asistente de chat que responde con palabras sencillas.</p>
 <div class="feat"><h3>✨ Ideas para tu semana</h3>
-<p>La parte más divertida de Zenit. Mira tus próximos 7 días, detecta qué áreas de tu vida se están quedando sin atención (salud, amigos, aprendizaje, familia, aficiones, concentración, autocuidado, recados) y propone planes justo en tus huecos libres. Cada categoría tiene su propio color.</p>
+<p>La parte más divertida de ZenPro. Mira tus próximos 7 días, detecta qué áreas de tu vida se están quedando sin atención (salud, amigos, aprendizaje, familia, aficiones, concentración, autocuidado, recados) y propone planes justo en tus huecos libres. Cada categoría tiene su propio color.</p>
 <ul>
  <li>Pulsa <b>✨ Ideas</b>, elige tus categorías y pulsa <b>Añadir</b> en cualquier idea para revisarla antes de crearla.</li>
  <li><b>Elegir lo que falta</b> selecciona las tres categorías que menos tiene tu semana. <b>Mezclar ideas</b> trae otras nuevas. <b>Llenar mi semana</b> añade de golpe una mezcla al azar de las categorías que tengas seleccionadas, y <b>Deshacer todo</b> la quita.</li>
  <li>Al crear una idea vuelves al panel con una confirmación y un Deshacer, para seguir añadiendo.</li>
  <li>En el chat, escribe “ideas”.</li></ul></div>
  <div><h3>Qué puedes hacer</h3><ul>
-  <li><b>Conectar Google Calendar</b>: inicio de sesión de solo lectura por defecto. Zenit solo pide permiso para añadir eventos si pulsas Añadir evento y lo aceptas.</li>
-  <li><b>Añadir evento</b>: crea un evento en tu Google Calendar real (o, en modo bolsillo, solo en este navegador). Escribe una frase como “Comida con Ana el martes a las 14:00”. En el chat escribe “dentista viernes 17:00” (la palabra “añade” es opcional, también funciona en inglés) y Zenit lo crea al instante, sin formulario. Deshacer elimina lo que acabas de añadir.</li>
+  <li><b>Conectar Google Calendar</b>: inicio de sesión de solo lectura por defecto. ZenPro solo pide permiso para añadir eventos si pulsas Añadir evento y lo aceptas.</li>
+  <li><b>Añadir evento</b>: crea un evento en tu Google Calendar real (o, en modo bolsillo, solo en este navegador). Escribe una frase como “Comida con Ana el martes a las 14:00”. En el chat escribe “dentista viernes 17:00” (la palabra “añade” es opcional, también funciona en inglés) y ZenPro lo crea al instante, sin formulario. Deshacer elimina lo que acabas de añadir.</li>
   <li><b>Hoy / Mañana / Esta semana / Este mes</b>: cuatro columnas en vivo con una línea de “Ahora”, cuenta atrás hasta tu próximo evento y acceso con un toque a la videollamada.</li>
   <li><b>Etiquetas de calendario</b>: pulsa una etiqueta de color para ocultar o mostrar un calendario entero.</li>
   <li><b>Búsqueda y resaltado de palabras</b>: filtra eventos, o resalta una palabra y atenúa el resto.</li>
   <li><b>Vista anual</b>: los 12 meses con los días coloreados. Pulsa un día para ver sus eventos.</li>
   <li><b>Tiempo libre</b>: encuentra huecos de 30 minutos o más en los próximos 7 días y los envía por WhatsApp o los copia.</li>
-  <li><b>Chat de Zenit</b>: pregunta “¿Qué tengo hoy?” o “¿Cuándo estoy libre?”. Puede leer las respuestas en voz alta (Voz activada/desactivada). Para chatear, pulsa <b>Conectar Pollinations</b> una vez: las respuestas usan tu propio saldo de Pollinations.</li>
+  <li><b>Chat de ZenPro</b>: pregunta “¿Qué tengo hoy?” o “¿Cuándo estoy libre?”. Puede leer las respuestas en voz alta (Voz activada/desactivada). Para chatear, pulsa <b>Conectar Pollinations</b> una vez: las respuestas usan tu propio saldo de Pollinations.</li>
   <li><b>Modo bolsillo</b>: usa todas las funciones sin Google. Añade, mueve y borra eventos y se guardan en este navegador. <b>Exportar / Importar</b> los copia como .ics o .json, o trae eventos de otro calendario.</li>
   <li><b>Oscuro / Claro</b>, <b>Instalar</b> como app, <b>Actualizar</b>, <b>Ajustes</b> y <b>Solicitar acceso</b> para el acceso anticipado.</li></ul></div>
- <div class="why"><h3>Por qué Zenit es tan cómodo</h3><ul>
+ <div class="why"><h3>Por qué ZenPro es tan cómodo</h3><ul>
   <li>Todo lo importante en una sola pantalla, sin navegar por meses y semanas.</li>
   <li>Tu calendario se guarda en tu navegador, así que aparece al instante incluso tras recargar.</li>
   <li>Privado por diseño: ningún servidor guarda tus eventos; al chat solo va un breve resumen de texto, nunca tu token de Google.</li>
@@ -307,19 +319,19 @@ Android or desktop Chrome: open the browser menu, then choose “Install app” 
 </dialog>
 <dialog id="ask" aria-label="Request access">
  <h2>Request access</h2>
- <p>Zenit is in early access. Enter the Google account email that has your calendar and you will be added soon. Then press Connect Google Calendar.</p>
+ <p>ZenPro is in early access. Enter the Google account email that has your calendar and you will be added soon. Then press Connect Google Calendar.</p>
  <p>When Google shows “hasn’t verified this app”, tap Advanced, then Go to Zenit.</p>
  <input id="askmail" type="email" inputmode="email" autocomplete="email" placeholder="you@gmail.com" aria-label="Google account email">
  <input id="asknote" maxlength="200" placeholder="Note (optional)" aria-label="Note">
  <input id="askhp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px">
- <small>Only used to give you access to Zenit.</small>
+ <small>Only used to give you access to ZenPro.</small>
  <div class="row"><button class="on" id="askgo" title="Send your access request">Send request</button><button title="Close this window" onclick="ask.close()">Close</button></div>
  <div id="askmsg" role="status"></div>
 </dialog>
 <dialog id="needcon" aria-label="Connect your calendar">
  <h2>Connect your calendar first</h2>
  <p>To add events or get ideas, connect Google Calendar, or use Pocket Mode: no Google needed, everything saved in this browser.</p>
- <div class="row"><button class="on" id="needgo" type="button" title="Sign in with Google">Connect Google Calendar</button><button id="needpocket" type="button" title="Use Zenit without Google, saved in this browser">Pocket Mode</button><button type="button" title="Close this window" onclick="needcon.close()">Close</button></div>
+ <div class="row"><button class="on" id="needgo" type="button" title="Sign in with Google">Connect Google Calendar</button><button id="needpocket" type="button" title="Use ZenPro without Google, saved in this browser">Pocket Mode</button><button type="button" title="Close this window" onclick="needcon.close()">Close</button></div>
 </dialog>
 <dialog id="shcard" aria-label="Share today">
  <div class="row"><h2 style="margin-right:auto">Share today</h2><button type="button" title="Close this window" onclick="shcard.close()">Close</button></div>
@@ -329,7 +341,7 @@ Android or desktop Chrome: open the browser menu, then choose “Install app” 
 </dialog>
 <dialog id="sug" aria-label="Event ideas">
  <div class="row"><h2 style="margin-right:auto">✨ Ideas for your week</h2><button type="button" title="Close this window" onclick="sug.close()">Close</button></div>
- <small>Zenit checks what your next 7 days are missing and fits ideas into your free gaps. Choose categories, then tap Add to review an idea before it is created.</small>
+ <small>ZenPro checks what your next 7 days are missing and fits ideas into your free gaps. Choose categories, then tap Add to review an idea before it is created.</small>
  <div id="sugdone" role="status"></div>
  <div id="sugcats"></div>
  <div class="row"><button id="sugneg" type="button" title="Select the categories your week has least of">Pick what is missing</button><button id="sugshuf" type="button" title="Show different ideas and times">🎲 Shuffle ideas</button><button id="sugrand" type="button" title="Add random ideas from the selected categories to your next 7 days, in your free gaps. You can undo them all">⚡ Fill my week</button><button id="sugnext" type="button" title="Add random ideas from the selected categories to next week (Monday to Sunday), in your free gaps. You can undo them all">📅 Fill next week</button><button id="sugmonth" type="button" title="Add one random idea per day from the selected categories to the rest of this month, in your free gaps. You can undo them all">🗓️ Fill my month</button><button id="sugnextmonth" type="button" title="Add one random idea per day from the selected categories to next month, in your free gaps. You can undo them all">🗓️ Fill next month</button></div>
@@ -340,7 +352,7 @@ Android or desktop Chrome: open the browser menu, then choose “Install app” 
   <h2>Add event</h2>
   <div id="aquickrow">
    <label>Quick add<input id="aquick" maxlength="200" autocomplete="off" placeholder="Lunch with Ana Tuesday 2pm" aria-label="Quick add in plain words"></label>
-   <button id="aquickgo" type="button" title="Read the sentence and create the event">Quick add</button>
+   <button id="aquickgo" class="pro-t" type="button" title="Read the sentence and create the event">Quick add</button>
    <small>Or fill in the details below.</small>
   </div>
   <label>Title<input id="atitle" maxlength="200" autocomplete="off" placeholder="What is it?"></label>
@@ -353,7 +365,7 @@ Android or desktop Chrome: open the browser menu, then choose “Install app” 
   <label class="chk" id="ameetrow"><input id="ameet" type="checkbox"> Add a Google Meet link</label>
   <small id="anote"></small>
   <div id="aerr" role="alert"></div>
-  <div class="row"><button class="on" id="acreate" type="button" title="Create the event">Create event</button><button id="aideas" type="button" title="Get event ideas for the categories your week is missing">✨ Ideas</button><button type="button" title="Close this window" onclick="add.close()">Close</button></div>
+  <div class="row"><button class="on" id="acreate" type="button" title="Create the event">Create event</button><button id="aideas" class="pro-t" type="button" title="Get event ideas for the categories your week is missing">✨ Ideas</button><button type="button" title="Close this window" onclick="add.close()">Close</button></div>
  </div>
  <div id="adone" hidden></div>
 </dialog>
@@ -367,8 +379,25 @@ Android or desktop Chrome: open the browser menu, then choose “Install app” 
  <input id="ifile" type="file" hidden>
  <div id="iomsg" role="status"></div>
 </dialog>
+<dialog id="upgrade" aria-label="Upgrade to ZenPro">
+ <div class="row"><h2 style="margin-right:auto">⭐ ZenPro</h2><button type="button" title="Close this window" onclick="upgrade.close()">Close</button></div>
+ <p id="upfeat" hidden></p>
+ <p>ZenPro unlocks the smartest parts of the app:</p>
+ <ul>
+  <li><b>✨ Ideas for your week</b>: pick what is missing, shuffle, fill my week, undo all.</li>
+  <li><b>Natural-language quick add</b>: “Lunch with Ana Tuesday 2pm”.</li>
+  <li><b>AI chat and voice readout</b> for your calendar.</li>
+  <li><b>Year view</b>: all 12 months, colored by day.</li>
+  <li><b>Free time finder</b> with WhatsApp and copy sharing.</li>
+ </ul>
+ <a class="upbuy" id="upbuy" href="https://buy.stripe.com/cNi9AS2DZeth86W03C0Jq0i" target="_blank" rel="noopener" title="Open the secure ZenPro checkout in a new tab">Get ZenPro</a>
+ <div><h3>Already have an unlock code?</h3>
+  <div class="row"><input id="upcode" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ZENPRO-XXXX" aria-label="Enter your unlock code" style="flex:1;min-width:0"><button class="on" id="upgo" type="button" title="Unlock ZenPro with your code">Activate</button></div>
+  <div id="upmsg" role="status" style="margin-top:8px;color:var(--now)"></div></div>
+</dialog>
 <dialog id="settings">
  <h2>Settings</h2>
+ <div class="row"><b id="setpro"></b><button id="setgo" type="button" class="on" title="See what ZenPro unlocks">Unlock ZenPro</button></div>
  <label>Google OAuth Client ID<input id="cid" spellcheck="false"></label>
  <p>Saved only in this browser. Leave empty to use the default.</p>
  <p>Your calendar is also saved in this browser so it shows after a reload. On a shared device, forget it when you finish.</p>
@@ -382,7 +411,7 @@ Android or desktop Chrome: open the browser menu, then choose “Install app” 
 /* TOKEN FLOW (all client-side, no server, no client secret)
  1. "Connect" asks Google Identity Services (GIS) for an access token in a Google popup.
  2. GIS returns a short-lived token (about 1 hour) with read-only calendar scope.
-    Only when you press "Add event" does Zenit ask for the extra calendar.events scope (incremental consent).
+    Only when you press "Add event" does ZenPro ask for the extra calendar.events scope (incremental consent).
  3. The token lives only in the `token` variable. It is never stored, so a reload signs you out here.
     Your calendars and this year's events ARE saved in localStorage, so they still show after a reload.
  4. Each API call sends it as "Authorization: Bearer <token>" directly to googleapis.com.
@@ -393,36 +422,37 @@ const WRITE_SCOPE='https://www.googleapis.com/auth/calendar.events'; // asked on
 const API='https://www.googleapis.com/calendar/v3/';
 let canWrite=false,lastMade=null;
 const $=s=>document.querySelector(s);
-const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
+const SP='zenpro_',K=k=>String(k).startsWith(SP)?k:SP+k; // every key lives under zenpro_ so it never mixes with other apps on easylandx.github.io
+const store={get(k){try{return localStorage.getItem(K(k))}catch{return null}},set(k,v){try{localStorage.setItem(K(k),v)}catch{}}};
 let token=null,pocket=false,real={cals:[],events:[]},data=real,word='',shown=[],loadId=0;
 let hidden=new Set;try{hidden=new Set(JSON.parse(store.get('hidden')||'[]'))}catch{}
 
 const ES={
 "Instant schedule clarity":"Claridad al instante",
 "Open the full clock":"Abrir el reloj completo","Current time, open the full clock":"Hora actual, abrir el reloj completo",
-"Created by":"Creado por","Visit EasyLandX":"Visita EasyLandX","EasyLandX home":"Inicio de EasyLandX","Open Zenit":"Abrir Zenit","Language":"Idioma",
+"Created by":"Creado por","Visit EasyLandX":"Visita EasyLandX","EasyLandX home":"Inicio de EasyLandX","Open ZenPro":"Abrir ZenPro","Language":"Idioma",
 "Filter every view by title, place, notes or attendee":"Filtra todas las vistas por título, lugar, notas o asistente","Search events":"Buscar eventos",
-"Help: what Zenit does and why it is so handy":"Ayuda: qué hace Zenit y por qué es tan práctico","Help":"Ayuda",
-"Invite a friend to use Zenit on WhatsApp":"Invita a un amigo a usar Zenit por WhatsApp","Share Zenit on WhatsApp":"Compartir Zenit por WhatsApp",
-"🗑 Bulk delete":"🗑 Borrar varios","Bulk delete":"Borrar varios","Select several events and delete them at once":"Selecciona varios eventos y bórralos a la vez","Show":"Mostrar","All events":"Todos los eventos","Created with Zenit":"Creados con Zenit","Titles matching Zenit ideas":"Títulos que coinciden con ideas de Zenit","Not tagged by Zenit":"Sin etiqueta de Zenit","To":"Hasta","Sort":"Orden","By event date":"Por fecha del evento","Recently created first":"Creados recientemente primero","Select all shown":"Seleccionar todos los mostrados","Tap again to delete {0}":"Pulsa otra vez para borrar {0}","Delete {0} selected":"Borrar {0} seleccionados","repeats (this date only)":"se repite (solo esta fecha)","created {0}":"creado {0}","No events match.":"Ningún evento coincide.","All calendars":"Todos los calendarios","Deleting {0} of {1}…":"Borrando {0} de {1}…","Deleted {0} events.":"{0} eventos borrados.","Restored {0} events.":"{0} eventos restaurados.","Previous":"Anterior","Next":"Siguiente","Connect to load these dates.":"Conecta para cargar estas fechas.","Back":"Volver","Refresh":"Actualizar","Reload your latest events from Google Calendar":"Recarga tus últimos eventos de Google Calendar",
+"Help: what ZenPro does and why it is so handy":"Ayuda: qué hace ZenPro y por qué es tan práctico","Help":"Ayuda",
+"Invite a friend to use ZenPro on WhatsApp":"Invita a un amigo a usar ZenPro por WhatsApp","Share ZenPro on WhatsApp":"Compartir ZenPro por WhatsApp",
+"🗑 Bulk delete":"🗑 Borrar varios","Bulk delete":"Borrar varios","Select several events and delete them at once":"Selecciona varios eventos y bórralos a la vez","Show":"Mostrar","All events":"Todos los eventos","Created with ZenPro":"Creados con ZenPro","Titles matching ZenPro ideas":"Títulos que coinciden con ideas de ZenPro","Not tagged by ZenPro":"Sin etiqueta de ZenPro","To":"Hasta","Sort":"Orden","By event date":"Por fecha del evento","Recently created first":"Creados recientemente primero","Select all shown":"Seleccionar todos los mostrados","Tap again to delete {0}":"Pulsa otra vez para borrar {0}","Delete {0} selected":"Borrar {0} seleccionados","repeats (this date only)":"se repite (solo esta fecha)","created {0}":"creado {0}","No events match.":"Ningún evento coincide.","All calendars":"Todos los calendarios","Deleting {0} of {1}…":"Borrando {0} de {1}…","Deleted {0} events.":"{0} eventos borrados.","Restored {0} events.":"{0} eventos restaurados.","Previous":"Anterior","Next":"Siguiente","Connect to load these dates.":"Conecta para cargar estas fechas.","Back":"Volver","Refresh":"Actualizar","Reload your latest events from Google Calendar":"Recarga tus últimos eventos de Google Calendar",
 "Pocket Mode":"Modo bolsillo","Use every feature without Google. Everything is saved in this browser":"Usa todas las funciones sin Google. Todo se guarda en este navegador",
 "Dark":"Oscuro","Light":"Claro","Switch between light and dark mode":"Cambiar entre modo claro y oscuro",
 "Free time":"Tiempo libre","Find free gaps in the next 7 days and share them":"Encuentra huecos libres en los próximos 7 días y compártelos",
-"Install":"Instalar","Add Zenit to your home screen like a real app":"Añade Zenit a tu pantalla de inicio como una app",
+"Install":"Instalar","Add ZenPro to your home screen like a real app":"Añade ZenPro a tu pantalla de inicio como una app",
 "Year view":"Vista anual","See all 12 months at once, colored by calendar":"Ve los 12 meses a la vez, coloreados por calendario",
 "Settings":"Ajustes","Settings: Google Client ID and saved data":"Ajustes: ID de cliente de Google y datos guardados",
 "Request access":"Solicitar acceso","Ask for early access with your Google email":"Pide acceso anticipado con tu correo de Google",
 "Get event ideas for the categories your week is missing":"Recibe ideas de eventos para las categorías que le faltan a tu semana",
-"+ Add event":"+ Añadir evento","Add an event to your calendar. Zenit asks for permission the first time":"Añade un evento a tu calendario. Zenit pide permiso la primera vez",
+"+ Add event":"+ Añadir evento","Add an event to your calendar. ZenPro asks for permission the first time":"Añade un evento a tu calendario. ZenPro pide permiso la primera vez",
 "Connect Google Calendar":"Conectar Google Calendar","Disconnect":"Desconectar","Sign in with Google (read-only by default). Click again to disconnect":"Inicia sesión con Google (solo lectura por defecto). Pulsa de nuevo para desconectar","Sign in with Google":"Iniciar sesión con Google",
-"Chat with Zenit":"Chat con Zenit","your calendar assistant":"tu asistente de calendario",
-"🔊 Voice on":"🔊 Voz activada","🔇 Voice off":"🔇 Voz desactivada","Turn Zenit's spoken replies on or off":"Activa o desactiva las respuestas habladas de Zenit",
-"Today":"Hoy","Ask Zenit about today":"Pregunta a Zenit por hoy","This week":"Esta semana","Ask Zenit about your week":"Pregunta a Zenit por tu semana",
-"This month":"Este mes","Ask Zenit about this month":"Pregunta a Zenit por este mes","This year":"Este año","Ask Zenit for a year overview":"Pide a Zenit un resumen del año","Ask Zenit when you are free":"Pregunta a Zenit cuándo estás libre",
+"Chat with ZenPro":"Chat con ZenPro","your calendar assistant":"tu asistente de calendario",
+"🔊 Voice on":"🔊 Voz activada","🔇 Voice off":"🔇 Voz desactivada","Turn ZenPro's spoken replies on or off":"Activa o desactiva las respuestas habladas de ZenPro",
+"Today":"Hoy","Ask ZenPro about today":"Pregunta a ZenPro por hoy","This week":"Esta semana","Ask ZenPro about your week":"Pregunta a ZenPro por tu semana",
+"This month":"Este mes","Ask ZenPro about this month":"Pregunta a ZenPro por este mes","This year":"Este año","Ask ZenPro for a year overview":"Pide a ZenPro un resumen del año","Ask ZenPro when you are free":"Pregunta a ZenPro cuándo estás libre",
 "What do I have today?":"¿Qué tengo hoy?","What does my week look like?":"¿Cómo es mi semana?","What is coming up this month?":"¿Qué tengo próximamente este mes?","Give me an overview of my year.":"Dame un resumen de mi año.","When am I free this week?":"¿Cuándo estoy libre esta semana?",
 "Type a question about your calendar and press Enter":"Escribe una pregunta sobre tu calendario y pulsa Intro",
-"Ask Zenit, or type “lunch with Ana tomorrow 2pm”":"Pregunta a Zenit, o escribe “comida con Ana mañana a las 14:00”",
-"Message Zenit":"Mensaje a Zenit","Send your message to Zenit":"Envía tu mensaje a Zenit","Send":"Enviar",
+"Ask ZenPro, or type “lunch with Ana tomorrow 2pm”":"Pregunta a ZenPro, o escribe “comida con Ana mañana a las 14:00”",
+"Message ZenPro":"Mensaje a ZenPro","Send your message to ZenPro":"Envía tu mensaje a ZenPro","Send":"Enviar",
 "Type a word to highlight matching events and dim the rest":"Escribe una palabra para resaltar los eventos que coinciden y atenuar el resto","Highlight a keyword":"Resaltar una palabra",
 "Undo last added event":"Deshacer último evento añadido","Remove the event you just added":"Elimina el evento que acabas de añadir","Undo":"Deshacer",
 "Show today":"Mostrar hoy","Tomorrow":"Mañana","Show tomorrow":"Mostrar mañana","This Week":"Esta semana","Show this week":"Mostrar esta semana","Month":"Mes","Week":"Semana","This Month":"Este mes","Show this month":"Mostrar este mes",
@@ -430,13 +460,13 @@ const ES={
 "Free time, next 7 days":"Tiempo libre, próximos 7 días","From":"De","to":"a",
 "Gaps of 30 minutes or more, based on the calendars switched on. All-day events don’t block time. Untick days you don’t want to share.":"Huecos de 30 minutos o más, según los calendarios activados. Los eventos de todo el día no bloquean tiempo. Desmarca los días que no quieras compartir.",
 "Send by WhatsApp":"Enviar por WhatsApp","Open WhatsApp with your free slots ready to send":"Abre WhatsApp con tus huecos libres listos para enviar","Copy":"Copiar","Copy your free slots as text":"Copia tus huecos libres como texto",
-"Install Zenit":"Instalar Zenit","iPhone: open this page in Safari, tap Share, then “Add to Home Screen”. Android or desktop Chrome: open the browser menu, then choose “Install app” or “Add to Home screen”.":"iPhone: abre esta página en Safari, pulsa Compartir y luego “Añadir a pantalla de inicio”. Android o Chrome de escritorio: abre el menú del navegador y elige “Instalar app” o “Añadir a pantalla de inicio”.",
-"Zenit is in early access. Enter the Google account email that has your calendar and you will be added soon. Then press Connect Google Calendar.":"Zenit está en acceso anticipado. Escribe el correo de la cuenta de Google que tiene tu calendario y te añadiremos pronto. Después pulsa Conectar Google Calendar.",
+"Install ZenPro":"Instalar ZenPro","iPhone: open this page in Safari, tap Share, then “Add to Home Screen”. Android or desktop Chrome: open the browser menu, then choose “Install app” or “Add to Home screen”.":"iPhone: abre esta página en Safari, pulsa Compartir y luego “Añadir a pantalla de inicio”. Android o Chrome de escritorio: abre el menú del navegador y elige “Instalar app” o “Añadir a pantalla de inicio”.",
+"ZenPro is in early access. Enter the Google account email that has your calendar and you will be added soon. Then press Connect Google Calendar.":"ZenPro está en acceso anticipado. Escribe el correo de la cuenta de Google que tiene tu calendario y te añadiremos pronto. Después pulsa Conectar Google Calendar.",
 "When Google shows “hasn’t verified this app”, tap Advanced, then Go to Zenit.":"Cuando Google muestre “Google no ha verificado esta aplicación”, pulsa Configuración avanzada y luego Ir a Zenit.",
-"Google account email":"Correo de la cuenta de Google","Note (optional)":"Nota (opcional)","Note":"Nota","Only used to give you access to Zenit.":"Solo se usa para darte acceso a Zenit.","Send request":"Enviar solicitud","Send your access request":"Envía tu solicitud de acceso",
-"Connect your calendar first":"Primero conecta tu calendario","Connect your calendar":"Conecta tu calendario","To add events or get ideas, connect Google Calendar, or use Pocket Mode: no Google needed, everything saved in this browser.":"Para añadir eventos o recibir ideas, conecta Google Calendar o usa el modo bolsillo: sin Google y con todo guardado en este navegador.","Use Zenit without Google, saved in this browser":"Usa Zenit sin Google, guardado en este navegador",
+"Google account email":"Correo de la cuenta de Google","Note (optional)":"Nota (opcional)","Note":"Nota","Only used to give you access to ZenPro.":"Solo se usa para darte acceso a ZenPro.","Send request":"Enviar solicitud","Send your access request":"Envía tu solicitud de acceso",
+"Connect your calendar first":"Primero conecta tu calendario","Connect your calendar":"Conecta tu calendario","To add events or get ideas, connect Google Calendar, or use Pocket Mode: no Google needed, everything saved in this browser.":"Para añadir eventos o recibir ideas, conecta Google Calendar o usa el modo bolsillo: sin Google y con todo guardado en este navegador.","Use ZenPro without Google, saved in this browser":"Usa ZenPro sin Google, guardado en este navegador",
 "✨ Ideas for your week":"✨ Ideas para tu semana","Event ideas":"Ideas de eventos",
-"Zenit checks what your next 7 days are missing and fits ideas into your free gaps. Choose categories, then tap Add to review an idea before it is created.":"Zenit comprueba qué les falta a tus próximos 7 días y encaja ideas en tus huecos libres. Elige categorías y pulsa Añadir para revisar una idea antes de crearla.",
+"ZenPro checks what your next 7 days are missing and fits ideas into your free gaps. Choose categories, then tap Add to review an idea before it is created.":"ZenPro comprueba qué les falta a tus próximos 7 días y encaja ideas en tus huecos libres. Elige categorías y pulsa Añadir para revisar una idea antes de crearla.",
 "Pick what is missing":"Elegir lo que falta","Select the categories your week has least of":"Selecciona las categorías que menos tiene tu semana","🎲 Shuffle ideas":"🎲 Mezclar ideas","Show different ideas and times":"Muestra otras ideas y horarios",
 "Add event":"Añadir evento","Quick add":"Añadir rápido","Quick add in plain words":"Añadir rápido con palabras sencillas","Lunch with Ana Tuesday 2pm":"Comida con Ana el martes a las 14:00","Read the sentence and create the event":"Lee la frase y crea el evento","Or fill in the details below.":"O rellena los detalles abajo.",
 "Title":"Título","What is it?":"¿Qué es?","Calendar":"Calendario","Which calendar to add the event to":"A qué calendario añadir el evento","Date":"Fecha","All day":"Todo el día","Place (optional)":"Lugar (opcional)","Notes (optional)":"Notas (opcional)","Add a Google Meet link":"Añadir un enlace de Google Meet","Create event":"Crear evento","Create the event":"Crea el evento",
@@ -468,15 +498,15 @@ const ES={
 "Now: {0} · {1} left":"Ahora: {0} · quedan {1}","{0} in {1}":"{0} en {1}","{0} in {1} day":"{0} en {1} día","{0} in {1} days":"{0} en {1} días","Join":"Unirse",
 "Connect Google Calendar or try Pocket Mode first.":"Primero conecta Google Calendar o prueba el modo bolsillo.","No free gaps in these hours.":"No hay huecos libres en este horario.",
 "I’m free:":"Estoy libre:","Nothing selected.":"Nada seleccionado.","Copied.":"Copiado.","Could not copy.":"No se pudo copiar.",
-"Hi! I use Zenit to see my whole schedule at a glance: instant schedule clarity for Google Calendar. Try it here: https://easylandx.github.io/zenit/":"¡Hola! Uso Zenit para ver toda mi agenda de un vistazo: claridad al instante para Google Calendar. Pruébalo aquí: https://easylandx.github.io/zenit/",
+"Hi! I use ZenPro to see my whole schedule at a glance: instant schedule clarity for Google Calendar. Try it here: https://easylandx.github.io/zenpro/":"¡Hola! Uso ZenPro para ver toda mi agenda de un vistazo: claridad al instante para Google Calendar. Pruébalo aquí: https://easylandx.github.io/zenpro/",
 "Enter a valid email.":"Escribe un correo válido.","Requests are not set up yet.":"Las solicitudes aún no están configuradas.","Please wait a moment before sending again.":"Espera un momento antes de volver a enviar.",
 "Request sent. Once you are added, press Connect Google Calendar.":"Solicitud enviada. Cuando te añadamos, pulsa Conectar Google Calendar.","Could not send. Check your connection and try again.":"No se pudo enviar. Revisa tu conexión e inténtalo de nuevo.",
 "No calendar you can add to was found. Press Refresh and try again.":"No se encontró ningún calendario en el que puedas añadir. Pulsa Actualizar e inténtalo de nuevo.",
 "Pocket Mode: this event is saved in this browser and never sent to Google.":"Modo bolsillo: este evento se guarda en este navegador y nunca se envía a Google.","The event will be added to your Google Calendar.":"El evento se añadirá a tu Google Calendar.",
-"First time: Google will ask you to allow adding events. Zenit only changes events when you add, move or delete them here, and Undo reverses it.":"Primera vez: Google te pedirá permiso para añadir eventos. Zenit solo cambia eventos cuando los añades, mueves o eliminas aquí, y Deshacer lo revierte.",
+"First time: Google will ask you to allow adding events. ZenPro only changes events when you add, move or delete them here, and Undo reverses it.":"Primera vez: Google te pedirá permiso para añadir eventos. ZenPro solo cambia eventos cuando los añades, mueves o eliminas aquí, y Deshacer lo revierte.",
 "Give the event a title.":"Ponle un título al evento.","Choose a date.":"Elige una fecha.","Choose a start and end time.":"Elige una hora de inicio y de fin.","The end must be after the start.":"El fin debe ser posterior al inicio.",
 "Permission to add events was not granted. Try again and allow it.":"No se concedió permiso para añadir eventos. Inténtalo de nuevo y acéptalo.","Allow pop-ups for this site, then try again.":"Permite las ventanas emergentes de este sitio e inténtalo de nuevo.","Permission was not completed.":"No se completó el permiso.",
-"Zenit does not have permission to add events yet. Press the button again and allow it.":"Zenit aún no tiene permiso para añadir eventos. Vuelve a pulsar el botón y acéptalo.",
+"ZenPro does not have permission to add events yet. Press the button again and allow it.":"ZenPro aún no tiene permiso para añadir eventos. Vuelve a pulsar el botón y acéptalo.",
 "Choose a calendar.":"Elige un calendario.","Type something like “Lunch with Ana Tuesday 2pm”.":"Escribe algo como “Comida con Ana el martes a las 14:00”.","Event removed.":"Evento eliminado.",
 "Added ✓":"Añadido ✓","Saved in this browser (Pocket Mode).":"Guardado en este navegador (modo bolsillo).","Remove this event again":"Quita este evento otra vez","Add another":"Añadir otro","Add another event":"Añadir otro evento","Get more event ideas":"Recibe más ideas de eventos",
 "Add":"Añadir","Review and add this event":"Revisa y añade este evento","Remove {0} ideas":"Quitar ideas de {0}","Add {0} ideas":"Añadir ideas de {0}","{0} this week":"{0} esta semana","nothing yet":"nada todavía",
@@ -489,10 +519,10 @@ const ES={
 "Visit a museum":"Visitar un museo","Photo walk":"Paseo fotográfico","Play music":"Tocar música","Cinema":"Cine","Draw or paint":"Dibujar o pintar",
 "Deep work block":"Bloque de trabajo profundo","Weekly review":"Revisión semanal","Plan next week":"Planear la próxima semana","Inbox zero":"Bandeja de entrada a cero",
 "Meditation":"Meditación","Quiet reading time":"Rato tranquilo de lectura","Quiet cup of tea":"Té tranquilo","Screen-free hour":"Una hora sin pantallas","Massage":"Masaje",
-"⚡ Fill my week":"⚡ Llenar mi semana","📅 Fill next week":"📅 Llenar la próxima semana","Could not share the image.":"No se pudo compartir la imagen.","Image copied. In WhatsApp, tap and hold the message box and choose Paste.":"Imagen copiada. En WhatsApp, mantén pulsado el cuadro de mensaje y elige Pegar.","Image copied. In WhatsApp, press {0} to paste it in the chat.":"Imagen copiada. En WhatsApp, pulsa {0} para pegarla en el chat.","Image saved. Attach it in WhatsApp.":"Imagen guardada. Adjúntala en WhatsApp.","Share today's plan on WhatsApp":"Compartir el plan de hoy en WhatsApp","Share today":"Compartir hoy","Share today's plan":"Compartir el plan de hoy","📤 Share image":"📤 Compartir imagen","💾 Save image":"💾 Guardar imagen","Hide event titles":"Ocultar títulos","Busy":"Ocupado","+{0} more":"+{0} más","My day with Zenit":"Mi día con Zenit","On a computer, save the image and attach it in WhatsApp.":"En el ordenador, guarda la imagen y adjúntala en WhatsApp.","🗓️ Fill my month":"🗓️ Llenar mi mes","🗓️ Fill next month":"🗓️ Llenar el próximo mes","Add one random idea per day from the selected categories to the rest of this month, in your free gaps. You can undo them all":"Añade una idea al azar por día de las categorías seleccionadas al resto de este mes, en tus huecos libres. Puedes deshacerlas todas","Add one random idea per day from the selected categories to next month, in your free gaps. You can undo them all":"Añade una idea al azar por día de las categorías seleccionadas al próximo mes, en tus huecos libres. Puedes deshacerlas todas","Added {0} ideas to your month ✓":"Se han añadido {0} ideas a tu mes ✓","Added {0} ideas to next month ✓":"Se han añadido {0} ideas al próximo mes ✓","Nothing fit in your free gaps this month.":"No cabe nada en tus huecos libres este mes.","Nothing fit in your free gaps next month.":"No cabe nada en tus huecos libres el próximo mes.","Add random ideas from the selected categories to next week (Monday to Sunday), in your free gaps. You can undo them all":"Añade ideas al azar de las categorías seleccionadas a la próxima semana (de lunes a domingo), en tus huecos libres. Puedes deshacerlas todas","Added {0} ideas to next week ✓":"Se han añadido {0} ideas a la próxima semana ✓","Nothing fit in your free gaps next week.":"No cabe nada en tus huecos libres la próxima semana.","Add random ideas from the selected categories to your next 7 days, in your free gaps. You can undo them all":"Añade ideas al azar de las categorías seleccionadas a tus próximos 7 días, en tus huecos libres. Puedes deshacerlas todas",
+"⚡ Fill my week":"⚡ Llenar mi semana","📅 Fill next week":"📅 Llenar la próxima semana","Could not share the image.":"No se pudo compartir la imagen.","Image copied. In WhatsApp, tap and hold the message box and choose Paste.":"Imagen copiada. En WhatsApp, mantén pulsado el cuadro de mensaje y elige Pegar.","Image copied. In WhatsApp, press {0} to paste it in the chat.":"Imagen copiada. En WhatsApp, pulsa {0} para pegarla en el chat.","Image saved. Attach it in WhatsApp.":"Imagen guardada. Adjúntala en WhatsApp.","Share today's plan on WhatsApp":"Compartir el plan de hoy en WhatsApp","Share today":"Compartir hoy","Share today's plan":"Compartir el plan de hoy","📤 Share image":"📤 Compartir imagen","💾 Save image":"💾 Guardar imagen","Hide event titles":"Ocultar títulos","Busy":"Ocupado","+{0} more":"+{0} más","My day with ZenPro":"Mi día con ZenPro","On a computer, save the image and attach it in WhatsApp.":"En el ordenador, guarda la imagen y adjúntala en WhatsApp.","🗓️ Fill my month":"🗓️ Llenar mi mes","🗓️ Fill next month":"🗓️ Llenar el próximo mes","Add one random idea per day from the selected categories to the rest of this month, in your free gaps. You can undo them all":"Añade una idea al azar por día de las categorías seleccionadas al resto de este mes, en tus huecos libres. Puedes deshacerlas todas","Add one random idea per day from the selected categories to next month, in your free gaps. You can undo them all":"Añade una idea al azar por día de las categorías seleccionadas al próximo mes, en tus huecos libres. Puedes deshacerlas todas","Added {0} ideas to your month ✓":"Se han añadido {0} ideas a tu mes ✓","Added {0} ideas to next month ✓":"Se han añadido {0} ideas al próximo mes ✓","Nothing fit in your free gaps this month.":"No cabe nada en tus huecos libres este mes.","Nothing fit in your free gaps next month.":"No cabe nada en tus huecos libres el próximo mes.","Add random ideas from the selected categories to next week (Monday to Sunday), in your free gaps. You can undo them all":"Añade ideas al azar de las categorías seleccionadas a la próxima semana (de lunes a domingo), en tus huecos libres. Puedes deshacerlas todas","Added {0} ideas to next week ✓":"Se han añadido {0} ideas a la próxima semana ✓","Nothing fit in your free gaps next week.":"No cabe nada en tus huecos libres la próxima semana.","Add random ideas from the selected categories to your next 7 days, in your free gaps. You can undo them all":"Añade ideas al azar de las categorías seleccionadas a tus próximos 7 días, en tus huecos libres. Puedes deshacerlas todas",
 "Adding ideas to your calendar…":"Añadiendo ideas a tu calendario…","Added {0} ideas to your week ✓":"Se han añadido {0} ideas a tu semana ✓","Undo all":"Deshacer todo","Remove all the ideas just added":"Quita todas las ideas que acabas de añadir","Nothing fit in your free gaps this week.":"No cabe nada en tus huecos libres esta semana.","Removed {0} ideas.":"Se han quitado {0} ideas.",
 "Grocery run":"Hacer la compra","Bike ride":"Paseo en bici","Visit a friend":"Visitar a un amigo","Go out for a drink":"Salir a tomar algo","Listen to a podcast":"Escuchar un pódcast","Practice an instrument":"Practicar un instrumento","Cook together":"Cocinar juntos","Board games with the family":"Juegos de mesa en familia","Write in a journal":"Escribir en un diario","Go to a concert":"Ir a un concierto","Tidy your desk":"Ordenar el escritorio","Learn something new for work":"Aprender algo nuevo para el trabajo","Take a bath":"Darse un baño","Gentle stretching":"Estiramientos suaves","Declutter a drawer":"Ordenar un cajón","Water the plants":"Regar las plantas","Morning stretching":"Estiramientos matinales","Jog by the river":"Trotar junto al río","Strength training":"Entrenamiento de fuerza","Dance session":"Sesión de baile","Pilates class":"Clase de pilates","Evening walk":"Paseo vespertino","Foam rolling":"Masaje con foam roller","Video call with a friend":"Videollamada con un amigo","Picnic with friends":"Picnic con amigos","Game night":"Noche de juegos","Surprise someone with a visit":"Sorprender a alguien con una visita","Join a club meetup":"Asistir a un encuentro de un club","Walk and talk with a friend":"Pasear y charlar con un amigo","Host a dinner":"Organizar una cena","Watch a TED talk":"Ver una charla TED","Learn 10 new words":"Aprender 10 palabras nuevas","Take an online class":"Hacer una clase online","Read an article in depth":"Leer un artículo a fondo","Practice a skill":"Practicar una habilidad","Take notes on a book":"Tomar notas de un libro","Study a new topic":"Estudiar un tema nuevo","Family game night":"Noche de juegos en familia","Bake together":"Hornear juntos","Call grandparents":"Llamar a los abuelos","Family bike ride":"Paseo en bici en familia","Look at old photos":"Ver fotos antiguas","Help with homework":"Ayudar con los deberes","Family dinner out":"Cenar fuera en familia","Try a new café":"Probar una cafetería nueva","Karaoke night":"Noche de karaoke","Visit an exhibition":"Visitar una exposición","Watch a favorite film":"Ver una película favorita","Do a puzzle":"Hacer un puzzle","Play video games":"Jugar a videojuegos","Go stargazing":"Observar las estrellas","Clear your to-do list":"Despejar tu lista de tareas","Write a status update":"Escribir un informe de estado","Brainstorm ideas":"Lluvia de ideas","Review goals":"Revisar objetivos","Organize files":"Organizar archivos","Prepare a presentation":"Preparar una presentación","Focus sprint":"Sprint de concentración","Breathing exercises":"Ejercicios de respiración","Walk without phone":"Paseo sin móvil","Listen to calm music":"Escuchar música relajante","Skincare routine":"Rutina de cuidado de la piel","Early night":"Acostarse temprano","Gratitude journaling":"Diario de gratitud","Sit in the sun":"Sentarse al sol","Clean the kitchen":"Limpiar la cocina","Change the bedsheets":"Cambiar las sábanas","Organize the closet":"Ordenar el armario","Take out the recycling":"Sacar el reciclaje","Fix something at home":"Arreglar algo en casa","Plan the week’s meals":"Planear las comidas de la semana","Return a package":"Devolver un paquete","Prepare tomorrow’s priorities":"Preparar las prioridades de mañana","Meal prep":"Preparar comidas","Tidy up":"Ordenar","Laundry":"Colada","Pay bills":"Pagar facturas",
-"Hi, I’m Zenit 👋 Connect Google Calendar or try Pocket Mode, and I’ll go through your day, week, month and year with you.":"Hola, soy Zenit 👋 Conecta Google Calendar o prueba el modo bolsillo y repasaré contigo tu día, tu semana, tu mes y tu año.",
+"Hi, I’m ZenPro 👋 Connect Google Calendar or try Pocket Mode, and I’ll go through your day, week, month and year with you.":"Hola, soy ZenPro 👋 Conecta Google Calendar o prueba el modo bolsillo y repasaré contigo tu día, tu semana, tu mes y tu año.",
 "Hello! Greet me warmly in one short line, then remind me of today’s events and anything important coming up this week. Keep it brief.":"¡Hola! Salúdame con calidez en una sola línea corta y luego recuérdame los eventos de hoy y lo importante de esta semana. Sé breve. Responde en español.",
 "I could not reach my brain just now. Please try again in a moment.":"No he podido conectar con mi cerebro ahora mismo. Inténtalo de nuevo en un momento.",
 "Here are ideas that fit your free gaps this week.":"Aquí tienes ideas que encajan en tus huecos libres de esta semana.",
@@ -542,7 +572,7 @@ const fmt=(d,o)=>d.toLocaleDateString(LOC(),o);
 const ord=n=>LANG==='es'?''+n:n+(['th','st','nd','rd'][n%100>=11&&n%100<=13?0:n%10<4?n%10:0]);
 const dayHd=d=>fmt(d,{weekday:'long'})+' '+ord(d.getDate());
 const rangeHd=(a,b)=>a.getMonth()===b.getMonth()?ord(a.getDate())+' – '+ord(b.getDate()):fmt(a,{month:'short'})+' '+ord(a.getDate())+' – '+fmt(b,{month:'short'})+' '+ord(b.getDate());
-const hd=(l,x,k='add',extra='')=>'<h2>'+l+'<small>'+x+'</small><span class="hb">'+extra+'<button type="button" data-hb="ideas" title="'+esc(tr('Get event ideas for the categories your week is missing'))+'" aria-label="'+esc(tr('Get event ideas for the categories your week is missing'))+'">✨</button><button type="button" data-hb="'+k+'" title="'+esc(tr('Add an event to your calendar. Zenit asks for permission the first time'))+'" aria-label="'+esc(tr('Add an event to your calendar. Zenit asks for permission the first time'))+'">+</button></span></h2>';
+const hd=(l,x,k='add',extra='')=>'<h2>'+l+'<small>'+x+'</small><span class="hb">'+extra+'<button type="button" class="pro-t" data-hb="ideas" title="'+esc(tr('Get event ideas for the categories your week is missing'))+'" aria-label="'+esc(tr('Get event ideas for the categories your week is missing'))+'">✨</button><button type="button" data-hb="'+k+'" title="'+esc(tr('Add an event to your calendar. ZenPro asks for permission the first time'))+'" aria-label="'+esc(tr('Add an event to your calendar. ZenPro asks for permission the first time'))+'">+</button></span></h2>';
 const short=d=>fmt(d,{weekday:'short',month:'short',day:'numeric'});
 const time=d=>d.toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'});
 const dur=ms=>{const m=Math.round(ms/6e4),h=Math.floor(m/60);return h?h+'h'+(m%60?' '+m%60+'m':''):m+'m'};
@@ -554,9 +584,56 @@ const say=t=>$('#msg').textContent=t||'';
 function needConnect(){$('#needcon').showModal()}
 $('#needgo').onclick=()=>{$('#needcon').close();document.querySelectorAll('dialog[open]').forEach(d=>d.close());$('#connect').click()};
 $('#needpocket').onclick=()=>{$('#needcon').close();document.querySelectorAll('dialog[open]').forEach(d=>d.close());$('#pocket').click()};
-
+/* ZENPRO: Free vs Pro. Codes are checked in the browser and the unlock is saved only in this browser (zenpro_pro_unlocked). */
+const BUY_URL='https://buy.stripe.com/cNi9AS2DZeth86W03C0Jq0i';
+const PRO_CODES=['ZENPRO-2026','ZENPRO-VIP'],PRO_KEY='zenpro_pro_unlocked';
+const validCode=c=>PRO_CODES.includes(String(c||'').trim().toUpperCase());
+const isPro=()=>store.get(PRO_KEY)==='true';
+let proPending=null,proFeat='',skipGreet=false;
+const PRO_FEAT={ideas:'✨ Ideas for your week',quick:'Natural-language quick add',chat:'AI chat and voice',year:'Year view',free:'Free time finder'};
+function applyPro(){
+  const p=isPro();
+  document.body.classList.toggle('free',!p);
+  $('#proactive').hidden=!p;$('#gopro').hidden=p;$('#setgo').hidden=p;
+  $('#setpro').textContent=tr(p?'ZenPro Active ✓':'You are on the Free plan.');
+}
+function openUpgrade(feat){
+  const f=PRO_FEAT[feat],el=$('#upfeat');
+  el.textContent=f?tr('{0} is a ZenPro feature.',tr(f)):'';el.hidden=!f;
+  $('#upmsg').textContent='';$('#upcode').value='';
+  if(!$('#upgrade').open)$('#upgrade').showModal();
+  ga('zenpro_paywall',{feature:feat||'menu'});
+}
+function needPro(feat,resume){ // true when Pro is active; otherwise opens the upgrade modal and remembers what to run after Activate
+  if(isPro())return true;
+  proPending=resume||null;proFeat=feat||'';openUpgrade(feat);return false;
+}
+function activatePro(){
+  if(!validCode($('#upcode').value))return void($('#upmsg').textContent=tr('That code is not valid. Check it and try again.'));
+  store.set(PRO_KEY,'true');
+  if(!isPro())return void($('#upmsg').textContent=tr('Could not save the unlock in this browser. Allow storage and try again.'));
+  const run=proPending;proPending=null;if(proFeat==='chat'&&run)skipGreet=true;
+  applyPro();$('#upgrade').close();toast(tr('ZenPro unlocked ✓'));ga('zenpro_unlock',{via:'code'});
+  chatSync();
+  if(run)setTimeout(run,0); // opens the feature that was clicked, no reload
+}
+$('#upgo').onclick=activatePro;
+$('#upcode').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();activatePro()}};
+$('#upbuy').addEventListener('click',()=>ga('zenpro_buy_click'));
+$('#gopro').onclick=()=>openUpgrade();
+$('#setgo').onclick=()=>{$('#settings').close();openUpgrade()};
+$('#upgrade').addEventListener('close',()=>{proPending=null});
+Object.assign(ES,{"ZenPro Active ✓":"ZenPro activo ✓","Your ZenPro features are unlocked on this device":"Tus funciones de ZenPro están desbloqueadas en este dispositivo",
+"⭐ Get ZenPro":"⭐ Conseguir ZenPro","See what ZenPro unlocks":"Mira qué desbloquea ZenPro","Unlock ZenPro":"Desbloquear ZenPro","⭐ Unlock ZenPro":"⭐ Desbloquear ZenPro",
+"You are on the Free plan.":"Estás en el plan gratuito.","Upgrade to ZenPro":"Mejorar a ZenPro","ZenPro unlocks the smartest parts of the app:":"ZenPro desbloquea las partes más inteligentes de la app:",
+"Get ZenPro":"Conseguir ZenPro","Open the secure ZenPro checkout in a new tab":"Abre el pago seguro de ZenPro en una pestaña nueva",
+"Already have an unlock code?":"¿Ya tienes un código de desbloqueo?","Enter your unlock code":"Escribe tu código de desbloqueo","Activate":"Activar","Unlock ZenPro with your code":"Desbloquea ZenPro con tu código",
+"{0} is a ZenPro feature.":"{0} es una función de ZenPro.","Natural-language quick add":"Añadir rápido en lenguaje natural","AI chat and voice":"Chat con IA y voz","Free time finder":"Buscador de tiempo libre",
+"That code is not valid. Check it and try again.":"Ese código no es válido. Revísalo e inténtalo de nuevo.","That unlock code is not valid.":"Ese código de desbloqueo no es válido.",
+"Could not save the unlock in this browser. Allow storage and try again.":"No se pudo guardar el desbloqueo en este navegador. Permite el almacenamiento e inténtalo de nuevo.","ZenPro unlocked ✓":"ZenPro desbloqueado ✓",
+"The ZenPro chat answers questions about your calendar, adds events from a sentence and reads replies aloud.":"El chat de ZenPro responde preguntas sobre tu calendario, añade eventos a partir de una frase y lee las respuestas en voz alta."});
 /* Saved copy of the calendar, kept in this browser until Disconnect or "Forget saved calendar". */
-const SAVED='zenit-cal';let savedAt=0;
+const SAVED='zenpro_cal';let savedAt=0;
 function saveCal(){
   savedAt=Date.now();
   const pack=lean=>JSON.stringify({at:savedAt,cals:real.cals,events:real.events.map(e=>({...e,cal:e.cal.id,s:+e.s,e:+e.e,desc:lean?'':e.desc.slice(0,1000),att:lean?[]:e.att.slice(0,30)}))});
@@ -616,7 +693,7 @@ async function load(){
   }catch(e){say(e.message)}
 }
 /* POCKET MODE: a full calendar kept only in this browser (localStorage). No Google, no sign-in. */
-const POCKET='zenit-pocket',PDEF={'p-personal':['Personal','#2f7d5b'],'p-work':['Work','#2563c9'],'p-family':['Family','#c2410c']};
+const POCKET='zenpro_pocket',PDEF={'p-personal':['Personal','#2f7d5b'],'p-work':['Work','#2563c9'],'p-family':['Family','#c2410c']};
 let local={cals:[],events:[]};
 const uid=()=>'zp-'+Date.now().toString(36)+Math.random().toString(36).slice(2,7);
 const h36=s=>{let h=5381;for(const c of String(s))h=((h*33)^c.codePointAt(0))>>>0;return h.toString(36)};
@@ -641,7 +718,7 @@ function row(e,when,cls=''){
   const k=catOf(e),color=colorOf(e);
   const i=shown.push(e)-1,hay=(e.title+' '+e.loc+' '+e.desc).toLowerCase();
   if(word)cls+=hay.includes(word)?' hit':' dim';
-  const meta=[e.allDay?tr('All day'):dur(e.e-e.s),e.video?tr('📹 Video'):'',e.app?'✦ Zenit':'',e.loc&&!e.loc.startsWith('http')?'📍 '+esc(e.loc):''].filter(Boolean).join(' · ');
+  const meta=[e.allDay?tr('All day'):dur(e.e-e.s),e.video?tr('📹 Video'):'',e.app?'✦ ZenPro':'',e.loc&&!e.loc.startsWith('http')?'📍 '+esc(e.loc):''].filter(Boolean).join(' · ');
   if(editable(e))cls+=' mv';
   return`<button class="ev ${cls}" title="Open event details" data-i="${i}" style="--c:${esc(color)}"><time>${when}</time><span class="b">${k?CATS[k].i+' ':''}${esc(e.title)}<small>${meta}</small></span></button>`;
 }
@@ -751,7 +828,7 @@ function inspect(e){
   <div><span class="dot" style="--c:${esc(e.cal.color)}"></span>${esc(e.cal.name)}</div>
   <div>${short(e.s)}${e.allDay?(day(e.e,-1)>e.s?' '+tr('to')+' '+short(day(e.e,-1)):', '+tr('all day')):', '+time(e.s)+' '+tr('to')+' '+(+day(e.s)!==+day(e.e)?short(e.e)+' ':'')+time(e.e)+' ('+dur(e.e-e.s)+')'}</div>
   ${e.loc?`<div>📍 ${esc(e.loc)}</div>`:''}${e.video?`<div><a href="${esc(e.video)}" target="_blank" rel="noopener">${tr('Join video call')}</a></div>`:''}
-  ${e.att.length?`<div><b>${tr('Attendees')}</b><br>${e.att.map(esc).join('<br>')}</div>`:''}${e.app?`<div>✦ ${tr('Created with Zenit')}</div>`:''}<p>${esc(e.desc||tr('No description.'))}</p>
+  ${e.att.length?`<div><b>${tr('Attendees')}</b><br>${e.att.map(esc).join('<br>')}</div>`:''}${e.app?`<div>✦ ${tr('Created with ZenPro')}</div>`:''}<p>${esc(e.desc||tr('No description.'))}</p>
   ${e.link?`<a href="${esc(e.link)}" target="_blank" rel="noopener">${tr('Open in Google Calendar')}</a>`:`<small>${tr('This event is saved in this browser only.')}</small>`}`;
   $('#detail').showModal();
 }
@@ -842,7 +919,7 @@ function drawYear(){
   <div>${pick?`<b>${short(new Date(pick))}</b>${list.map(e=>row(e,range(e))).join('')||'<p>'+tr('Nothing scheduled.')+'</p>'}`:tr('Pick a day to see its events.')}</div><div id="months">${months}</div>`;
   $('#year').scrollTop=top;
 }
-$('#yearbtn').onclick=()=>{$('#year').showModal();render()};
+$('#yearbtn').onclick=()=>{if(!needPro('year',()=>$('#yearbtn').click()))return;$('#year').showModal();render()};
 $('#year').addEventListener('click',ev=>{
   const b=ev.target.closest('button');if(!b)return;
   if(b.dataset.y){yr+=+b.dataset.y;pick=null;yerr='';render()}
@@ -886,7 +963,7 @@ function todayCard(hide){
   x.fillStyle='#8b3ffc';x.lineWidth=6;x.strokeStyle='#8b3ffc';rr(P+14,P-2+8,36,34,9);x.stroke();
   x.beginPath();x.moveTo(P+14,P+25);x.lineTo(P+50,P+25);x.stroke();
   x.fillStyle='#ffd23f';x.beginPath();x.arc(P+44,P+46,8,0,7);x.fill();
-  x.fillStyle='#fff';x.textBaseline='alphabetic';F('700',46);x.fillText('Zenit',P+84,118);
+  x.fillStyle='#fff';x.textBaseline='alphabetic';F('700',46);x.fillText('ZenPro',P+84,118);
   // date
   F('800',104);x.shadowColor='#0005';x.shadowBlur=14;x.fillText(fit(dayHd(t0),W-2*P),P,290);
   F('600',44);x.fillText(fmt(now,{month:'long',year:'numeric'})+' · '+nev(evs.length),P,358);x.shadowBlur=0;
@@ -908,19 +985,19 @@ function todayCard(hide){
   }
   if(more>0){x.fillStyle='#fff';F('700',38);x.fillText(tr('+{0} more',more),P,y+46)}
   // footer
-  x.fillStyle='#fff';x.textAlign='center';F('700',36);x.fillText('Zenit · '+tr('Instant schedule clarity'),W/2,H-86);
-  F('500',28);x.globalAlpha=.9;x.fillText('easylandx.github.io/zenit',W/2,H-44);x.globalAlpha=1;
+  x.fillStyle='#fff';x.textAlign='center';F('700',36);x.fillText('ZenPro · '+tr('Instant schedule clarity'),W/2,H-86);
+  F('500',28);x.globalAlpha=.9;x.fillText('easylandx.github.io/zenpro',W/2,H-44);x.globalAlpha=1;
   return c;
 }
 function drawShare(){const c=todayCard(false);$('#shimg').src=c.toDataURL('image/png');$('#shmsg').textContent='';shBlob=null;c.toBlob(b=>shBlob=b,'image/png')}
 function openShare(){drawShare();$('#shcard').showModal()}
-function saveShare(){if(!shBlob)return;const a=document.createElement('a');a.href=URL.createObjectURL(shBlob);a.download='zenit-today.png';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4e3)}
+function saveShare(){if(!shBlob)return;const a=document.createElement('a');a.href=URL.createObjectURL(shBlob);a.download='zenpro-today.png';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4e3)}
 const canShareFile=!!(navigator.canShare&&(()=>{try{return navigator.canShare({files:[new File(['x'],'a.png',{type:'image/png'})]})}catch{return false}})());
 // WhatsApp: on phones (where the browser can share files) the image goes into the message through the share sheet (WhatsApp is one tap away), with the same invite text and link as the
 // WhatsApp button at the top. Browsers cannot attach an image to a WhatsApp link, so on a computer the image is copied and WhatsApp opens with the
 // text: press Ctrl+V (⌘V on Mac) in the chat to paste it.
 $('#shshare').onclick=async()=>{
-  if(!shBlob)return;const msg=$('#shmsg'),text=inviteText(),file=new File([shBlob],'zenit-today.png',{type:'image/png'});
+  if(!shBlob)return;const msg=$('#shmsg'),text=inviteText(),file=new File([shBlob],'zenpro-today.png',{type:'image/png'});
   const phone=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
   if(phone&&canShareFile){
     try{await navigator.share({files:[file],text})}catch(e){if(e&&e.name!=='AbortError')msg.textContent=tr('Could not share the image.')}
@@ -955,7 +1032,7 @@ function drawFree(){
   $('#slots').innerHTML=html||'<p>'+tr('No free gaps in these hours.')+'</p>';
 }
 const message=()=>{const l=Object.keys(slotLines).filter(k=>!skipDays.has(+k)).sort().map(k=>slotLines[k]);return l.length?tr('I’m free:')+'\n'+l.join('\n'):''};
-$('#freebtn').onclick=()=>{$('#copied').textContent='';drawFree();$('#free').showModal()};
+$('#freebtn').onclick=()=>{if(!needPro('free',()=>$('#freebtn').click()))return;$('#copied').textContent='';drawFree();$('#free').showModal()};
 $('#from').onchange=$('#to').onchange=drawFree;
 $('#slots').onchange=e=>skipDays[e.target.checked?'delete':'add'](+e.target.value);
 function waOpen(text){ // opens the WhatsApp app straight away on phones: no timers, no intermediate page, recipient chosen inside WhatsApp
@@ -968,7 +1045,7 @@ function waOpen(text){ // opens the WhatsApp app straight away on phones: no tim
   a.href=href;a.rel='noopener';a.style.display='none';document.body.append(a);a.click();a.remove();
 }
 $('#wa').onclick=()=>{const m=message();m?waOpen(m):$('#copied').textContent=tr('Nothing selected.')};
-const inviteText=()=>tr('Hi! I use Zenit to see my whole schedule at a glance: instant schedule clarity for Google Calendar. Try it here: https://easylandx.github.io/zenit/');
+const inviteText=()=>tr('Hi! I use ZenPro to see my whole schedule at a glance: instant schedule clarity for Google Calendar. Try it here: https://easylandx.github.io/zenpro/');
 $('#sharewa').onclick=()=>waOpen(inviteText());
 $('#copy').onclick=async()=>{const m=message();try{if(!m)throw 0;await navigator.clipboard.writeText(m);$('#copied').textContent=tr('Copied.')}catch{$('#copied').textContent=m?tr('Could not copy.'):tr('Nothing selected.')}};
 /* Early-access requests: posts the email to your Google Apps Script web app (see apps-script.gs). */
@@ -1019,7 +1096,7 @@ async function gwrite(path,method,body,params){
   const j=r.status===204?{}:await r.json().catch(()=>({}));
   if(!r.ok){
     if(r.status===401){token=null;canWrite=false;status();throw Error(tr('Session expired. Connect again.'))}
-    if(r.status===403&&/insufficient|scope/i.test(JSON.stringify(j))){canWrite=false;throw Error(tr('Zenit does not have permission to add events yet. Press the button again and allow it.'))}
+    if(r.status===403&&/insufficient|scope/i.test(JSON.stringify(j))){canWrite=false;throw Error(tr('ZenPro does not have permission to add events yet. Press the button again and allow it.'))}
     throw Error(j.error?.message||tr('Google Calendar request failed.'));
   }
   return j;
@@ -1036,7 +1113,7 @@ function openAdd(text='',pre){
   if(pre){$('#atitle').value=pre.title;$('#aquick').value='';$('#adate').value=ymd(pre.s);$('#astart').value=hm(pre.s);$('#aend').value=hm(pre.e)}
   $('#aallday').checked=false;$('#atimes').hidden=false;$('#aloc').value=$('#anotes').value='';$('#ameet').checked=false;
   $('#aquickrow').hidden=false;$('#ameetrow').hidden=pocket;
-  $('#anote').textContent=pocket?tr('Pocket Mode: this event is saved in this browser and never sent to Google.'):canWrite?tr('The event will be added to your Google Calendar.'):tr('First time: Google will ask you to allow adding events. Zenit only changes events when you add, move or delete them here, and Undo reverses it.');
+  $('#anote').textContent=pocket?tr('Pocket Mode: this event is saved in this browser and never sent to Google.'):canWrite?tr('The event will be added to your Google Calendar.'):tr('First time: Google will ask you to allow adding events. ZenPro only changes events when you add, move or delete them here, and Undo reverses it.');
   aerr('');$('#aform').hidden=false;$('#adone').hidden=true;$('#add').showModal();
   (text?$('#aquick'):$('#atitle')).focus();
 }
@@ -1075,7 +1152,7 @@ function done(ev,wasPocket){
   $('#adone').innerHTML=`<h2>${tr('Added ✓')}</h2><div><span class="dot" style="--c:${esc(ev.cal.color)}"></span><b>${esc(ev.title)}</b></div>
    <div>${short(ev.s)}${ev.allDay?', '+tr('all day'):', '+time(ev.s)+' '+tr('to')+' '+time(ev.e)}</div>
    ${ev.link?`<a href="${esc(ev.link)}" target="_blank" rel="noopener">${tr('Open in Google Calendar')}</a>`:`<small>${tr('Saved in this browser (Pocket Mode).')}</small>`}
-   <div class="row"><button id="aundo" type="button" title="${tr('Remove this event again')}">${tr('Undo')}</button><button id="aanother" type="button" title="${tr('Add another event')}">${tr('Add another')}</button><button id="aideas2" type="button" title="${tr('Get more event ideas')}">✨ Ideas</button><button class="on" type="button" onclick="add.close()">${tr('Close')}</button></div>`;
+   <div class="row"><button id="aundo" type="button" title="${tr('Remove this event again')}">${tr('Undo')}</button><button id="aanother" type="button" title="${tr('Add another event')}">${tr('Add another')}</button><button id="aideas2" class="pro-t" type="button" title="${tr('Get more event ideas')}">✨ Ideas</button><button class="on" type="button" onclick="add.close()">${tr('Close')}</button></div>`;
   $('#aform').hidden=true;$('#adone').hidden=false;
 }
 async function createEvent(){
@@ -1094,6 +1171,7 @@ async function createEvent(){
   }catch(e){aerr(e.message)}finally{btn.disabled=false}
 }
 async function quickAdd(){
+  if(!needPro('quick',()=>quickAdd()))return;
   aerr('');const t=$('#aquick').value.trim();
   if(!t)return aerr(tr('Type something like “Lunch with Ana Tuesday 2pm”.'));
   const cal=addCals().find(c=>c.id===$('#acal').value);if(!cal)return aerr(tr('Choose a calendar.'));
@@ -1253,7 +1331,7 @@ $('#aquick').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();quickAdd()}};
 $('#aallday').onchange=e=>$('#atimes').hidden=e.target.checked;
 $('#astart').onchange=()=>{const[a,b]=$('#astart').value.split(':').map(Number);if(isNaN(a))return;const t=a*60+b+60;$('#aend').value=t>=1440?'23:59':pad(Math.floor(t/60))+':'+pad(t%60)};
 $('#undo').onclick=()=>undoAdd();
-$('#add').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='aundo')undoAdd();if(b.id==='aanother')openAdd();if(b.id==='aideas'||b.id==='aideas2'){ideasFlow=false;$('#add').close();$('#sugbtn').click()}});
+$('#add').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='aundo')undoAdd();if(b.id==='aanother')openAdd();if(b.id==='aideas'||b.id==='aideas2'){if(!needPro('ideas',()=>$('#sugbtn').click()))return;ideasFlow=false;$('#add').close();$('#sugbtn').click()}});
 /* IDEAS: suggests events by category. It reads which categories your next 7 days already have (matched by words in event
    titles) and fits ideas for the missing ones into your free gaps. All local rules: nothing is sent anywhere. */
 const CATS={
@@ -1311,6 +1389,7 @@ function drawSug(){
    adds them to the calendar one by one (the permission popup appears once) and offers Undo all. */
 let lastBatch=[];
 async function fillWeek(mode='week'){
+  if(!isPro())return void needPro('ideas');
   if(!pocket&&!token)return needConnect();
   const cal=addCals().find(c=>c.primary)||addCals()[0];
   if(!cal)return say(tr('No calendar you can add to was found. Press Refresh and try again.'));
@@ -1361,7 +1440,7 @@ async function undoBatch(){
   for(const x of lastBatch){if(await undoAdd(x.m))n++}
   lastBatch=[];$('#sugout').innerHTML='';say(tr('Removed {0} ideas.',n));
 }
-$('#sugbtn').onclick=()=>{if(!pocket&&!token&&!data.cals.length)return needConnect();sugAdded=null;drawSug();$('#sug').showModal()};
+$('#sugbtn').onclick=()=>{if(!needPro('ideas',()=>$('#sugbtn').click()))return;if(!pocket&&!token&&!data.cals.length)return needConnect();sugAdded=null;drawSug();$('#sug').showModal()};
 $('#sug').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
   if(b.dataset.cat){sugSel.has(b.dataset.cat)?sugSel.delete(b.dataset.cat):sugSel.add(b.dataset.cat);drawSug()}
@@ -1440,11 +1519,11 @@ let chatMsgs=[],chatKey='',chatGen=0,chatBusy=false,cy={y:0,at:0,events:[]};
 const clog=$('#chatlog');
 function cadd(role,text){const d=document.createElement('div');d.className='cm '+(role==='user'?'me':'bot');d.textContent=text;clog.append(d);clog.scrollTop=clog.scrollHeight;return d}
 /* POLLINATIONS ACCOUNT (OAuth code flow with PKCE, all client-side).
-   PK only identifies Zenit on the consent screen. The visitor approves and Zenit receives their own sk_ key,
+   PK only identifies ZenPro on the consent screen. The visitor approves and ZenPro receives their own sk_ key,
    which is kept in this browser until it expires or they disconnect, and is sent only to the chat worker. */
-const PK='pk_voMe6t1n4Bz57L9o',P_REDIRECT='https://easylandx.github.io/zenit/',
+const PK='pk_voMe6t1n4Bz57L9o',P_REDIRECT='https://easylandx.github.io/zenpro/',
   P_AUTH='https://enter.pollinations.ai/authorize',P_TOKEN='https://enter.pollinations.ai/api/oauth/token',
-  P_KEY='zenit-pollinations',P_FLOW='zenit-pollinations-flow';
+  P_KEY='zenpro_pollinations',P_FLOW='zenpro_pollinations_flow';
 let pPending=null,pPrompt=null,pWaiting=false;
 const pFlow=()=>{try{return JSON.parse(store.get(P_FLOW))}catch{return null}};
 // true inside the sign-in popup while it finishes: that window must not start a chat of its own
@@ -1459,7 +1538,7 @@ function pKey(){
 function pollBtn(){
   const b=$('#pollen'),in_=!!pKey();
   b.textContent=tr(in_?'Disconnect Pollinations':'🔑 Connect Pollinations');
-  b.title=tr(in_?'Remove your Pollinations key from this browser':'Connect your Pollinations account to chat with Zenit');
+  b.title=tr(in_?'Remove your Pollinations key from this browser':'Connect your Pollinations account to chat with ZenPro');
 }
 function pAsk(text){ // a chat bubble with a Connect button
   pPrompt?.remove();pPrompt=cadd('bot',text);
@@ -1470,7 +1549,7 @@ const b64u=a=>btoa(String.fromCharCode(...a)).replace(/\+/g,'-').replace(/\//g,'
 async function pConnect(){
   // The popup keeps this page (and the live Google sign-in) open. It has to open right on the tap.
   const app=matchMedia('(display-mode:standalone)').matches||navigator.standalone;
-  const win=app?null:window.open('','zenit-pollinations','width=480,height=720');
+  const win=app?null:window.open('','zenpro-pollinations','width=480,height=720');
   try{
     const rand=()=>b64u(crypto.getRandomValues(new Uint8Array(32))),verifier=rand(),state=rand();
     const challenge=b64u(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(verifier))));
@@ -1512,10 +1591,10 @@ addEventListener('storage',e=>{ // the popup saved (or another tab removed) the 
   if(e.newValue&&pWaiting)pReady();
   else if(e.newValue){pPrompt?.remove();pPrompt=null}
 });
-$('#pollen').onclick=()=>{if(!pKey())return void pConnect();pDrop();pollBtn();chatKey='';chatSync()};
+$('#pollen').onclick=()=>{if(!needPro('chat',()=>$('#pollen').click()))return;if(!pKey())return void pConnect();pDrop();pollBtn();chatKey='';chatSync()};
 Object.assign(ES,{"🔑 Connect Pollinations":"🔑 Conectar Pollinations","Disconnect Pollinations":"Desconectar Pollinations",
 "Remove your Pollinations key from this browser":"Borra tu clave de Pollinations de este navegador",
-"Connect your Pollinations account to chat with Zenit":"Conecta tu cuenta de Pollinations para chatear con Zenit",
+"Connect your Pollinations account to chat with ZenPro":"Conecta tu cuenta de Pollinations para chatear con ZenPro",
 "Connect your Pollinations account to chat with me. Adding events and ideas work without it.":"Conecta tu cuenta de Pollinations para chatear conmigo. Añadir eventos y pedir ideas funciona sin ella.",
 "Your Pollinations connection has expired. Connect again to keep chatting.":"Tu conexión con Pollinations ha caducado. Vuelve a conectar para seguir chateando.",
 "Could not start the Pollinations connection. Allow storage and pop-ups for this site, then try again.":"No se pudo iniciar la conexión con Pollinations. Permite el almacenamiento y las ventanas emergentes de este sitio y vuelve a intentarlo.",
@@ -1556,6 +1635,7 @@ function chatCtx(){
   return out;
 }
 async function talk(text,show){
+  if(!isPro())return;
   if(chatBusy)return;
   const key=pKey();
   if(!key){ // keep the question and send it once the account is connected
@@ -1587,15 +1667,17 @@ async function talk(text,show){
   }finally{if(gen===chatGen)chatBusy=false;clog.scrollTop=clog.scrollHeight}
 }
 function chatSync(){ // starts a fresh conversation (with a greeting) whenever the data source changes
-  const k0=pocket?'pocket':real.cals.length?'real':'none',key=k0+LANG;
+  const k0=pocket?'pocket':real.cals.length?'real':'none',key=k0+LANG+(isPro()?'p':'');
   if(pSilent||key===chatKey)return;
   chatKey=key;chatGen++;chatBusy=false;chatMsgs=[];pPending=null;pPrompt=null;clog.textContent='';if(typeof stopVoice==='function')stopVoice();
-  if(k0==='none')return cadd('bot',tr('Hi, I’m Zenit 👋 Connect Google Calendar or try Pocket Mode, and I’ll go through your day, week, month and year with you.'));
+  if(!isPro()){const b=cadd('bot',tr('The ZenPro chat answers questions about your calendar, adds events from a sentence and reads replies aloud.')),u=document.createElement('button');u.type='button';u.textContent=tr('⭐ Unlock ZenPro');u.onclick=()=>needPro('chat');b.append(document.createElement('br'),u);return}
+  if(k0==='none')return cadd('bot',tr('Hi, I’m ZenPro 👋 Connect Google Calendar or try Pocket Mode, and I’ll go through your day, week, month and year with you.'));
+  if(skipGreet){skipGreet=false;return}
   talk(tr('Hello! Greet me warmly in one short line, then remind me of today’s events and anything important coming up this week. Keep it brief.'),false);
 }
-/* CHAT ADD: write “add lunch with Ana Friday 2pm” (English or Spanish) and Zenit reads the title, day, time and length
+/* CHAT ADD: write “add lunch with Ana Friday 2pm” (English or Spanish) and ZenPro reads the title, day, time and length
    itself, creates the event straight away and shows Undo in the chat. Local rules only: the sentence is never sent anywhere
-   except to Google Calendar as the finished event. If something essential is missing, Zenit asks one short question. */
+   except to Google Calendar as the finished event. If something essential is missing, ZenPro asks one short question. */
 const WDAY={sunday:0,domingo:0,monday:1,lunes:1,tuesday:2,martes:2,wednesday:3,miercoles:3,thursday:4,jueves:4,friday:5,viernes:5,saturday:6,sabado:6};
 const MON={ene:0,jan:0,feb:1,mar:2,abr:3,apr:3,may:4,jun:5,jul:6,ago:7,aug:7,sep:8,set:8,oct:9,nov:10,dic:11,dec:11};
 const MONRE='january|february|march|april|may|june|july|august|september|sept|october|november|december|enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre|jan|feb|mar|apr|jun|jul|aug|sep|oct|nov|dec|ene|abr|ago|dic';
@@ -1774,6 +1856,7 @@ async function chatAdd(raw){
 }
 function chatSend(t){
   t=t.trim();if(!t||chatBusy)return;
+  if(!needPro('chat',()=>chatSend(t)))return;
   if(chatKey.startsWith('none')){cadd('user',t);return void cadd('bot',tr('Connect Google Calendar or turn on Pocket Mode first, then ask me anything about your events.'))}
   if(/^(suggest|ideas?|inspire me|surprise me|sugerencias?|sugi[eé]reme|ins?p[ií]rame|sorpr[eé]ndeme)\b/i.test(t)){cadd('user',t);cadd('bot',tr('Here are ideas that fit your free gaps this week.'));return void $('#sugbtn').click()}
   if(ADDRE_RAW.test(t)){chatPend='';return void chatAdd(t)}
@@ -1781,7 +1864,7 @@ function chatSend(t){
   if(implicitEvent(t))return void chatAdd(t);
   stopVoice();talk(t,true);
 }
-/* Read aloud: Zenit speaks each reply with the browser's built-in voice (no server, no cost). */
+/* Read aloud: ZenPro speaks each reply with the browser's built-in voice (no server, no cost). */
 let voiceOn=store.get('voice')!=='0';
 const hasTTS='speechSynthesis' in window;
 function voiceBtn(){const b=$('#voice');b.hidden=!hasTTS;b.textContent=tr(voiceOn?'🔊 Voice on':'🔇 Voice off');b.setAttribute('aria-pressed',voiceOn)}
@@ -1795,7 +1878,7 @@ function unlockVoice(){
   try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}catch(e){}
 }
 function speak(t){
-  if(!voiceOn||!hasTTS)return;
+  if(!voiceOn||!hasTTS||!isPro())return;
   const clean=String(t).replace(/[\u{1F000}-\u{1FFFF}\u{2600}-\u{27BF}\uFE0F]/gu,'').replace(/\s*\|\s*/g,', ').replace(/\s+/g,' ').trim();
   if(!clean)return;
   const w=clean.toLowerCase(),score=re=>(w.match(re)||[]).length;
@@ -1813,7 +1896,7 @@ function speak(t){
     speechSynthesis.speak(u);
   },150);
 }
-$('#voice').onclick=()=>{voiceOn=!voiceOn;store.set('voice',voiceOn?'1':'0');voiceBtn();unlockVoice();if(!voiceOn)stopVoice();else speak(LANG==='es'?'Voz activada':'Voice on')};
+$('#voice').onclick=()=>{if(!needPro('chat',()=>$('#voice').click()))return;voiceOn=!voiceOn;store.set('voice',voiceOn?'1':'0');voiceBtn();unlockVoice();if(!voiceOn)stopVoice();else speak(LANG==='es'?'Voz activada':'Voice on')};
 voiceBtn();
 // Browsers only allow speech after a tap. iPhone Safari counts touchend/click (not pointerdown), so unlock on those.
 ['touchend','click','keydown'].forEach(ev=>addEventListener(ev,unlockVoice,{passive:true}));
@@ -1824,7 +1907,7 @@ addEventListener('pagehide',stopVoice);
 $('#chatform').onsubmit=e=>{e.preventDefault();const i=$('#chatin'),t=i.value;i.value='';chatSend(t)};
 $('#chatchips').onclick=e=>{const b=e.target.closest('button');if(b)chatSend(b.dataset.ask)};
 
-/* ---- EXPORT / IMPORT: .ics (any calendar app) and .json (Zenit backup) ----
+/* ---- EXPORT / IMPORT: .ics (any calendar app) and .json (ZenPro backup) ----
    Export writes the events of the mode you are in. Import always lands in Pocket Mode, saved in this browser. */
 const ioMsg=t=>{$('#iomsg').textContent=t||''};
 function ioCount(){$('#iocount').textContent=(pocket?tr('Pocket Mode'):'Google Calendar')+' · '+nev(data.events.length)}
@@ -1845,7 +1928,7 @@ function icsFold(l){ // lines are folded at 75 octets
 const icsUtc=d=>d.toISOString().replace(/[-:]/g,'').replace(/\.\d+Z$/,'Z');
 const icsDay=d=>ymd(d).replace(/-/g,'');
 function buildIcs(list){
-  const L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//EasyLandX//Zenit//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH','X-WR-CALNAME:Zenit'],stamp=icsUtc(new Date);
+  const L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//EasyLandX//ZenPro//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH','X-WR-CALNAME:ZenPro'],stamp=icsUtc(new Date);
   list.forEach((e,i)=>{
     const id=String(e.gid||'zenit-'+i+'-'+(+e.s)).replace(/[\r\n]/g,''),all=!!e.allDay;
     const end=all?(e.e>e.s?e.e:day(e.s,1)):(e.e>e.s?e.e:new Date(+e.s+36e5));
@@ -1864,16 +1947,16 @@ function buildIcs(list){
   return L.map(icsFold).join('\r\n')+'\r\n';
 }
 function buildJson(list){
-  return JSON.stringify({app:'Zenit',format:1,exported:new Date().toISOString(),source:pocket?'pocket':'google',
+  return JSON.stringify({app:'ZenPro',format:1,exported:new Date().toISOString(),source:pocket?'pocket':'google',
     calendars:data.cals.map(c=>({id:c.id,name:c.name,color:c.color})),
     events:list.map(e=>({id:e.gid||undefined,calendar:e.cal.id,title:e.title,allDay:!!e.allDay,
       start:e.allDay?ymd(e.s):e.s.toISOString(),end:e.allDay?ymd(e.e):e.e.toISOString(),
       location:e.loc||'',description:e.desc||'',attendees:e.att||[],video:e.video||'',free:!!e.free}))},null,2);
 }
 $('#exics').onclick=()=>{const l=data.events;if(!l.length)return ioMsg(tr('There are no events to export yet.'));
-  saveFile('zenit-'+ymd(new Date)+'.ics',buildIcs(l),'text/calendar;charset=utf-8');ioMsg(tr('Exported {0}.',nev(l.length)))};
+  saveFile('zenpro-'+ymd(new Date)+'.ics',buildIcs(l),'text/calendar;charset=utf-8');ioMsg(tr('Exported {0}.',nev(l.length)))};
 $('#exjson').onclick=()=>{const l=data.events;if(!l.length)return ioMsg(tr('There are no events to export yet.'));
-  saveFile('zenit-'+ymd(new Date)+'.json',buildJson(l),'application/json');ioMsg(tr('Exported {0}.',nev(l.length)))};
+  saveFile('zenpro-'+ymd(new Date)+'.json',buildJson(l),'application/json');ioMsg(tr('Exported {0}.',nev(l.length)))};
 
 /* .ics reading: folded lines, all-day / UTC / floating / TZID times, and the common repeat rules. */
 function zoned(Y,Mo,D,H,Mi,S,tz){ // a wall-clock time in a named time zone → the real moment
@@ -1959,7 +2042,7 @@ function icsRead(text){
   const overrides=new Set();
   for(const o of evs)if(o['RECURRENCE-ID']){const r=icsWhen(first(o,'RECURRENCE-ID'));if(r)overrides.add(val(o,'UID')+'|'+(+r.d))}
   const now=new Date,lo=new Date(now.getFullYear()-1,0,1),hi=new Date(now.getFullYear()+3,0,1),out=[];
-  const fallback=calName&&calName.toLowerCase()!=='zenit'?calName:tr('Imported');
+  const fallback=calName&&!['zenit','zenpro'].includes(calName.toLowerCase())?calName:tr('Imported');
   for(const o of evs){
     if(/CANCELLED/i.test(val(o,'STATUS')))continue;
     const st=icsWhen(first(o,'DTSTART')||{v:''});if(!st)continue;
@@ -2047,10 +2130,10 @@ function applyLang(){
   document.documentElement.lang=LANG;
   for(const[n,o]of TX){const m=/^(\s*)([\s\S]*?)(\s*)$/.exec(o),v=LANG==='es'&&ES[m[2].replace(/\s+/g,' ')];n.nodeValue=v?m[1]+v+m[3]:o}
   for(const[el,o]of AT)for(const a in o){const v=LANG==='es'&&ES[o[a].replace(/\s+/g,' ')];el.setAttribute(a,v||o[a])}
-  document.title=LANG==='es'?'Zenit · Claridad al instante':'Zenit · Instant schedule clarity';
+  document.title=LANG==='es'?'ZenPro · Claridad al instante':'ZenPro · Instant schedule clarity';
   document.querySelector('meta[name=description]').content=LANG==='es'?'Mira hoy, esta semana, este mes y todo el año desde tu Google Calendar.':'See today, this week, this month and the whole year from your Google Calendar.';
   document.querySelectorAll('#lang a').forEach(a=>a.setAttribute('aria-current',String(a.getAttribute('lang')===LANG)));
-  status();theme(document.documentElement.classList.contains('dark'));voiceBtn();pollBtn();
+  status();theme(document.documentElement.classList.contains('dark'));voiceBtn();pollBtn();applyPro();
 }
 function setLang(l){
   if(l===LANG)return;LANG=l;store.set('lang',l);stopVoice();
@@ -2058,6 +2141,17 @@ function setLang(l){
   if($('#sug').open)drawSug();
 }
 document.querySelectorAll('#lang a').forEach(a=>a.onclick=e=>{e.preventDefault();setLang(a.getAttribute('lang'))});
+(function(){ // auto-unlock: https://easylandx.github.io/zenpro/?code=ZENPRO-2026
+  try{
+    const q=new URLSearchParams(window.location.search),c=q.get('code');
+    if(c===null||q.has('state'))return; // a code together with state is the Pollinations sign-in, handled elsewhere
+    if(validCode(c)){
+      store.set(PRO_KEY,'true');q.delete('code');const r=q.toString();
+      window.history.replaceState(null,'',window.location.pathname+(r?'?'+r:'')+window.location.hash);
+      if(isPro()){toast(tr('ZenPro unlocked ✓'));ga('zenpro_unlock',{via:'url'})}
+    }else toast(tr('That unlock code is not valid.'));
+  }catch{}
+})();
 collect();applyLang();
 restoreCal();say(savedNote());render();
 if(store.get('mode')==='pocket')setPocket(true);
