@@ -172,6 +172,10 @@ body.dragging,body.dragging *{cursor:grabbing!important;-webkit-user-select:none
 .pn{display:flex;gap:6px;flex-basis:100%;width:100%;margin-top:8px}.pn button{font-size:14px;padding:4px 14px}.pn{justify-content:space-between}section>h2{flex-wrap:wrap}
 .key{display:flex;flex-wrap:wrap;gap:6px 14px;flex-basis:100%;width:100%;font-size:13px;color:var(--mute)}.key>span{display:inline-flex;align-items:center;gap:5px}
 /* ZenPro */
+.plans{display:grid;gap:10px}.plans h3{margin:0}
+.plan{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:color-mix(in srgb,var(--ink) 3%,var(--card))}
+.plan.pro{border:1.5px solid #8b3ffc;background:color-mix(in srgb,#8b3ffc 9%,var(--card))}
+.plan ul{margin-top:6px}
 .pro-t{position:relative}
 body.free .pro-t::after{content:"PRO";margin-left:7px;padding:1px 6px;border-radius:99px;background:#ffd23f;color:#3b2d00;font:800 9px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;letter-spacing:.05em;vertical-align:middle}
 body.free .hb button.pro-t::after{position:absolute;top:-7px;right:-9px;margin:0;padding:0 4px;font-size:8px}
@@ -264,6 +268,20 @@ Android or desktop Chrome: open the browser menu, then choose “Install app” 
  <button title="Close this window" onclick="this.closest('dialog').close()">Close</button>
  <div data-l="en"><h2>✨ Welcome to ZenPro</h2>
  <p>ZenPro turns your Google Calendar into one colorful, friendly screen. Today, this week, this month and the whole year, all at a glance, plus a chat assistant that answers in plain words.</p>
+<div class="plans"><h3>Free vs ZenPro</h3>
+<div class="plan"><b>Free, always available</b><ul>
+ <li>Today, Tomorrow, This Week and This Month columns, with the “Now” line, next-event countdown and one-tap video-call join</li>
+ <li>Read-only Google Calendar sync and Pocket Mode, with .ics and .json export and import</li>
+ <li>Adding events by hand with the form, and Undo</li>
+ <li>Calendar pills, search and keyword highlight</li>
+ <li>Dark and light mode, Refresh, Settings and installing the app</li></ul></div>
+<div class="plan pro"><b>⭐ ZenPro</b><ul>
+ <li><b>✨ Ideas for your week</b>, including Pick what is missing, Shuffle ideas, Fill my week, next week and month, and Undo all (also by typing “ideas” in the chat)</li>
+ <li><b>Quick add in plain words</b>, such as “Lunch with Ana Tuesday 2pm” or “comida mañana a las 14:30”</li>
+ <li><b>ZenPro chat and voice readout</b></li>
+ <li><b>Year view</b> with all 12 months</li>
+ <li><b>Free time finder</b> with WhatsApp and copy sharing</li></ul></div>
+<p><b>How to unlock:</b> features that need ZenPro show a small <b>PRO</b> badge. Tap one, then use the secure checkout button, or type your unlock code in the same window and tap <b>Activate</b>. It unlocks at once, with no reload, and opens the feature you tapped. Once active, you see <b>ZenPro Active ✓</b> at the top and in Settings. Your unlock is saved in this browser only, so on another browser or device enter your code again.</p></div>
 <div class="feat"><h3>✨ Ideas for your week</h3>
 <p>The most fun part of ZenPro. It looks at your next 7 days, notices which parts of life are getting no attention (health, friends, learning, family, hobbies, focus, self-care, errands) and proposes things to do right inside your free gaps. Every category has its own color.</p>
 <ul>
@@ -277,9 +295,9 @@ Android or desktop Chrome: open the browser menu, then choose “Install app” 
   <li><b>Today / Tomorrow / This Week / This Month</b>: four live columns with a “Now” line, countdown to your next event and one-tap video-call join.</li>
   <li><b>Calendar pills</b>: tap a colored pill to hide or show a whole calendar.</li>
   <li><b>Search and keyword highlight</b>: filter events, or highlight a word and dim the rest.</li>
-  <li><b>Year view</b>: all 12 months with colored days. Tap a day to see its events.</li>
-  <li><b>Free time</b>: finds gaps of 30+ minutes in the next 7 days and sends them by WhatsApp or copy.</li>
-  <li><b>ZenPro chat</b>: ask “What do I have today?” or “When am I free?”. It can read replies aloud (Voice on/off). To chat, tap <b>Connect Pollinations</b> once: replies use your own Pollinations balance.</li>
+  <li><b>Year view</b> <small>(ZenPro)</small>: all 12 months with colored days. Tap a day to see its events.</li>
+  <li><b>Free time</b> <small>(ZenPro)</small>: finds gaps of 30+ minutes in the next 7 days and sends them by WhatsApp or copy.</li>
+  <li><b>ZenPro chat</b> <small>(ZenPro)</small>: ask “What do I have today?” or “When am I free?”. It can read replies aloud (Voice on/off). To chat, tap <b>Connect Pollinations</b> once: replies use your own Pollinations balance.</li>
   <li><b>Pocket Mode</b>: use every feature without Google. Add, move and delete events and they are saved in this browser. <b>Export / Import</b> backs them up as .ics or .json, or brings in events from another calendar.</li>
   <li><b>Dark / Light</b>, <b>Install</b> as an app, <b>Refresh</b>, <b>Settings</b> and <b>Request access</b> for early access.</li></ul></div>
  <div class="why"><h3>Why ZenPro is so convenient</h3><ul>
@@ -291,6 +309,20 @@ Android or desktop Chrome: open the browser menu, then choose “Install app” 
  <small>Tip: hover over any button to see what it does.</small></div>
  <div data-l="es"><h2>✨ Te damos la bienvenida a ZenPro</h2>
  <p>ZenPro convierte tu Google Calendar en una pantalla colorida y amable. Hoy, esta semana, este mes y todo el año de un vistazo, además de un asistente de chat que responde con palabras sencillas.</p>
+<div class="plans"><h3>Gratis vs ZenPro</h3>
+<div class="plan"><b>Gratis, siempre disponible</b><ul>
+ <li>Columnas Hoy, Mañana, Esta semana y Este mes, con la línea de “Ahora”, cuenta atrás al próximo evento y acceso con un toque a la videollamada</li>
+ <li>Sincronización de solo lectura con Google Calendar y modo bolsillo, con exportación e importación .ics y .json</li>
+ <li>Añadir eventos a mano con el formulario, y Deshacer</li>
+ <li>Etiquetas de calendario, búsqueda y resaltado de palabras</li>
+ <li>Modo oscuro y claro, Actualizar, Ajustes e instalar la app</li></ul></div>
+<div class="plan pro"><b>⭐ ZenPro</b><ul>
+ <li><b>✨ Ideas para tu semana</b>, con Elegir lo que falta, Mezclar ideas, Llenar mi semana, la próxima semana y el mes, y Deshacer todo (también escribiendo “ideas” en el chat)</li>
+ <li><b>Añadir rápido con palabras sencillas</b>, como “Comida con Ana el martes a las 14:00” o “lunch tomorrow 2pm”</li>
+ <li><b>Chat de ZenPro y lectura en voz alta</b></li>
+ <li><b>Vista anual</b> con los 12 meses</li>
+ <li><b>Buscador de tiempo libre</b> con envío por WhatsApp y copiar</li></ul></div>
+<p><b>Cómo desbloquear:</b> las funciones que requieren ZenPro muestran una pequeña etiqueta <b>PRO</b>. Pulsa una y usa el botón de pago seguro, o escribe tu código de desbloqueo en la misma ventana y pulsa <b>Activar</b>. Se desbloquea al instante, sin recargar, y abre la función que pulsaste. Cuando esté activo verás <b>ZenPro activo ✓</b> arriba y en Ajustes. El desbloqueo se guarda solo en este navegador, así que en otro navegador o dispositivo vuelve a escribir tu código.</p></div>
 <div class="feat"><h3>✨ Ideas para tu semana</h3>
 <p>La parte más divertida de ZenPro. Mira tus próximos 7 días, detecta qué áreas de tu vida se están quedando sin atención (salud, amigos, aprendizaje, familia, aficiones, concentración, autocuidado, recados) y propone planes justo en tus huecos libres. Cada categoría tiene su propio color.</p>
 <ul>
@@ -304,9 +336,9 @@ Android or desktop Chrome: open the browser menu, then choose “Install app” 
   <li><b>Hoy / Mañana / Esta semana / Este mes</b>: cuatro columnas en vivo con una línea de “Ahora”, cuenta atrás hasta tu próximo evento y acceso con un toque a la videollamada.</li>
   <li><b>Etiquetas de calendario</b>: pulsa una etiqueta de color para ocultar o mostrar un calendario entero.</li>
   <li><b>Búsqueda y resaltado de palabras</b>: filtra eventos, o resalta una palabra y atenúa el resto.</li>
-  <li><b>Vista anual</b>: los 12 meses con los días coloreados. Pulsa un día para ver sus eventos.</li>
-  <li><b>Tiempo libre</b>: encuentra huecos de 30 minutos o más en los próximos 7 días y los envía por WhatsApp o los copia.</li>
-  <li><b>Chat de ZenPro</b>: pregunta “¿Qué tengo hoy?” o “¿Cuándo estoy libre?”. Puede leer las respuestas en voz alta (Voz activada/desactivada). Para chatear, pulsa <b>Conectar Pollinations</b> una vez: las respuestas usan tu propio saldo de Pollinations.</li>
+  <li><b>Vista anual</b> <small>(ZenPro)</small>: los 12 meses con los días coloreados. Pulsa un día para ver sus eventos.</li>
+  <li><b>Tiempo libre</b> <small>(ZenPro)</small>: encuentra huecos de 30 minutos o más en los próximos 7 días y los envía por WhatsApp o los copia.</li>
+  <li><b>Chat de ZenPro</b> <small>(ZenPro)</small>: pregunta “¿Qué tengo hoy?” o “¿Cuándo estoy libre?”. Puede leer las respuestas en voz alta (Voz activada/desactivada). Para chatear, pulsa <b>Conectar Pollinations</b> una vez: las respuestas usan tu propio saldo de Pollinations.</li>
   <li><b>Modo bolsillo</b>: usa todas las funciones sin Google. Añade, mueve y borra eventos y se guardan en este navegador. <b>Exportar / Importar</b> los copia como .ics o .json, o trae eventos de otro calendario.</li>
   <li><b>Oscuro / Claro</b>, <b>Instalar</b> como app, <b>Actualizar</b>, <b>Ajustes</b> y <b>Solicitar acceso</b> para el acceso anticipado.</li></ul></div>
  <div class="why"><h3>Por qué ZenPro es tan cómodo</h3><ul>
