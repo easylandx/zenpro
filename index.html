@@ -51,6 +51,18 @@ h2{font-size:19px;margin-bottom:8px}h3{font-size:12px;color:var(--mute);margin:1
 .empty{color:var(--mute);padding:12px 8px}
 #tabs{display:none}
 dialog{margin:auto 0 auto auto;height:100dvh;max-height:100dvh;width:min(420px,100%);border:0;border-left:1px solid var(--line);background:var(--card);color:var(--ink);padding:32px 28px;overflow:auto;overflow-wrap:anywhere}
+#hrow{flex-wrap:wrap}#toqbtn{background:#e4ff1a;border:1px solid #e4ff1a;color:#1a1a00;font-weight:700;opacity:.72}#toqbtn.on{opacity:1;box-shadow:0 0 0 2px #fff8,0 0 14px 3px #e4ff1acc}#toqinfo{padding:7px 11px;background:#bfe6ff;border-color:#bfe6ff;color:#0b3a5c}
+#toqdlg{width:min(520px,100%)}#toqdlg h2{color:#b8860b}#toqdlg h3{display:block;margin:0 0 2px;color:var(--ink);font-size:14px}#toqdlg ul{padding-left:20px}#toqdlg li{margin:6px 0}
+#toqdlg .why{background:linear-gradient(100deg,#b8860b22,#8b3ffc18);border-radius:14px;padding:14px}#toqdlg [data-l]>*+*{margin-top:16px}
+#toqdlg details{margin-top:12px;border:1px solid var(--line);border-radius:12px;padding:10px 14px}#toqdlg summary{cursor:pointer;font-weight:600}
+#toqdlg details h4{margin:12px 0 2px;font-size:13px;color:var(--mute)}#toqdlg details ul{padding-left:0}#toqdlg details li{margin:2px 0;list-style:none}#toqdlg details time{font-variant-numeric:tabular-nums;color:var(--mute);margin-right:10px}
+#toqdlg details li{display:grid;grid-template-columns:76px 1fr auto;gap:8px;align-items:center;margin:0;padding:5px 0;border-bottom:1px solid var(--line)}#toqdlg details li time{margin:0;font-weight:700;color:#b8860b}#toqdlg details li button{width:34px;height:34px;padding:0;font-size:12px}
+#toqtoggle.off{background:var(--card);color:var(--ink)}
+#jpbtn{background:#fff;border:1px solid #fff;color:#b3121f;font-weight:700;opacity:.82}#jpbtn.on{opacity:1;background:#bc002d;border-color:#bc002d;color:#fff;box-shadow:0 0 0 2px #fff8,0 0 14px 3px #ff5a6ecc}#jpinfo{padding:7px 11px;background:#ffd9df;border-color:#ffd9df;color:#7a0a1c}
+#jpgrp{display:inline-flex;gap:6px}#jpdlg .feat{border-color:#d0103a;background:color-mix(in srgb,#d0103a 7%,var(--card))}#jpdlg{width:min(520px,100%)}#jpdlg h2{color:#d0103a}#jpdlg h3{display:block;margin:0 0 6px;color:var(--ink);font-size:14px}#jpdlg ul{padding-left:20px}#jpdlg li{margin:6px 0}#jpdlg [data-l]>*+*{margin-top:16px}
+#jpdlg .why{background:linear-gradient(100deg,#bc002d1f,#ff8fa31f);border-radius:14px;padding:14px}
+.jplist h4{margin:16px 0 4px;font-size:13px;color:var(--mute)}.jprow{display:grid;grid-template-columns:52px 1fr auto;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}.jprow time{font-variant-numeric:tabular-nums;font-weight:700;color:#d0103a}.jprow small{display:block;color:var(--mute)}.jprow button{width:34px;height:34px;padding:0;font-size:12px}
+#jptoggle.off{background:var(--card);color:var(--ink)}
 dialog::backdrop{background:#0006}dialog>*+*{margin-top:16px}
 dialog input{width:100%}dialog p{white-space:pre-wrap}a{color:inherit}
 @media(max-width:820px){body{height:auto;min-height:100dvh}main{display:block}section{display:none}section.show{display:block}#tabs{display:flex}#tabs button{flex:1}}
@@ -232,7 +244,7 @@ window.ZOAUTH={code:q.get('code'),error:q.get('error'),state:q.get('state')};
 <circle id="orb" cx="650" cy="40" r="24" fill="#ffd23f"/>
 <path d="M0 75Q150 25 330 75T800 60V100H0Z" fill="#34c3a6"/><path d="M0 92Q220 55 430 88T800 82V100H0Z" fill="#168f86"/>
 <g fill="#ff5d8f"><circle cx="480" cy="72" r="7"/><circle cx="520" cy="82" r="5"/><circle cx="740" cy="68" r="8"/></g>
-<path d="M480 79v16M520 87v9M740 76v18" stroke="#0d5c57" stroke-width="2"/></svg><div id="hrow"><strong id="hello"></strong><span class="hb"><button type="button" class="pro-t" data-hb="ideas" title="Get event ideas for the categories your week is missing" aria-label="Get event ideas for the categories your week is missing">✨</button><button type="button" data-hb="add" title="Add an event to your calendar. ZenPro asks for permission the first time" aria-label="Add an event to your calendar. ZenPro asks for permission the first time">+</button></span></div><div id="next"></div></div>
+<path d="M480 79v16M520 87v9M740 76v18" stroke="#0d5c57" stroke-width="2"/></svg><div id="hrow"><button id="toqbtn" type="button" aria-pressed="false" title="Turn the military bugle calls on or off in today's calendar, each with its sound at the right time"></button><button id="toqinfo" type="button" title="How the bugle calls work" aria-label="How the bugle calls work">ⓘ</button><span id="jpgrp"><button id="jpbtn" type="button" aria-pressed="false" title="Turn the Japan mode sounds on or off in today's calendar, each with its sound at the right time"></button><button id="jpinfo" type="button" title="How Japan mode works" aria-label="How Japan mode works">ⓘ</button></span><strong id="hello"></strong><span class="hb"><button type="button" class="pro-t" data-hb="ideas" title="Get event ideas for the categories your week is missing" aria-label="Get event ideas for the categories your week is missing">✨</button><button type="button" data-hb="add" title="Add an event to your calendar. ZenPro asks for permission the first time" aria-label="Add an event to your calendar. ZenPro asks for permission the first time">+</button></span></div><div id="next"></div></div>
 <div class="row" id="pills"></div>
 <div class="row"><input id="kw" title="Type a word to highlight matching events and dim the rest" placeholder="Highlight a keyword" aria-label="Highlight a keyword"><span class="row" id="words"></span></div>
 <div id="msg" role="status"></div>
@@ -298,6 +310,7 @@ Android or desktop Chrome: open the browser menu, then choose “Install app” 
   <li><b>Year view</b> <small>(ZenPro)</small>: all 12 months with colored days. Tap a day to see its events.</li>
   <li><b>Free time</b> <small>(ZenPro)</small>: finds gaps of 30+ minutes in the next 7 days and sends them by WhatsApp or copy.</li>
   <li><b>ZenPro chat</b> <small>(ZenPro)</small>: ask “What do I have today?” or “When am I free?”. It can read replies aloud (Voice on/off). To chat, tap <b>Connect Pollinations</b> once: replies use your own Pollinations balance.</li>
+  <li><b>⛩️ Japan mode</b>: a day of Japanese bells, drums and chimes in Today and Tomorrow, each played at its time.</li>
   <li><b>Pocket Mode</b>: use every feature without Google. Add, move and delete events and they are saved in this browser. <b>Export / Import</b> backs them up as .ics or .json, or brings in events from another calendar.</li>
   <li><b>Dark / Light</b>, <b>Install</b> as an app, <b>Refresh</b>, <b>Settings</b> and <b>Request access</b> for early access.</li></ul></div>
  <div class="why"><h3>Why ZenPro is so convenient</h3><ul>
@@ -339,6 +352,7 @@ Android or desktop Chrome: open the browser menu, then choose “Install app” 
   <li><b>Vista anual</b> <small>(ZenPro)</small>: los 12 meses con los días coloreados. Pulsa un día para ver sus eventos.</li>
   <li><b>Tiempo libre</b> <small>(ZenPro)</small>: encuentra huecos de 30 minutos o más en los próximos 7 días y los envía por WhatsApp o los copia.</li>
   <li><b>Chat de ZenPro</b> <small>(ZenPro)</small>: pregunta “¿Qué tengo hoy?” o “¿Cuándo estoy libre?”. Puede leer las respuestas en voz alta (Voz activada/desactivada). Para chatear, pulsa <b>Conectar Pollinations</b> una vez: las respuestas usan tu propio saldo de Pollinations.</li>
+  <li><b>⛩️ Modo Japón</b>: un día de campanas, tambores y carrillones japoneses en Hoy y Mañana, cada uno a su hora.</li>
   <li><b>Modo bolsillo</b>: usa todas las funciones sin Google. Añade, mueve y borra eventos y se guardan en este navegador. <b>Exportar / Importar</b> los copia como .ics o .json, o trae eventos de otro calendario.</li>
   <li><b>Oscuro / Claro</b>, <b>Instalar</b> como app, <b>Actualizar</b>, <b>Ajustes</b> y <b>Solicitar acceso</b> para el acceso anticipado.</li></ul></div>
  <div class="why"><h3>Por qué ZenPro es tan cómodo</h3><ul>
@@ -348,6 +362,76 @@ Android or desktop Chrome: open the browser menu, then choose “Install app” 
   <li>Funciona en móvil, tableta y ordenador, y se instala como una app nativa.</li>
   <li>Compartir tu disponibilidad lleva dos toques en lugar de diez mensajes.</li></ul></div>
  <small>Consejo: pasa el ratón por cualquier botón para ver qué hace.</small></div>
+</dialog>
+<dialog id="toqdlg" aria-label="Bugle calls">
+ <button title="Close this window" onclick="this.closest('dialog').close()">Close</button>
+ <div data-l="en"><h2>🎺 Military bugle calls</h2>
+ <p>Adds the barracks bugle-call schedule (Reveille, Mess, Retreat, Taps…) to your day and plays each call at its time, on a bugle (and the whistle for the Scouts).</p>
+ <div class="feat"><h3>How to use it</h3><ul>
+  <li>Press <b>🎺 Bugle calls</b> to turn them on or off. ZenPro remembers your choice in this browser.</li>
+  <li>The calls appear in the <b>Today</b> column (and in <b>Tomorrow</b>) marked with 🎺, next to your real events. They are not saved to Google Calendar and they never touch your events: turn the button off and they disappear.</li>
+  <li>Press <b>▶</b> next to any call in the schedule below to hear a sample, or tap a call in your day to see its details.</li>
+  <li><b>Test the sound</b> plays the next call of the day.</li></ul></div>
+ <div><h3>What plays and when</h3><ul>
+  <li><b>Every day:</b> from 06:30 to 22:00 (Reveille, Mess, Retreat, Taps…) plus the Evening Prayer call at sunset, worked out for your location (Madrid unless you already allowed location).</li>
+  <li><b>Monday to Friday:</b> drill, class call, cease fire and fatigue, plus one special call a day (bosun’s pipe, boots and saddles, fire, general call, charge).</li>
+  <li><b>Saturdays:</b> hunt calls and the Scout camp whistle and bugle. <b>Sundays:</b> Reveille with flourishes, religious service, British mess and post call.</li>
+  <li><b>1st and 15th:</b> Pay call. <b>Spanish public holidays:</b> flourished Reveille instead of the usual one. <b>11 November:</b> Last Post and Rouse at 11:00.</li></ul>
+  <div class="toqlist" data-lang="en"></div></div>
+ <div class="why"><h3>So that they sound</h3><ul>
+  <li>ZenPro must be open in the browser (or installed as an app) at that moment. A closed page cannot make sound.</li>
+  <li>Browsers only allow sound after you touch the screen: if you reload the page, tap anywhere once. On iPhone the silent switch and the volume also count.</li>
+  <li>Sounds are synthesized on your device and are inspired by the traditional melodies; they are not official recordings. Nothing is sent to any server.</li></ul></div>
+ <small>Tip: keep this window handy with the ⓘ button next to 🎺.</small></div>
+ <div data-l="es"><h2>🎺 Toques militares</h2>
+ <p>Añade a tu día el horario de toques de cuartel (Diana, Rancho, Retreta, Silencio…) y hace sonar cada uno a su hora, con sonido de corneta (y el silbato de los scouts).</p>
+ <div class="feat"><h3>Cómo se usa</h3><ul>
+  <li>Pulsa <b>🎺 Toques</b> para activarlos o desactivarlos. ZenPro recuerda tu elección en este navegador.</li>
+  <li>Los toques aparecen en la columna <b>Hoy</b> (y en <b>Mañana</b>) marcados con 🎺, junto a tus eventos reales. No se guardan en Google Calendar ni tocan tus eventos: desactiva el botón y desaparecen.</li>
+  <li>Pulsa <b>▶</b> junto a cualquier toque del horario de abajo para escuchar una muestra, o toca un toque de tu día para ver su detalle.</li>
+  <li><b>Probar el sonido</b> reproduce el próximo toque del día.</li></ul></div>
+ <div><h3>Qué suena y cuándo</h3><ul>
+  <li><b>Todos los días:</b> de 06:30 a 22:00 (Diana, Rancho, Retreta, Silencio…) y el Toque de Oración al atardecer, calculado para tu ubicación (Madrid, salvo que ya hayas permitido la ubicación).</li>
+  <li><b>De lunes a viernes:</b> instrucción, llamada a clase, alto el fuego y fagina, más un toque especial cada día (honores de pito, botas y sillas, incendio, generala, a la carga).</li>
+  <li><b>Sábados:</b> toques de caza y campamento scout con silbato y corneta. <b>Domingos:</b> Diana Floreada, servicio religioso, rancho británico y llamada al poste.</li>
+  <li><b>Días 1 y 15:</b> Paga. <b>Festivos de España:</b> Diana Floreada en lugar de la Diana. <b>11 de noviembre:</b> Último puesto y Rouse a las 11:00.</li></ul>
+  <div class="toqlist" data-lang="es"></div></div>
+ <div class="why"><h3>Para que suenen</h3><ul>
+  <li>ZenPro tiene que estar abierto en el navegador (o instalado como app) en ese momento. Una página cerrada no puede sonar.</li>
+  <li>Los navegadores solo permiten sonido tras tocar la pantalla: si recargas la página, toca en cualquier sitio una vez. En iPhone también cuentan el interruptor de silencio y el volumen.</li>
+  <li>Los sonidos se sintetizan en tu dispositivo y están inspirados en las melodías tradicionales; no son grabaciones oficiales. No se envía nada a ningún servidor.</li></ul></div>
+ <small>Consejo: tienes esta ventana siempre a mano con el botón ⓘ junto a 🎺.</small></div>
+ <p id="toqstate" role="status" style="color:var(--mute);font-size:13px"></p>
+ <div class="row"><button class="on" id="toqtoggle" type="button"></button><button id="toqtest" type="button" title="Play the next bugle call of the day"></button></div>
+</dialog>
+<dialog id="jpdlg" aria-label="Japan mode">
+ <button title="Close this window" onclick="this.closest('dialog').close()">Close</button>
+ <div data-l="en"><h2>⛩️ Japan mode</h2>
+ <p>Travel through a day in Japan: temple bells, wooden boards, taiko drums, school chimes and town-hall melodies, each one on your calendar and played at its time.</p>
+ <div class="feat"><h3>How to use it</h3><ul>
+  <li>Press <b>⛩️ Japan mode</b> to turn it on or off. ZenPro remembers your choice in this browser.</li>
+  <li>The sounds appear in the <b>Today</b> and <b>Tomorrow</b> columns marked with ⛩️. They live only in ZenPro, so your Google Calendar stays exactly as it is.</li>
+  <li>Tap <b>▶</b> in the schedule below, or tap an event, to listen whenever you like.</li>
+  <li>It works on its own or together with the bugle calls. Sounds that fall at the same minute play one after another.</li></ul></div>
+ <div><h3>The schedule</h3><div class="jplist" data-lang="en"></div></div>
+ <div class="why"><h3>So that they sound</h3><ul>
+  <li>Keep ZenPro open in the browser (or installed as an app). Times follow your device clock.</li>
+  <li>Browsers allow sound after you touch the screen: after reloading, tap anywhere once. On iPhone, turn the volume up and silent mode off.</li>
+  <li>Sounds are synthesized on your device and inspired by the Japanese ones; they are artistic recreations.</li></ul></div></div>
+ <div data-l="es"><h2>⛩️ Modo Japón</h2>
+ <p>Recorre un día en Japón: campanas de templo, tablas de madera, tambores taiko, carrillones escolares y melodías municipales, cada uno en tu calendario y sonando a su hora.</p>
+ <div class="feat"><h3>Cómo se usa</h3><ul>
+  <li>Pulsa <b>⛩️ Modo Japón</b> para activarlo o desactivarlo. ZenPro recuerda tu elección en este navegador.</li>
+  <li>Los sonidos aparecen en las columnas <b>Hoy</b> y <b>Mañana</b> marcados con ⛩️. Viven solo en ZenPro, así que tu Google Calendar se queda tal como está.</li>
+  <li>Pulsa <b>▶</b> en el horario de abajo, o toca un evento, para escucharlo cuando quieras.</li>
+  <li>Funciona solo o junto con los toques militares. Los sonidos que coinciden en el mismo minuto suenan uno detrás de otro.</li></ul></div>
+ <div><h3>El horario</h3><div class="jplist" data-lang="es"></div></div>
+ <div class="why"><h3>Para que suenen</h3><ul>
+  <li>Ten ZenPro abierto en el navegador (o instalado como app). Las horas siguen el reloj de tu dispositivo.</li>
+  <li>Los navegadores permiten sonido tras tocar la pantalla: al recargar, toca en cualquier sitio una vez. En iPhone, sube el volumen y desactiva el modo silencio.</li>
+  <li>Los sonidos se sintetizan en tu dispositivo y se inspiran en los japoneses; son recreaciones artísticas.</li></ul></div></div>
+ <p id="jpstate" role="status" style="color:var(--mute);font-size:13px"></p>
+ <div class="row"><button class="on" id="jptoggle" type="button"></button><button id="jptest" type="button" title="Play the next sound of the day"></button></div>
 </dialog>
 <dialog id="ask" aria-label="Request access">
  <h2>Request access</h2>
@@ -589,7 +673,21 @@ const ES={
 "That file is not a valid .ics or .json calendar.":"Ese archivo no es un calendario .ics o .json válido.",
 "No events were found in that file.":"No se encontraron eventos en ese archivo.",
 "Imported":"Importado",
-"Family":"Familia"
+"Family":"Familia",
+"Bugle calls":"Toques",
+"Turn the military bugle calls on or off in today's calendar, each with its sound at the right time":"Activa o desactiva los toques militares en el calendario de hoy, cada uno con su sonido a su hora",
+"How the bugle calls work":"Cómo funcionan los toques",
+"Turn on bugle calls":"Activar toques","Turn off bugle calls":"Desactivar toques",
+"Test the sound":"Probar el sonido","Play the next bugle call of the day":"Reproduce el próximo toque del día",
+"Bugle call":"Toque","Listen":"Escuchar",
+"Played by ZenPro while this page is open.":"Lo hace sonar ZenPro mientras esta página está abierta.",
+"See the full schedule":"Ver el horario completo","Sunset":"Atardecer","At sunset":"Al atardecer",
+"Every day":"Todos los días","Monday to Friday":"De lunes a viernes","Mondays":"Lunes","Tuesdays":"Martes","Wednesdays":"Miércoles","Thursdays":"Jueves","Fridays":"Viernes","Saturdays":"Sábados","Sundays":"Domingos",
+"1st and 15th of each month":"Días 1 y 15 de cada mes","Spanish public holidays":"Festivos de España","11 November":"11 de noviembre",
+"Bugle calls are off.":"Los toques están desactivados.",
+"Bugle calls are on. Sound is ready.":"Los toques están activados. El sonido está listo.",
+"Bugle calls are on. Tap the screen once to unlock the sound.":"Los toques están activados. Toca la pantalla una vez para desbloquear el sonido.",
+"Tap the screen once to unlock the bugle sound.":"Toca la pantalla una vez para desbloquear el sonido de la corneta."
 };
 let LANG=store.get('lang')||((navigator.language||'').toLowerCase().startsWith('es')?'es':'en');
 if(LANG!=='es')LANG='en';
@@ -745,14 +843,14 @@ function saveLocal(){
 }
 function persist(){return pocket?saveLocal():saveCal()}
 const GC={'1':'#7986cb','2':'#33b679','3':'#8e24aa','4':'#e67c73','5':'#f6bf26','6':'#f4511e','7':'#039be5','8':'#616161','9':'#3f51b5','10':'#0b8043','11':'#d50000'};
-const colorOf=e=>GC[e.gc]||CATS[catOf(e)]?.c||e.cal.color; // a colour set in Google wins
+const colorOf=e=>e.toque?e.cal.color:GC[e.gc]||CATS[catOf(e)]?.c||e.cal.color; // a colour set in Google wins
 function row(e,when,cls=''){
   const k=catOf(e),color=colorOf(e);
   const i=shown.push(e)-1,hay=(e.title+' '+e.loc+' '+e.desc).toLowerCase();
   if(word)cls+=hay.includes(word)?' hit':' dim';
-  const meta=[e.allDay?tr('All day'):dur(e.e-e.s),e.video?tr('📹 Video'):'',e.app?'✦ ZenPro':'',e.loc&&!e.loc.startsWith('http')?'📍 '+esc(e.loc):''].filter(Boolean).join(' · ');
+  const meta=[e.toque?(e.jp?esc(e.inst):tr('Bugle call')):e.allDay?tr('All day'):dur(e.e-e.s),e.video?tr('📹 Video'):'',e.app?'✦ ZenPro':'',e.loc&&!e.loc.startsWith('http')?'📍 '+esc(e.loc):''].filter(Boolean).join(' · ');
   if(editable(e))cls+=' mv';
-  return`<button class="ev ${cls}" title="Open event details" data-i="${i}" style="--c:${esc(color)}"><time>${when}</time><span class="b">${k?CATS[k].i+' ':''}${esc(e.title)}<small>${meta}</small></span></button>`;
+  return`<button class="ev ${cls}" title="Open event details" data-i="${i}" style="--c:${esc(color)}"><time>${when}</time><span class="b">${e.toque?(e.jp?'⛩️ ':'🎺 '):k?CATS[k].i+' ':''}${esc(e.title)}<small>${meta}</small></span></button>`;
 }
 const range=e=>e.allDay?tr('All day'):time(e.s)+'<br>'+time(e.e);
 const none=t=>`<p class="empty">${data.cals.length?t:tr('Connect Google Calendar or try Pocket Mode.')}</p>`;
@@ -801,7 +899,7 @@ function render(){
   $('#pills').insertAdjacentHTML('beforeend',`<div class="key">${Object.keys(CATS).filter(k=>used.has(k)).map(k=>`<span style="--c:${CATS[k].c}"><span class="dot"></span>${CATS[k].i} ${esc(tr(CATS[k].n))}</span>`).join('')}</div>`);
   const all=data.events.filter(e=>!hidden.has(e.cal.id)&&(!q||[e.title,e.loc,e.desc,...e.att].join(' ').toLowerCase().includes(q))).sort((a,b)=>a.s-b.s);
 
-  const today=all.filter(e=>on(e,t0,t1)),focus=today.find(e=>!e.allDay&&e.e>now);
+  const today=all.filter(e=>on(e,t0,t1)).concat(TQ_ON?bugleFor(t0):[],JP_ON?japanFor(t0):[]).sort((a,b)=>a.s-b.s),focus=today.find(e=>!e.allDay&&e.e>now);
   let html='',marked=false;const mark=`<div class="now">${tr('Now')} ${time(now)}</div>`;
   for(const e of today){
     if(!marked&&!e.allDay&&e.s>now){html+=mark;marked=true}
@@ -811,7 +909,7 @@ function render(){
   const col=document.querySelectorAll('section');
   col[0].innerHTML=hd(tr('Today'),dayHd(t0),'add','<button type="button" data-hb="share" title="'+esc(tr('Share today\'s plan on WhatsApp'))+'" aria-label="'+esc(tr('Share today\'s plan on WhatsApp'))+'">'+$('#sharewa').innerHTML+'</button>')+html+(today.length?'':none(tr('Nothing scheduled today.')));col[0].dataset.day=dkey(t0);
 
-  const tmr=all.filter(e=>on(e,tx,day(tx,1)));let th='';
+  const tmr=all.filter(e=>on(e,tx,day(tx,1))).concat(TQ_ON?bugleFor(tx):[],JP_ON?japanFor(tx):[]).sort((a,b)=>a.s-b.s);let th='';
   for(const e of tmr)th+=row(e,range(e));
   col[1].innerHTML=hd(off[1]?fmt(tx,{weekday:'long'}):tr('Tomorrow'),dayHd(tx),'addtmr')+th+(tmr.length?'':none(off[1]?nerr||tr('No events match.'):tr('Nothing scheduled tomorrow.')));col[1].dataset.day=dkey(tx);pnav(col[1],1,'Tomorrow');
 
@@ -844,7 +942,7 @@ function render(){
   if(mkey!==mKey){mKey=mkey;pend[2]=pend[3]=true}
   for(const i of [2,3])if(pend[i])anchorCol(i);else col[i].scrollTop=i===2?keepW:keepM;
 
-  $('#stats').innerHTML=`<span><b>${dur(busy(today,t0,t1))}</b>${tr('scheduled today')}</span><span><b>${best?fmt(best.d,{weekday:'long'}):tr('None')}</b>${tr('busiest day left this week')}</span><span><b>${left.length}</b>${tr('events left this month')}</span>`;
+  $('#stats').innerHTML=`<span><b>${dur(busy(today.filter(e=>!e.toque),t0,t1))}</b>${tr('scheduled today')}</span><span><b>${best?fmt(best.d,{weekday:'long'}):tr('None')}</b>${tr('busiest day left this week')}</span><span><b>${left.length}</b>${tr('events left this month')}</span>`;
 
   const count={},skip=new Set('with from and the for day your event con de del la el los las para una por dia que'.split(' '));
   all.filter(e=>e.e>t0).forEach(e=>new Set(e.title.toLowerCase().match(/\p{L}{3,}/gu)).forEach(w=>skip.has(w)||(count[w]=(count[w]||0)+1)));
@@ -861,7 +959,7 @@ function inspect(e){
   <div>${short(e.s)}${e.allDay?(day(e.e,-1)>e.s?' '+tr('to')+' '+short(day(e.e,-1)):', '+tr('all day')):', '+time(e.s)+' '+tr('to')+' '+(+day(e.s)!==+day(e.e)?short(e.e)+' ':'')+time(e.e)+' ('+dur(e.e-e.s)+')'}</div>
   ${e.loc?`<div>📍 ${esc(e.loc)}</div>`:''}${e.video?`<div><a href="${esc(e.video)}" target="_blank" rel="noopener">${tr('Join video call')}</a></div>`:''}
   ${e.att.length?`<div><b>${tr('Attendees')}</b><br>${e.att.map(esc).join('<br>')}</div>`:''}${e.app?`<div>✦ ${tr('Created with ZenPro')}</div>`:''}<p>${esc(e.desc||tr('No description.'))}</p>
-  ${e.link?`<a href="${esc(e.link)}" target="_blank" rel="noopener">${tr('Open in Google Calendar')}</a>`:`<small>${tr('This event is saved in this browser only.')}</small>`}`;
+  ${e.link?`<a href="${esc(e.link)}" target="_blank" rel="noopener">${tr('Open in Google Calendar')}</a>`:e.toque?`<small>${tr('Played by ZenPro while this page is open.')}</small><div><button type="button" class="on" onclick="${e.jp?'jpListen':'tqListen'}('${e.key}')">▶ ${tr('Listen')}</button></div>`:`<small>${tr('This event is saved in this browser only.')}</small>`}`;
   $('#detail').showModal();
 }
 const status=()=>$('#connect').textContent=tr(token?'Disconnect':'Connect Google Calendar');
@@ -2165,14 +2263,361 @@ function applyLang(){
   document.title=LANG==='es'?'ZenPro · Claridad al instante':'ZenPro · Instant schedule clarity';
   document.querySelector('meta[name=description]').content=LANG==='es'?'Mira hoy, esta semana, este mes y todo el año desde tu Google Calendar.':'See today, this week, this month and the whole year from your Google Calendar.';
   document.querySelectorAll('#lang a').forEach(a=>a.setAttribute('aria-current',String(a.getAttribute('lang')===LANG)));
-  status();theme(document.documentElement.classList.contains('dark'));voiceBtn();pollBtn();applyPro();
+  status();theme(document.documentElement.classList.contains('dark'));voiceBtn();pollBtn();applyPro();toqBtn();jpBtn();
 }
 function setLang(l){
   if(l===LANG)return;LANG=l;store.set('lang',l);stopVoice();
   applyLang();if(pocket){nameCals();data=local}say(pocket?tr('Pocket Mode: everything you add is saved in this browser.'):savedNote());render();
   if($('#sug').open)drawSug();
+  if($('#jpdlg').open)jpList();
+  if($('#toqdlg').open)toqList();
 }
 document.querySelectorAll('#lang a').forEach(a=>a.onclick=e=>{e.preventDefault();setLang(a.getAttribute('lang'))});
+/* TOQUES MILITARES: optional bugle-call schedule shown in the Today and Tomorrow columns, with a synthesized sound at each time.
+   Nothing is saved in Google Calendar: the calls are generated here and vanish when the button is turned off. */
+var TQ_ON=store.get('toques')==='1',tqCtx=null,tqOut=null,tqNext=0,tqFired={},tqCache={k:'',list:[]},tqPos=[40.6,-3.7],tqWarned=0;
+try{const f=JSON.parse(store.get('toques-fired')||'{}');if(f.d===dkey(new Date))tqFired=f.ids||{}}catch{}
+try{const p=JSON.parse(store.get('toques-pos')||'null');if(p&&isFinite(p[0])&&isFinite(p[1]))tqPos=p}catch{}
+if(navigator.permissions&&navigator.geolocation)navigator.permissions.query({name:'geolocation'}).then(p=>{ // only reuses a location you already allowed
+  if(p.state==='granted')navigator.geolocation.getCurrentPosition(g=>{tqPos=[g.coords.latitude,g.coords.longitude];store.set('toques-pos',JSON.stringify(tqPos));tqCache.k='';if(TQ_ON)render()},()=>{})
+}).catch(()=>{});
+const TQ_CAL={id:'toques',name:'Toques',color:'#b8860b',role:'reader'};
+const TQ_DAILY=[['06:30','Limpieza de cubierta','sweepers'],['06:40','Llamada a cuadras','stable'],['06:50','Primera llamada','first'],['07:00','Diana','reveille'],['07:15','Rancho','mess'],['07:30','Llamada a enfermería','sick'],['07:45','Asamblea','assembly'],['07:55','A la bandera','color'],['08:00','Llamada al trabajo','work'],['08:15','Fajina','fatigue'],['08:30','Llamada a oficiales','officers'],['12:00','Rancho','mess'],['12:15','Parlamento','parley'],['12:30','Correo','mail'],['13:00','Atención','attention'],['15:30','Llamada a cuadras','stable'],['15:45','Abrevar','water'],['16:30','Fin de actividad','recall'],['17:00','Retreta','retreat'],['17:05','A la bandera','color'],['17:15','Toque de Paseo','paseo'],['17:30','Rancho','mess'],['18:00','Relevo de guardia','guard'],['18:15','Arresto / Prevención','arresto'],['21:00','Último puesto','lastpost'],['21:02','Rouse','rouse'],['21:30','Retreta nocturna','tattoo'],['22:00','Silencio','taps']];
+const TQ_WEEKDAY=[['09:00','Instrucción','drill'],['10:15','Llamada a clase','school'],['11:45','Alto el fuego','cease'],['14:30','Fagina','fagina']];
+const TQ_DOW={1:[['11:00','Honores de pito','pipe']],2:[['14:00','Botas y sillas','boots']],3:[['10:30','Incendio','fire']],4:[['10:30','Generala','generala'],['14:00','Botas y sillas','boots']],5:[['15:00','A la carga','charge']],
+ 6:[['09:00','La Bienvenue (caza)','bienvenue'],['09:30','Avistamiento (caza)','vue'],['09:50','Llamada del ayudante','adjutant'],['10:00','Redobles y floreos','ruffles'],['11:30','Campamento Scout (silbato y corneta)','scout'],['16:00','Llamada al poste','post'],['18:30','Halali (caza)','halali'],['20:30','Campamento Scout (silbato y corneta)','scout']],
+ 0:[['09:30','Servicio religioso','church'],['13:30','Rancho británico (Roast Beef of Old England)','roast'],['16:00','Llamada al poste','post']]};
+const TQ_FLOREADA=['07:00','Diana Floreada (en lugar de la Diana)','floreada'],TQ_PAGA=['10:00','Paga','pay'],TQ_NOV11=[['11:00','Último puesto','lastpost'],['11:02','Rouse (justo después del Último puesto)','rouse']];
+function tqEaster(y){const a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),mo=Math.floor((h+l-7*m+114)/31),da=(h+l-7*m+114)%31+1;return new Date(y,mo-1,da)}
+function tqHoliday(d){const k=(d.getMonth()+1)*100+d.getDate();return [101,106,501,815,1012,1101,1206,1208,1225].includes(k)||+day(d)===+day(tqEaster(d.getFullYear()),-2)} // national holidays, Good Friday included
+function tqSunset(d,lat,lon){ // standard sunrise-equation, good to a minute or two
+  const R=Math.PI/180,N=Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(d.getFullYear(),0,0))/864e5),lh=lon/15,t=N+(18-lh)/24,M=.9856*t-3.289;
+  let L=(M+1.916*Math.sin(M*R)+.02*Math.sin(2*M*R)+282.634)%360;if(L<0)L+=360;
+  let RA=Math.atan(.91764*Math.tan(L*R))/R;RA=(RA+360)%360;RA+=Math.floor(L/90)*90-Math.floor(RA/90)*90;RA/=15;
+  const sd=.39782*Math.sin(L*R),cd=Math.cos(Math.asin(sd)),ch=(Math.cos(90.833*R)-sd*Math.sin(lat*R))/(cd*Math.cos(lat*R));
+  if(ch>1||ch<-1)return null;
+  const H=Math.acos(ch)/R/15;let ut=(H+RA-.06571*t-6.622-lh)%24;if(ut<0)ut+=24;
+  const x=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())+ut*36e5);return new Date(d.getFullYear(),d.getMonth(),d.getDate(),x.getHours(),x.getMinutes());
+}
+// English names of the calls; in Spanish the original names are shown.
+const TQ_EN={'Limpieza de cubierta':'Sweepers','Llamada a cuadras':'Stable Call','Primera llamada':'First Call','Diana':'Reveille','Rancho':'Mess Call','Llamada a enfermería':'Sick Call','Asamblea':'Assembly','A la bandera':'To the Color','Llamada al trabajo':'Work Call','Fajina':'Fatigue Call','Llamada a oficiales':'Officers’ Call','Parlamento':'Parley','Correo':'Mail Call','Atención':'Attention','Abrevar':'Water Call','Fin de actividad':'Recall','Retreta':'Retreat','Toque de Paseo':'Toque de Paseo','Relevo de guardia':'Guard Mounting','Arresto / Prevención':'Toque de Arresto','Último puesto':'Last Post','Rouse':'Rouse','Retreta nocturna':'Tattoo','Silencio':'Taps','Toque de Oración':'Toque de Oración',
+'Instrucción':'Drill Call','Llamada a clase':'School Call','Alto el fuego':'Cease Firing','Fagina':'Fagina','Honores de pito':'Piping the Side','Botas y sillas':'Boots and Saddles','Incendio':'Fire Call','Generala':'Generala','A la carga':'Charge',
+'La Bienvenue (caza)':'La Bienvenue (hunt)','Avistamiento (caza)':'Sighting (hunt)','Llamada del ayudante':'Adjutant’s Call','Redobles y floreos':'Ruffles and Flourishes','Campamento Scout (silbato y corneta)':'Scout Camp call (whistle and bugle)','Llamada al poste':'Call to the Post','Halali (caza)':'Halali (hunt)',
+'Servicio religioso':'Church Call','Rancho británico (Roast Beef of Old England)':'Roast Beef of Old England','Diana Floreada (en lugar de la Diana)':'Diana Floreada (instead of Reveille)','Paga':'Pay Call','Rouse (justo después del Último puesto)':'Rouse (right after the Last Post)'};
+const tqName=n=>LANG==='es'?n:TQ_EN[n]||n;
+function bugleFor(d){
+  d=day(d);const k=dkey(d)+LANG+tqPos.join();if(tqCache.k===k)return tqCache.list;
+  const dow=d.getDay(),hol=tqHoliday(d),dm=d.getDate(),out=[],add=(a,scope)=>out.push({a,scope});
+  const floreada=dow===0||hol;
+  TQ_DAILY.forEach(a=>{if(a[2]==='reveille'&&floreada)return;add(a,'Every day')});
+  if(floreada)add(TQ_FLOREADA,dow===0?'Sundays':'Spanish public holidays');
+  if(dow>=1&&dow<=5)TQ_WEEKDAY.forEach(a=>add(a,'Monday to Friday'));
+  (TQ_DOW[dow]||[]).forEach(a=>add(a,['Sundays','Mondays','Tuesdays','Wednesdays','Thursdays','Fridays','Saturdays'][dow]));
+  if(dm===1||dm===15)add(TQ_PAGA,'1st and 15th of each month');
+  if(d.getMonth()===10&&dm===11)TQ_NOV11.forEach(a=>add(a,'11 November'));
+  const ss=tqSunset(d,tqPos[0],tqPos[1]);
+  const evs=out.map(({a,scope})=>{const[h,m]=a[0].split(':');return{t:new Date(d.getFullYear(),d.getMonth(),d.getDate(),+h,+m),title:a[1],key:a[2],scope}});
+  if(ss)evs.push({t:ss,title:'Toque de Oración',key:'oracion',scope:'At sunset'});
+  evs.sort((a,b)=>a.t-b.t);
+  const list=evs.map((v,i)=>{const nx=evs[i+1],gap=nx?(nx.t-v.t)/6e4:5,mins=Math.max(1,Math.min(5,gap||1));
+    return{cal:{...TQ_CAL,name:LANG==='es'?'Toques':'Bugle calls'},s:v.t,e:new Date(+v.t+mins*6e4),title:tqName(v.title),loc:'',desc:tr(v.scope),att:[],allDay:false,toque:true,key:v.key,tid:dkey(d)+'|'+v.key+'|'+v.title+'|'+(+v.t)}});
+  tqCache={k,list};return list;
+}
+/* SOUND: the same synthesized bugle and scout whistle, with the same melodies, as the clock app (Web Audio, no audio files). */
+const BF = { G3: 196, C4: 261.63, E4: 329.63, G4: 392, C5: 523.25, E5: 659.25, G5: 783.99, W1: 2349, W2: 2794 };  // W1/W2 = Scout whistle
+const BUGLE = {
+    first:    { beat: 0.40, s: 'G4:.5 C5:.5 E5:.5 G5:1.5 R:.25 E5:.5 C5:.5 E5:.5 G5:2' },
+    reveille: { beat: 0.34, s: 'G4:.33 G4:.33 G4:.33 C5:1 E5:.33 E5:.33 E5:.33 G5:1.5 R:.25 G5:.33 E5:.33 C5:.33 E5:.33 G5:.33 E5:.33 C5:2' },
+    mess:     { beat: 0.38, s: 'G4:.25 G4:.25 C5:.5 G4:.25 G4:.25 C5:.5 E5:.25 E5:.25 G5:.5 E5:.5 C5:.5 G4:.25 C5:.25 E5:.5 C5:1.5' },
+    assembly: { beat: 0.40, s: 'C5:.5 C5:.25 E5:.25 G5:1 E5:.5 C5:.5 G4:1 R:.25 C5:.5 E5:.5 G5:2' },
+    work:     { beat: 0.34, s: 'G4:.3 C5:.3 E5:.3 G5:.7 E5:.3 G5:.3 C5:.5 E5:.5 G5:1.8' },
+    recall:   { beat: 0.40, s: 'G4:.5 G4:.5 C5:.5 E5:1.5 R:.25 G4:.5 C5:.5 E5:.5 C5:1.8' },
+    retreat:  { beat: 0.46, s: 'G4:.5 C5:.5 E5:.5 G5:1.5 E5:.5 C5:.5 G4:.5 C5:1.5 R:.25 E5:.5 G5:.5 C5:2' },
+    tattoo:   { beat: 0.50, s: 'G4:.5 G4:.5 C5:1 G4:.5 G4:.5 C5:1 E5:.5 C5:.5 G4:1.5 R:.25 C5:.5 E5:.5 C5:2' },
+    taps:     { beat: 0.62, s: 'G3:.75 G3:.25 C4:2 G3:.75 G3:.25 C4:2 G3:.75 C4:.25 E4:2.5 G4:2 R:.25 E4:.75 C4:.25 E4:2 C4:2 R:.25 G3:.75 G3:.25 C4:3.5' },
+    sick:     { beat: 0.40, s: 'G4:.25 G4:.25 G4:.5 C5:.5 C5:.25 E5:.25 G5:1 R:.25 G5:.25 E5:.25 C5:.5 G4:1.5' },
+    mail:     { beat: 0.36, s: 'C5:.25 E5:.25 G5:.5 G5:.25 E5:.25 C5:.5 E5:.25 G5:.25 G5:.5 C5:.25 E5:.25 G5:1.5' },
+    fatigue:  { beat: 0.38, s: 'G4:.5 C5:.5 C5:.5 E5:.5 G5:.5 E5:.5 C5:.5 G4:.5 C5:.5 E5:.5 C5:1.5' },
+    pay:      { beat: 0.36, s: 'C5:.25 C5:.25 E5:.5 G5:.5 E5:.25 G5:.25 C5:.5 E5:.5 G5:1.5 R:.25 G5:.25 E5:.25 C5:1.5' },
+    church:   { beat: 0.60, s: 'G4:1 C5:1 E5:2 R:.25 E5:1 C5:1 G4:2 R:.25 C5:1 E5:1 G5:3' },
+    fire:     { beat: 0.22, s: Array(4).fill('G5:.25 G5:.25 G5:.25 E5:.25 G5:.5 R:.25').join(' ') + ' C5:1.5' },
+    charge:   { beat: 0.30, s: 'G4:.25 C5:.25 E5:.25 G5:.5 E5:.25 G5:1.5 R:.25 G4:.25 C5:.25 E5:.25 G5:.5 E5:.25 G5:1.5 R:.25 E5:.25 G5:.25 C5:.5 G5:2.5' },
+    color:     { beat: 0.55, s: 'G4:1 C5:1 E5:1.5 R:.25 E5:.5 G5:.5 E5:1 C5:1 G4:1 C5:3' },
+    adjutant:  { beat: 0.38, s: 'C5:.5 E5:.5 G5:1 R:.25 E5:.25 G5:.25 C5:.5 G4:.5 C5:.5 E5:2' },
+    officers:  { beat: 0.34, s: 'G4:.25 G4:.25 C5:.5 G4:.25 G4:.25 C5:.5 E5:.25 G5:.25 E5:.25 G5:1' },
+    drill:     { beat: 0.34, s: 'C5:.5 C5:.25 C5:.25 E5:.5 E5:.25 E5:.25 G5:.5 E5:.5 C5:.5 C5:1.5' },
+    guard:     { beat: 0.42, s: 'G4:.5 C5:.5 E5:.5 E5:.5 G5:1 R:.25 E5:.5 C5:.5 G4:.5 C5:.5 E5:2' },
+    attention: { beat: 0.35, s: 'C5:.25 E5:.25 G5:1.5' },
+    roast:     { beat: 0.36, s: 'E5:.5 E5:.5 G5:.5 G5:.5 E5:.5 C5:.5 G4:1 R:.25 C5:.5 C5:.5 E5:.5 G5:.5 E5:.5 G5:.5 C5:1.5' },
+    oracion:   { beat: 0.65, s: 'G3:1 C4:1 E4:2 R:.25 G4:1 E4:1 C4:2 R:.25 G3:1 C4:1 E4:1 C4:1 G3:3' },
+    generala:  { beat: 0.20, s: Array(5).fill('C5:.25 C5:.25 C5:.25 G4:.25 C5:.5 R:.25').join(' ') + ' G5:1.5' },
+    boots:     { beat: 0.34, s: 'C5:.5 C5:.25 C5:.25 E5:.5 G5:.5 G5:.5 E5:.5 C5:.5 R:.25 C5:.5 E5:.5 G5:.5 G5:.25 E5:.25 C5:1.5' },
+    cease:     { beat: 0.40, s: 'C5:.5 G4:.5 C5:.5 E5:1 C5:.5 G4:1.5' },
+    post:      { beat: 0.30, s: 'G4:.25 C5:.25 E5:.25 G5:.75 E5:.25 G5:.25 G5:.25 G5:.75 E5:.25 G5:.25 C5:.5 G5:2' },
+    bienvenue: { beat: 0.45, s: 'C4:.5 C4:.25 E4:.25 G4:.5 G4:.25 E4:.25 C4:.5 E4:.5 G4:1 R:.25 G4:.5 E4:.5 C4:1.5' },
+    vue:       { beat: 0.30, s: 'G4:.25 G4:.25 G4:.25 C5:.5 G4:.25 G4:.25 G4:.25 C5:.5 E5:.25 E5:.25 E5:.25 G5:1' },
+    halali:    { beat: 0.50, s: 'C4:.75 C4:.25 E4:.5 G4:1 R:.25 G4:.75 E4:.25 C4:.5 E4:.5 G4:.5 E4:.5 C4:2' },
+    pipe:      { beat: 0.30, s: 'G5:.25 E5:.25 G5:.25 E5:.25 G5:1 R:.25 G5:.25 E5:.25 G5:.5 E5:.25 C5:1.5' },
+    sweepers:  { beat: 0.28, s: 'C5:.25 E5:.25 C5:.25 E5:.25 G5:.5 E5:.25 G5:.25 E5:.5 C5:.25 E5:.25 G5:1' },
+    fagina:    { beat: 0.40, s: 'G4:.5 C5:.5 E5:1 R:.25 E5:.5 C5:.5 G4:1 C5:.5 G4:1.5' },
+    floreada:  { beat: 0.30, s: 'G4:.25 G4:.25 G4:.25 C5:.75 E5:.25 E5:.25 E5:.25 G5:.75 G5:.25 E5:.25 C5:.25 E5:.25 G5:.5 C5:.5 R:.25 G4:.25 C5:.25 E5:.25 G5:.25 E5:.25 C5:.25 E5:.25 G5:.25 G5:.5 C5:.5 E5:.5 G5:2' },
+    water:     { beat: 0.40, s: 'G4:.5 C5:.25 E5:.25 G5:.5 E5:.5 C5:.5 G4:.5 E5:.5 C5:1.5' },
+    ruffles:   { beat: 0.28, s: Array(4).fill('G4:.25 C5:.25 E5:.25 G5:.75 R:.25').join(' ') },
+    rouse:     { beat: 0.30, s: 'G4:.33 G4:.33 G4:.33 C5:.33 C5:.33 C5:.33 E5:.33 E5:.33 E5:.33 G5:1.5 R:.25 G5:.33 E5:.33 C5:.33 G5:2' },
+    paseo:     { beat: 0.45, s: 'G4:.5 E5:.5 C5:1 R:.25 G4:.5 E5:.5 G5:1 R:.25 E5:.5 C5:.5 G4:.5 C5:1.5' },
+    arresto:   { beat: 0.30, s: 'G4:.25 G4:.25 G4:.25 G4:.25 C5:.5 R:.25 G4:.25 G4:.25 G4:.25 G4:.25 E5:.5 R:.25 C5:.25 E5:.25 G5:.25 G5:.25 G5:1' },
+    stable:    { beat: 0.32, s: 'G4:.5 E5:.25 E5:.25 C5:.5 G4:.5 R:.25 G4:.5 E5:.25 E5:.25 C5:.5 G5:.5 G5:.25 E5:.25 C5:1.5' },
+    school:    { beat: 0.36, s: 'C5:.5 E5:.5 G5:.5 E5:.5 C5:.5 R:.25 C5:.25 E5:.25 G5:.5 C5:.5 E5:.5 C5:1.5' },
+    scout:     { beat: 0.30, s: 'W1:.2 W2:.2 W1:.2 W2:.5 R:.25 G4:.25 C5:.25 E5:.5 G5:1 R:.25 W2:.2 W2:.2 W1:.6 R:.25 E5:.25 G5:.25 C5:1.5' },
+    parley:    { beat: 0.50, s: 'G4:1 C5:1 R:.25 G4:.5 C5:.5 E5:1.5 R:.5 E5:.5 G5:.5 E5:.5 C5:2' },
+    lastpost:  { beat: 0.60, s: 'G4:.75 G4:.25 C5:1.5 R:.25 G4:.75 G4:.25 E5:1.5 R:.25 C5:.75 E5:.25 G5:1.5 E5:1.5 R:.25 C5:.75 G4:.25 C5:2' }
+  };
+
+function tqInit(){
+  if(tqCtx)return true;const C=window.AudioContext||window.webkitAudioContext;if(!C)return false;
+  tqCtx=new C;tqOut=tqCtx.createGain();tqOut.gain.value=.73;tqOut.connect(tqCtx.destination);return true;
+}
+  function tqBugle(t0, f, dur) {
+    const o = tqCtx.createOscillator(), o2 = tqCtx.createOscillator();
+    const lfo = tqCtx.createOscillator(), lg = tqCtx.createGain();
+    const flt = tqCtx.createBiquadFilter(), g = tqCtx.createGain(), g2 = tqCtx.createGain();
+    o.type = 'sawtooth'; o2.type = 'square';
+    [o, o2].forEach(x => {
+      x.frequency.setValueAtTime(f * 0.975, t0);
+      x.frequency.exponentialRampToValueAtTime(f, t0 + 0.05);
+    });
+    lfo.frequency.value = 5.2; lg.gain.value = f * 0.004;
+    lfo.connect(lg); lg.connect(o.frequency); lg.connect(o2.frequency);
+    flt.type = 'lowpass'; flt.frequency.value = 2300; flt.Q.value = 1.2;
+    g2.gain.value = 0.35;
+    const att = Math.min(0.045, dur * 0.3);
+    const hold = Math.max(att + 0.005, dur - Math.min(0.07, dur * 0.3));
+    g.gain.setValueAtTime(0.0001, t0);
+    g.gain.exponentialRampToValueAtTime(0.28, t0 + att);
+    g.gain.setValueAtTime(0.24, t0 + hold);
+    g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+    o.connect(flt); o2.connect(g2); g2.connect(flt); flt.connect(g); g.connect(tqOut);
+    [o, o2, lfo].forEach(x => { x.start(t0); x.stop(t0 + dur + 0.05); });
+  }
+
+  // Scout whistle: pure tone with a fast trill
+  function tqWhistle(t0, f, dur) {
+    const o = tqCtx.createOscillator(), lfo = tqCtx.createOscillator(), lg = tqCtx.createGain(), g = tqCtx.createGain();
+    o.type = 'sine'; o.frequency.value = f;
+    lfo.frequency.value = 32; lg.gain.value = f * 0.03;
+    lfo.connect(lg); lg.connect(o.frequency);
+    g.gain.setValueAtTime(0.0001, t0);
+    g.gain.exponentialRampToValueAtTime(0.16, t0 + 0.02);
+    g.gain.setValueAtTime(0.14, t0 + Math.max(0.03, dur - 0.04));
+    g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+    o.connect(g); g.connect(tqOut);
+    o.start(t0); lfo.start(t0); o.stop(t0 + dur + 0.05); lfo.stop(t0 + dur + 0.05);
+  }
+
+function tqPlay(key){
+  const c=BUGLE[key]||BUGLE.work;if(!tqInit())return false;if(tqCtx.state==='suspended')tqCtx.resume();
+  let at=Math.max(tqCtx.currentTime+.05,tqNext);
+  c.s.split(' ').forEach(tok=>{const p=tok.split(':'),dur=parseFloat(p[1])*c.beat;if(p[0]!=='R')(p[0][0]==='W'?tqWhistle:tqBugle)(at,BF[p[0]],Math.max(.05,dur*.94));at+=dur});
+  tqNext=at+.4;return true;
+}
+function tqListen(key){document.querySelectorAll('dialog[open]').forEach(d=>{if(d.id==='detail')d.close()});tqPlay(key)}
+function tqTick(){
+  if(!TQ_ON)return;const now=new Date,list=bugleFor(now);
+  for(const e of list){const dt=now-e.s;
+    if(dt>=0&&dt<75e3&&!tqFired[e.tid]){
+      if(!tqInit()||tqCtx.state!=='running'){tqCtx&&tqCtx.resume().catch(()=>{});if(Date.now()-tqWarned>6e4){tqWarned=Date.now();say('🎺 '+e.title+' · '+tr('Tap the screen once to unlock the bugle sound.'))}continue}
+      tqFired[e.tid]=1;try{store.set('toques-fired',JSON.stringify({d:dkey(now),ids:tqFired}))}catch{}
+      tqPlay(e.key);say('🎺 '+e.title+' · '+time(e.s));
+    }
+  }
+}
+setInterval(tqTick,1000);
+['pointerdown','keydown','touchend'].forEach(n=>document.addEventListener(n,()=>{if(TQ_ON){tqInit();if(tqCtx&&tqCtx.state==='suspended')tqCtx.resume().then(()=>toqBtn())}},{passive:true}));
+function toqList(){
+  const box=document.querySelector('.toqlist[data-lang="'+LANG+'"]');if(!box)return;document.querySelectorAll('.toqlist').forEach(x=>{if(x!==box)x.innerHTML=''});
+  const G=[['Every day',TQ_DAILY],['Monday to Friday',TQ_WEEKDAY],['Mondays',TQ_DOW[1]],['Tuesdays',TQ_DOW[2]],['Wednesdays',TQ_DOW[3]],['Thursdays',TQ_DOW[4]],['Fridays',TQ_DOW[5]],['Saturdays',TQ_DOW[6]],['Sundays',[TQ_FLOREADA,...TQ_DOW[0]]],['1st and 15th of each month',[TQ_PAGA]],['Spanish public holidays',[TQ_FLOREADA]],['11 November',TQ_NOV11]];
+  const row=(t,n,k)=>'<li><time>'+esc(t)+'</time><span>'+esc(tqName(n))+'</span><button type="button" data-tq="'+k+'" title="'+esc(tr('Listen'))+'" aria-label="'+esc(tr('Listen')+' '+tqName(n))+'">▶</button></li>';
+  const html='<details open><summary>'+esc(tr('See the full schedule'))+'</summary>'+G.map(([n,l])=>'<h4>'+esc(tr(n))+'</h4><ul>'+l.map(a=>row(a[0],a[1],a[2])).join('')+(n==='Every day'?row(tr('Sunset'),'Toque de Oración','oracion'):'')+'</ul>').join('')+'</details>';
+  if(box.tqHtml!==html||!box.firstChild){box.innerHTML=html;box.tqHtml=html} // rebuilt only on change, so a tap is never lost
+}
+function tqSample(key){ // play one call on its own, silencing whatever was sounding
+  jpHush();if(tqOut){tqOut.disconnect();tqOut=null}
+  if(!tqInit())return;
+  if(!tqOut){tqOut=tqCtx.createGain();tqOut.gain.value=.73;tqOut.connect(tqCtx.destination)}
+  tqCtx.state==='running'?tqPlay(key):tqCtx.resume().then(()=>{tqPlay(key);toqBtn()});
+}
+$('#toqdlg').addEventListener('click',e=>{const b=e.target.closest('[data-tq]');if(b)tqSample(b.dataset.tq)});
+function toqBtn(){
+  const b=$('#toqbtn');if(!b)return;b.textContent='🎺 '+tr('Bugle calls');b.classList.toggle('on',TQ_ON);b.setAttribute('aria-pressed',TQ_ON);
+  const t=$('#toqtoggle');t.textContent=tr(TQ_ON?'Turn off bugle calls':'Turn on bugle calls');t.classList.toggle('off',TQ_ON);
+  $('#toqtest').textContent='▶ '+tr('Test the sound');
+  $('#toqstate').textContent=!TQ_ON?tr('Bugle calls are off.'):(tqCtx&&tqCtx.state==='running'?tr('Bugle calls are on. Sound is ready.'):tr('Bugle calls are on. Tap the screen once to unlock the sound.'));
+  toqList();
+}
+function setToques(v){
+  TQ_ON=v;store.set('toques',v?'1':'0');
+  if(v){tqInit();if(tqCtx&&tqCtx.state==='suspended')tqCtx.resume().then(()=>toqBtn())}
+  toqBtn();render();
+  if(v&&!store.get('toques-seen')){store.set('toques-seen','1');$('#toqdlg').showModal()}
+}
+$('#toqbtn').onclick=()=>setToques(!TQ_ON);
+$('#toqinfo').onclick=()=>{toqBtn();$('#toqdlg').showModal()};
+$('#toqtoggle').onclick=()=>setToques(!TQ_ON);
+$('#toqtest').onclick=()=>{
+  if(!tqInit())return;const now=new Date,n=bugleFor(now).find(e=>e.s>now)||bugleFor(day(now,1))[0];
+  tqCtx.resume().then(()=>{tqPlay(n.key);say('🎺 '+n.title+' · '+time(n.s));toqBtn()});
+};
+
+/* MODO JAPÓN: a day of Japanese sounds in Today and Tomorrow. Same idea as the bugle calls: generated here, synthesized
+   with Web Audio (no audio files) and never saved in Google Calendar. Radio Taiso, departure and town-hall tunes are original. */
+var JP_ON=store.get('japon')==='1',jpOut=null,jpFired={},jpJoya=new Set,jpCache={k:'',list:[]},jpWarned=0;
+try{const f=JSON.parse(store.get('japon-fired')||'{}');if(f.d===dkey(new Date))jpFired=f.ids||{}}catch{}
+const JP_CAL={id:'japon',name:'Japón',color:'#d0103a',role:'reader'};
+// [time, key, [name es, name en], [instrument es, en], [purpose es, en]]
+const JP_DAILY=[
+ ['05:00','akatsuki',['Shinrei / Akatsuki no Kane','Dawn Bell'],['Campana Bonshō (bronce)','Bronze temple bell'],['Despertar monástico antes del alba y apertura de templos.','Monastic wake-up before dawn and opening of the temples.']],
+ ['05:30','han',['Han (llamada a Zazen)','Call to Meditation'],['Tabla de madera y mazo','Wooden board and mallet'],['Aviso rítmico acelerado para iniciar la meditación matinal.','Quickening rhythm that opens the morning meditation.']],
+ ['06:00','taiko',['Taiko de apertura','Opening Drum'],['Tambor tradicional Taiko','Traditional Japanese drum'],['Apertura de puertas de santuarios sintoístas y ritual matinal.','Shinto shrine gates open and the morning ritual begins.']],
+ ['06:30','radio',['Radio Taiso','Radio Exercises'],['Música de piano / megafonía','Piano music / loudspeakers'],['Gimnasia matinal colectiva en parques, colegios y fábricas.','Group morning exercises in parks, schools and factories.']],
+ ['08:00','chorei',['Chōrei (asamblea matinal)','Morning Assembly'],['Timbre / campana de empresa','Company chime'],['Reunión breve de inicio de turno en oficinas y fábricas.','Short start-of-shift meeting in offices and factories.']],
+ ['08:30','school',['Kin-Kon-Kan-Kon','School Chime'],['Carrillón escolar (4 notas)','School chime (4 notes)'],['Inicio de la primera clase del día en las escuelas.','The first class of the day begins at school.']],
+ ['12:00','noon',['Hirudoki no Chaimu','Noon Chime'],['Megafonía municipal (Bōsai)','Town loudspeakers'],['Melodía suave que anuncia el mediodía y la pausa del almuerzo.','Soft melody announcing noon and the lunch break.']],
+ ['13:00','school',['Kin-Kon-Kan-Kon','School Chime'],['Carrillón escolar (4 notas)','School chime (4 notes)'],['Reanudación de las clases o turno de tarde.','Classes or the afternoon shift resume.']],
+ ['15:00','oyatsu',['Oyatsu / té de la tarde','Afternoon Tea'],['Cuenco cantor (Keisu)','Singing bowl'],['Pausa breve de descanso y cambio de actividad.','Short rest and change of activity.']],
+ ['17:00','yuyake',['Yūyake Koyake (Goji no Chaimu)','Sunset Glow (5 p.m. Chime)'],['Megafonía municipal (Bōsai)','Town loudspeakers'],['El toque más icónico de Japón: fin de jornada y hora de que los niños vuelvan a casa.','Japan’s most iconic chime: the day ends and children head home.']],
+ ['18:00','iriai',['Iriai no Kane (campana del ocaso)','Dusk Bell'],['Campana Bonshō','Bronze temple bell'],['Anuncia el anochecer y el cierre de los templos.','Announces nightfall and the closing of the temples.']],
+ ['20:00','gozan',['Gozan / meditación nocturna','Night Meditation'],['Cuenco Keisu y Mokugyo','Singing bowl and wooden fish drum'],['Cierre espiritual del día y paso al descanso.','Spiritual close of the day, on the way to rest.']],
+ ['21:00','yojin',['Hi no Yōjin (ronda nocturna)','Night Fire Watch'],['Hyōshigi (tacos de madera)','Wooden clappers'],['Dos golpes secos de madera para revisar fuegos y cerrar puertas.','Two sharp claps: check the fires and close the doors.']],
+ ['22:00','kaichin',['Kaichin (silencio)','Lights Out'],['Tabla Han (3 golpes suaves)','Wooden board (3 soft strikes)'],['Equivalente al toque de silencio: descanso absoluto.','The counterpart of Taps: complete rest.']]];
+const JP_WEEK=['08:55','hassha',['Hassha Melody','Train Departure Melody'],['Melodía de estación de tren','Train station melody'],['Salida del tren: comienza el desplazamiento laboral.','The train departs: the commute to work begins.']];
+const JP_SAT=['10:00','matsuri',['Taiko de festival (Matsuri)','Festival Drums'],['Tambor Taiko','Japanese drum'],['Ritmo festivo de tambor para el fin de semana.','Festive drum rhythm for the weekend.']];
+const JP_SUN=['07:00','shomyo',['Shōmyō','Buddhist Chant'],['Canto budista tradicional','Traditional Buddhist chant'],['Canto matinal del domingo, como la Diana Floreada.','Sunday morning chant, the counterpart of the flourished Reveille.']];
+const JP_JOYA=['23:45','joya',['Joya no Kane (108 campanadas)','New Year’s Eve Bells (108 Strikes)'],['Campana Bonshō (bronce)','Bronze temple bell'],['108 campanadas para despedir el año y purificar los 108 deseos terrenales (hasta las 00:05).','108 strikes to see out the year and purify the 108 earthly desires (until 00:05).']];
+const jpL=a=>a[LANG==='es'?0:1];
+function japanFor(d){
+  d=day(d);const k=dkey(d)+LANG;if(jpCache.k===k)return jpCache.list;
+  const dow=d.getDay(),items=[...JP_DAILY];
+  if(dow>=1&&dow<=5)items.push(JP_WEEK);
+  if(dow===6)items.push(JP_SAT);
+  if(dow===0)items.push(JP_SUN);
+  const make=(a,base)=>{const[h,m]=a[0].split(':'),s=new Date(base.getFullYear(),base.getMonth(),base.getDate(),+h,+m),mins=a[1]==='joya'?20:2;
+    return{cal:{...JP_CAL,name:LANG==='es'?'Japón':'Japan'},s,e:new Date(+s+mins*6e4),title:jpL(a[2]),inst:jpL(a[3]),loc:'',desc:jpL(a[3])+'\n'+jpL(a[4]),att:[],allDay:false,toque:true,jp:true,key:a[1],tid:dkey(base)+'|'+a[1]+'|'+a[0]}};
+  const list=items.map(a=>make(a,d));
+  if(d.getMonth()===11&&d.getDate()===31)list.push(make(JP_JOYA,d));
+  if(d.getMonth()===0&&d.getDate()===1)list.push(make(JP_JOYA,day(d,-1))); // the bells that run past midnight
+  list.sort((a,b)=>a.s-b.s);jpCache={k,list};return list;
+}
+/* ---- instruments ---- */
+function jpInit(){
+  if(!tqInit())return false;
+  if(!jpOut){const c=tqCtx.createDynamicsCompressor();jpOut=tqCtx.createGain();jpOut.gain.value=.8;jpOut.connect(c);c.connect(tqCtx.destination)}
+  return true;
+}
+function jpEnv(node,t,vol,att,dur){const g=tqCtx.createGain();g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+att);g.gain.exponentialRampToValueAtTime(.0001,t+dur);node.connect(g);g.connect(jpOut);return g}
+function jpTone(t,f,dur,vol,type='sine',att=.006){const o=tqCtx.createOscillator();o.type=type;o.frequency.setValueAtTime(f,t);jpEnv(o,t,vol,att,dur);o.start(t);o.stop(t+dur+.05);return o}
+function jpNoise(t,dur,f,q,vol){
+  const n=Math.ceil(tqCtx.sampleRate*dur),buf=tqCtx.createBuffer(1,n,tqCtx.sampleRate),x=buf.getChannelData(0);for(let i=0;i<n;i++)x[i]=Math.random()*2-1;
+  const src=tqCtx.createBufferSource(),flt=tqCtx.createBiquadFilter();src.buffer=buf;flt.type='bandpass';flt.frequency.value=f;flt.Q.value=q;src.connect(flt);jpEnv(flt,t,vol,.002,dur);src.start(t);
+}
+function jpBonsho(t,v=1){ // deep bronze bell: inharmonic partials, the first two beating
+  [[1,.30,9],[1.008,.22,9],[2.02,.14,6.5],[2.74,.13,4.5],[3.86,.08,3],[5.2,.05,1.8]].forEach(([r,a,d])=>jpTone(t,104*r,d,a*v,'sine',.02));jpNoise(t,.12,320,1,.25*v);
+}
+function jpBowl(t,v=1){[[1,.22,6],[1.006,.18,6],[2.72,.09,4],[5.1,.035,2]].forEach(([r,a,d])=>jpTone(t,432*r,d,a*v,'sine',.03))}
+function jpWood(t,f,v=1,d=.14){jpNoise(t,d*.6,f,9,1.1*v);jpTone(t,f*.98,d,.28*v,'triangle',.002)}
+function jpDrum(t,v=1,f=78){const o=jpTone(t,f*1.9,.75,.75*v,'sine',.004);o.frequency.exponentialRampToValueAtTime(f,t+.09);jpNoise(t,.09,210,.8,.45*v)}
+function jpChime(t,f,v=1,d=1.8){[[1,.24],[2,.07],[3.01,.035]].forEach(([r,a])=>jpTone(t,f*r,d/Math.sqrt(r),a*v))}
+function jpPiano(t,f,d=.55,v=1){jpTone(t,f,d,.26*v,'triangle');jpTone(t,f*2,d*.6,.06*v)}
+function jpPA(t,f,d,v=1){[[0,1],[.23,.34],[.47,.14]].forEach(([w,a])=>{jpTone(t+w,f,d+.25,.2*a*v,'triangle',.04);jpTone(t+w,f*2,d,.03*a*v,'sine',.04)})} // loudspeaker with street echo
+function jpVoice(t,f,d,v=1){ // chanting voice: two detuned sawtooths through vowel formants
+  const mix=tqCtx.createGain(),lfo=tqCtx.createOscillator(),lg=tqCtx.createGain();lfo.frequency.value=4.6;lg.gain.value=f*.012;lfo.connect(lg);lfo.start(t);lfo.stop(t+d+.1);
+  [-4,4].forEach(c=>{const o=tqCtx.createOscillator();o.type='sawtooth';o.frequency.value=f;o.detune.value=c;lg.connect(o.frequency);o.connect(mix);o.start(t);o.stop(t+d+.1)});
+  [[520,.5],[950,.26]].forEach(([ff,a])=>{const b=tqCtx.createBiquadFilter();b.type='bandpass';b.frequency.value=ff;b.Q.value=5;mix.connect(b);jpEnv(b,t,a*v,.35,d)});
+}
+const NOTE={G3:196,A3:220,C4:261.63,D4:293.66,E4:329.63,F4:349.23,G4:392,A4:440,B4:493.88,C5:523.25,D5:587.33,E5:659.25,G5:783.99,A5:880,C6:1046.5};
+function jpSeq(t,str,beat,fn){let at=0;for(const tok of str.split(' ')){const[n,l]=tok.split(':'),d=+l*beat;if(n!=='R')fn(t+at,NOTE[n],d);at+=d}return at}
+/* every sound receives a start time and returns its length in seconds */
+const JP_SOUND={
+  akatsuki:t=>{[0,4.5,9].forEach(w=>jpBonsho(t+w));return 15},
+  han:t=>{let at=0,gap=.8;for(let i=0;i<22;i++){jpWood(t+at,720,.55+i*.02);at+=gap;gap=Math.max(.09,gap*.86)}[.35,.85].forEach(w=>jpWood(t+at+w,720,1,.3));return at+1.3},
+  taiko:t=>{[0,1.3,2.4,3.3,4,4.55,5,5.4,5.75,6.05,6.3].forEach((w,i)=>jpDrum(t+w,.6+i*.03));jpDrum(t+7.2,1,62);return 8.3},
+  radio:t=>jpSeq(t,'C5:.5 E5:.5 G5:1 E5:.5 G5:.5 A5:1 G5:.5 E5:.5 C5:1 D5:.5 E5:.5 D5:1 E5:.5 G5:.5 A5:.5 G5:.5 C6:2',.34,(a,f,d)=>{jpPiano(a,f,d+.2);jpPiano(a,f/4,d,.6)}),
+  chorei:t=>{[0,.9].forEach(w=>{jpChime(t+w,880,1,1.6);jpChime(t+w+.35,698.46,1,1.8)});return 3.4},
+  school:t=>jpSeq(t,'E4:1 C4:1 D4:1 G3:2 R:.5 G3:1 D4:1 E4:1 C4:2.5',.7,(a,f)=>jpChime(a,f*2,1,2.4))+1.2,
+  noon:t=>jpSeq(t,'G4:1 C5:1 E5:1 D5:2 C5:1 A4:1 C5:1 G4:2 E4:1 G4:1 A4:1 D4:2 C4:3',.42,jpPA)+.8,
+  oyatsu:t=>{jpBowl(t);jpBowl(t+2.6,.6);return 6},
+  yuyake:t=>jpSeq(t,'G4:1 G4:1 G4:1 A4:1 G4:1 G4:1 G4:1 E4:1 C4:1 C4:1 D4:1 E4:1 D4:3',.46,jpPA)+1,
+  iriai:t=>{[0,5].forEach(w=>jpBonsho(t+w));return 11},
+  gozan:t=>{jpBowl(t);for(let i=0;i<9;i++)jpWood(t+1.8+i*.55,390,.7,.22);jpBowl(t+7.2,.7);return 11},
+  yojin:t=>{[0,.55].forEach(w=>jpWood(t+w,2100,1.1,.09));return 1.4},
+  kaichin:t=>{[0,1.3,2.6].forEach(w=>jpWood(t+w,620,.35,.3));return 3.4},
+  hassha:t=>jpSeq(t,'E5:1 G5:1 C6:1 G5:1 A5:1 C6:1 E5:1 D5:1 G5:1 C6:3',.2,(a,f)=>jpChime(a,f,.8,.9))+.8,
+  matsuri:t=>{const b=.16;for(let r=0;r<3;r++){const o=t+r*b*16;[0,3,4,6,8,11,12,14].forEach(i=>jpDrum(o+i*b,i%4?.55:.9,92));[2,5,7,10,13,15].forEach(i=>jpWood(o+i*b,1250,.5,.07))}jpDrum(t+48*b,1,66);return 48*b+1},
+  shomyo:t=>{jpBowl(t,.7);return 1.2+jpSeq(t+1.2,'D4:3 E4:1 D4:2 R:.5 A3:2 C4:1 D4:4',.85,(a,f,d)=>jpVoice(a,f,d*1.08))},
+  joya:t=>{jpBonsho(t);return 9}
+};
+function jpPlay(key){
+  if(!jpInit())return false;if(tqCtx.state==='suspended')tqCtx.resume();
+  const at=Math.max(tqCtx.currentTime+.05,tqNext),len=(JP_SOUND[key]||JP_SOUND.oyatsu)(at);tqNext=at+len+.4;return true;
+}
+function jpHush(){if(jpOut){jpOut.disconnect();jpOut=null}tqNext=0;jpJoya.clear()} // silences whatever is ringing or queued
+function jpListen(key){const d=$('#detail');if(d.open)d.close();jpHush();const go=()=>jpPlay(key);if(!jpInit())return;tqCtx.state==='running'?go():tqCtx.resume().then(()=>{go();jpBtn()})}
+function jpReady(title){
+  if(jpInit()&&tqCtx.state==='running')return true;
+  tqCtx&&tqCtx.resume().catch(()=>{});
+  if(Date.now()-jpWarned>6e4){jpWarned=Date.now();say('⛩️ '+title+' · '+tr('Tap the screen once to unlock the sound.'))}
+  return false;
+}
+function jpTick(){
+  if(!JP_ON)return;const now=new Date;
+  for(const e of japanFor(now)){
+    if(e.key==='joya'){ // 108 strikes spread evenly from 23:45 to 00:05, queued a minute ahead on the audio clock
+      const step=(e.e-e.s)/108;
+      for(let i=0;i<108;i++){
+        const wait=+e.s+i*step-now,id=e.tid+'|'+i;
+        if(wait<-2000||wait>65000||jpJoya.has(id))continue;
+        if(!jpReady(e.title))return;
+        jpJoya.add(id);jpBonsho(tqCtx.currentTime+Math.max(0,wait)/1000+.05);
+        say('⛩️ '+e.title+' · '+(i+1)+' / 108');
+      }
+      continue;
+    }
+    const dt=now-e.s;
+    if(dt>=0&&dt<75e3&&!jpFired[e.tid]){
+      if(!jpReady(e.title))continue;
+      jpFired[e.tid]=1;try{store.set('japon-fired',JSON.stringify({d:dkey(now),ids:jpFired}))}catch{}
+      jpPlay(e.key);say('⛩️ '+e.title+' · '+time(e.s));
+    }
+  }
+}
+setInterval(jpTick,1000);
+['pointerdown','keydown','touchend'].forEach(n=>document.addEventListener(n,()=>{if(JP_ON){jpInit();if(tqCtx&&tqCtx.state==='suspended')tqCtx.resume().then(()=>jpBtn())}},{passive:true}));
+function jpList(){
+  const box=document.querySelector('.jplist[data-lang="'+LANG+'"]');if(!box)return;document.querySelectorAll('.jplist').forEach(x=>{if(x!==box)x.innerHTML=''});
+  const G=[['Every day',JP_DAILY],['Monday to Friday',[JP_WEEK]],['Saturdays',[JP_SAT]],['Sundays',[JP_SUN]],['31 December',[JP_JOYA]]];
+  box.innerHTML=G.map(([n,l])=>'<h4>'+esc(tr(n))+'</h4>'+l.map(a=>'<div class="jprow"><time>'+a[0]+'</time><span><b>'+esc(jpL(a[2]))+'</b><small>'+esc(jpL(a[3]))+'</small><small>'+esc(jpL(a[4]))+'</small></span><button type="button" data-jp="'+a[1]+'" aria-label="'+esc(tr('Listen')+' '+jpL(a[2]))+'" title="'+esc(tr('Listen'))+'">▶</button></div>').join('')).join('');
+}
+function jpBtn(){
+  const b=$('#jpbtn');b.textContent='⛩️ '+tr('Japan mode');b.classList.toggle('on',JP_ON);b.setAttribute('aria-pressed',JP_ON);
+  const t=$('#jptoggle');t.textContent=tr(JP_ON?'Turn off Japan mode':'Turn on Japan mode');t.classList.toggle('off',JP_ON);
+  $('#jptest').textContent='▶ '+tr('Test the sound');
+  $('#jpstate').textContent=!JP_ON?tr('Japan mode is off.'):(tqCtx&&tqCtx.state==='running'?tr('Japan mode is on. Sound is ready.'):tr('Japan mode is on. Tap the screen once to unlock the sound.'));
+}
+function setJapan(v){
+  JP_ON=v;store.set('japon',v?'1':'0');
+  if(v){jpInit();if(tqCtx&&tqCtx.state==='suspended')tqCtx.resume().then(()=>jpBtn())}else{jpHush();say('')}
+  jpBtn();render();
+  if(v&&!store.get('japon-seen')){store.set('japon-seen','1');jpList();$('#jpdlg').showModal()}
+}
+$('#jpbtn').onclick=()=>setJapan(!JP_ON);
+$('#jpinfo').onclick=()=>{jpBtn();jpList();$('#jpdlg').showModal()};
+$('#jptoggle').onclick=()=>setJapan(!JP_ON);
+$('#jpdlg').addEventListener('click',e=>{const b=e.target.closest('[data-jp]');if(b)jpListen(b.dataset.jp)});
+$('#jptest').onclick=()=>{const now=new Date,n=japanFor(now).find(e=>e.s>now)||japanFor(day(now,1)).find(e=>e.s>now);jpListen(n.key);say('⛩️ '+n.title+' · '+time(n.s))};
+Object.assign(ES,{"Japan mode":"Modo Japón","Turn the Japan mode sounds on or off in today's calendar, each with its sound at the right time":"Activa o desactiva los sonidos del modo Japón en el calendario de hoy, cada uno a su hora",
+"How Japan mode works":"Cómo funciona el modo Japón","Turn on Japan mode":"Activar modo Japón","Turn off Japan mode":"Desactivar modo Japón","Play the next sound of the day":"Reproduce el próximo sonido del día",
+"Japan mode is off.":"El modo Japón está desactivado.","Japan mode is on. Sound is ready.":"El modo Japón está activado. El sonido está listo.","Japan mode is on. Tap the screen once to unlock the sound.":"El modo Japón está activado. Toca la pantalla una vez para desbloquear el sonido.",
+"Tap the screen once to unlock the sound.":"Toca la pantalla una vez para desbloquear el sonido.","31 December":"31 de diciembre"});
+
 (function(){ // auto-unlock: https://easylandx.github.io/zenpro/?code=ZENPRO
   try{
     const q=new URLSearchParams(window.location.search),c=q.get('code');
