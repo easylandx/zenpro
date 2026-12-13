@@ -392,7 +392,7 @@ Android or desktop Chrome: open the browser menu, then choose “Install app” 
  </ul>
  <a class="upbuy" id="upbuy" href="https://buy.stripe.com/cNi9AS2DZeth86W03C0Jq0i" target="_blank" rel="noopener" title="Open the secure ZenPro checkout in a new tab">Get ZenPro</a>
  <div><h3>Already have an unlock code?</h3>
-  <div class="row"><input id="upcode" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ZENPRO-XXXX" aria-label="Enter your unlock code" style="flex:1;min-width:0"><button class="on" id="upgo" type="button" title="Unlock ZenPro with your code">Activate</button></div>
+  <div class="row"><input id="upcode" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ZENPRO" aria-label="Enter your unlock code" style="flex:1;min-width:0"><button class="on" id="upgo" type="button" title="Unlock ZenPro with your code">Activate</button></div>
   <div id="upmsg" role="status" style="margin-top:8px;color:var(--now)"></div></div>
 </dialog>
 <dialog id="settings">
@@ -586,7 +586,7 @@ $('#needgo').onclick=()=>{$('#needcon').close();document.querySelectorAll('dialo
 $('#needpocket').onclick=()=>{$('#needcon').close();document.querySelectorAll('dialog[open]').forEach(d=>d.close());$('#pocket').click()};
 /* ZENPRO: Free vs Pro. Codes are checked in the browser and the unlock is saved only in this browser (zenpro_pro_unlocked). */
 const BUY_URL='https://buy.stripe.com/cNi9AS2DZeth86W03C0Jq0i';
-const PRO_CODES=['ZENPRO-2026','ZENPRO-VIP'],PRO_KEY='zenpro_pro_unlocked';
+const PRO_CODES=['ZENPRO'],PRO_KEY='zenpro_pro_unlocked';
 const validCode=c=>PRO_CODES.includes(String(c||'').trim().toUpperCase());
 const isPro=()=>store.get(PRO_KEY)==='true';
 let proPending=null,proFeat='',skipGreet=false;
@@ -2141,7 +2141,7 @@ function setLang(l){
   if($('#sug').open)drawSug();
 }
 document.querySelectorAll('#lang a').forEach(a=>a.onclick=e=>{e.preventDefault();setLang(a.getAttribute('lang'))});
-(function(){ // auto-unlock: https://easylandx.github.io/zenpro/?code=ZENPRO-2026
+(function(){ // auto-unlock: https://easylandx.github.io/zenpro/?code=ZENPRO
   try{
     const q=new URLSearchParams(window.location.search),c=q.get('code');
     if(c===null||q.has('state'))return; // a code together with state is the Pollinations sign-in, handled elsewhere
